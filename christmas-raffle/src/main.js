@@ -14,16 +14,17 @@ const DEFAULT = () => ({
     end: 100,
     exclude: '',
     gifts: [
-      { id: uid(), name: '행운상 · 과자 선물세트', qty: 10 },
-      { id: uid(), name: '3등 · 문화상품권', qty: 5 },
-      { id: uid(), name: '2등 · 무선 이어폰', qty: 2 },
-      { id: uid(), name: '1등 · 특별 선물', qty: 1 },
+      { id: uid(), name: '행운상 · 과자 선물세트', qty: 10, tier: 1 },
+      { id: uid(), name: '3등 · 문화상품권', qty: 5, tier: 1 },
+      { id: uid(), name: '2등 · 무선 이어폰', qty: 2, tier: 2 },
+      { id: uid(), name: '1등 · 특별 선물', qty: 1, tier: 3 },
     ],
     allowDup: false,
     duration: 5,
     bloom: true,
     sfx: true,
-    bgm: false,
+    bgm: true,
+    ver: 2,
   },
   results: [], // {id, giftId, giftName, number, time}
   absent: [], // 불참 처리된 번호
@@ -37,7 +38,15 @@ function load() {
     if (raw) {
       const s = JSON.parse(raw);
       const d = DEFAULT();
-      return { ...d, ...s, settings: { ...d.settings, ...(s.settings || {}) } };
+      const st = { ...d.settings, ...(s.settings || {}) };
+      if (!s.settings || !s.settings.ver) {
+        // 이전 버전에서 넘어온 설정: 캐롤을 켜고 등급을 순서대로 자동 지정
+        st.bgm = true;
+        st.ver = 2;
+        const n = st.gifts.length;
+        st.gifts = st.gifts.map((g, i) => ({ ...g, tier: g.tier || (i === n - 1 && n >= 2 ? 3 : i === n - 2 && n >= 3 ? 2 : 1) }));
+      }
+      return { ...d, ...s, settings: st };
     }
   } catch (e) { /* 저장소를 못 쓰면 기본값 */ }
   return DEFAULT();
@@ -101,10 +110,14 @@ function pickMany(arr, k) {
   return out;
 }
 
+const TIERS = { 1: '일반', 2: '특별', 3: '대상' };
+const stars = (t) => '★'.repeat(t || 1);
+const tierOf = (g) => Math.min(3, Math.max(1, +(g && g.tier) || 1));
+
 // ---------------- 3D 장면 ----------------
 let scene3d = null;
 try {
-  scene3d = createScene($('scene'));
+  scene3d = createScene($('scene'), { onBoom: () => audio.boom(0.7) });
   scene3d.setBloom(state.settings.bloom);
 } catch (e) {
   console.error(e);
@@ -113,10 +126,10 @@ try {
   setTimeout(() => ($('nowebgl').hidden = true), 6000);
 }
 const S3 = {
-  startDraw: (s) => scene3d && scene3d.startDraw(s),
+  startDraw: (s, t) => scene3d && scene3d.startDraw(s, t),
   reveal: (...a) => scene3d && scene3d.reveal(...a),
   updateCard: (...a) => scene3d && scene3d.updateCard(...a),
-  celebrate: () => scene3d && scene3d.celebrate(),
+  celebrate: (big) => scene3d && scene3d.celebrate(big),
   close: () => scene3d && scene3d.close(),
 };
 
@@ -145,12 +158,12 @@ function renderPanel() {
   const cur = currentGift();
   sel.innerHTML = gifts.map((g) => {
     const r = remainingOf(g);
-    return `<option value="${g.id}" ${g.id === (cur && cur.id) ? 'selected' : ''}>${r === 0 ? '✔ ' : ''}${esc(g.name)} (${r}/${g.qty})</option>`;
+    return `<option value="${g.id}" ${g.id === (cur && cur.id) ? 'selected' : ''}>${r === 0 ? '✔ ' : stars(tierOf(g)) + ' '}${esc(g.name)} (${r}/${g.qty})</option>`;
   }).join('');
   const p = pool().length;
   const rem = cur ? remainingOf(cur) : 0;
   const allDone = gifts.every((g) => remainingOf(g) === 0);
-  $('remainText').innerHTML = cur ? `남은 수량 <b>${rem}</b> / ${cur.qty}` : '선물을 설정해 주세요';
+  $('remainText').innerHTML = cur ? `<span class="tier t${tierOf(cur)}">${TIERS[tierOf(cur)]}</span> 남은 수량 <b>${rem}</b> / ${cur.qty}` : '선물을 설정해 주세요';
   $('poolText').textContent = `추첨 대상 ${p}명`;
   const cnt = $('cntInput');
   cnt.max = Math.max(1, rem);
@@ -162,6 +175,7 @@ function renderPanel() {
   $('resultCount').textContent = state.results.length;
   $('btnSfx').classList.toggle('off', !state.settings.sfx);
   $('btnBgm').classList.toggle('off', !audio.bgmOn);
+  $('btnBgm').title = audio.bgmOn ? `배경 캐롤 끄기 (M) · ♪ ${audio.songTitle}` : '배경 캐롤 켜기 (M)';
 }
 
 function renderDrawer() {
@@ -217,17 +231,29 @@ async function draw() {
 
   busy = true;
   audio.unlock();
-  document.body.classList.add('drawing');
-  const dur = state.settings.duration;
-  S3.startDraw(dur);
-  audio.duck(true);
-  audio.riser(dur);
+  const tier = tierOf(gift);
+  document.body.classList.remove('tier-1', 'tier-2', 'tier-3');
+  document.body.classList.add('drawing', 'tier-' + tier);
+  // 등급이 높을수록 뜸을 더 들임
+  const dur = state.settings.duration + (tier - 1) * 1.5;
+  const intro = tier === 3 ? 2.6 : tier === 2 ? 1.4 : 0;
+  S3.startDraw(intro + dur, tier);
+  audio.duck(tier === 3 ? 0 : 0.3);
+  audio.riser(intro + dur, tier);
+
+  if (intro) {
+    $('introTitle').textContent = tier === 3 ? '🏆 대상 추첨 🏆' : '✨ 특별상 추첨 ✨';
+    $('introGift').textContent = gift.name;
+    $('intro').hidden = false;
+    await new Promise((r) => setTimeout(r, intro * 1000));
+    $('intro').hidden = true;
+  }
 
   // 미리 결과 결정 (공정한 무작위)
   const winners = pickMany(p, k);
 
   const roller = $('roller');
-  $('rollLabel').textContent = `${gift.name}${k > 1 ? ` · ${k}명` : ''}`;
+  $('rollLabel').textContent = `${tier > 1 ? stars(tier) + ' ' : ''}${gift.name}${k > 1 ? ` · ${k}명` : ''}`;
   roller.hidden = false;
   const num = $('rollNum');
   const t0 = performance.now();
@@ -254,8 +280,12 @@ async function draw() {
   lastDraw = { gift, ids };
   save();
 
+  if (tier >= 2) {
+    const fl = $('flash');
+    fl.classList.remove('go'); void fl.offsetWidth; fl.classList.add('go');
+  }
   showResult();
-  audio.fanfare();
+  audio.fanfare(tier);
   document.body.classList.remove('drawing');
   document.body.classList.add('showing');
 }
@@ -271,6 +301,9 @@ function showResult(rerender = false) {
   const nums = res.map((r) => r.number);
   if (!rerender) S3.reveal(...cardTextFor(gift, nums));
   else S3.updateCard(...cardTextFor(gift, nums));
+  const tier = tierOf(gift);
+  $('resCongrats').textContent = tier === 3 ? '🏆 대상 당첨을 축하합니다! 🏆' : tier === 2 ? '✨ 특별상 당첨을 축하합니다! ✨' : '🎉 축하합니다! 🎉';
+  $('result').className = 'glass t' + tier;
   $('resGift').innerHTML = `<b>${esc(gift.name)}</b> 당첨`;
   const chips = $('resChips');
   chips.className = 'chips ' + chipSizeClass(res.length);
@@ -320,7 +353,7 @@ function redrawOne(resultId) {
         chip.style.animation = 'none'; void chip.offsetWidth; chip.style.animation = '';
         audio.chime();
         S3.updateCard(...cardTextFor(lastDraw.gift, lastDraw.ids.map((id) => state.results.find((x) => x.id === id).number)));
-        S3.celebrate();
+        S3.celebrate(tierOf(lastDraw.gift) === 3);
       }
     }, 70);
   }
@@ -333,14 +366,14 @@ function closeResult() {
   $('result').hidden = true;
   document.body.classList.remove('showing');
   S3.close();
-  audio.duck(false);
+  audio.duck(1);
   busy = false;
   // 다음 선물로 자동 이동
   const g = lastDraw && lastDraw.gift;
   if (g && remainingOf(g) === 0) {
     const next = state.settings.gifts.find((x) => remainingOf(x) > 0);
     if (next) { state.currentGiftId = next.id; setTimeout(() => toast(`다음 선물: ${next.name}`), 400); }
-    else setTimeout(() => { toast('🎄 모든 선물 추첨이 끝났습니다! 메리 크리스마스! 🎄', 5000); S3.celebrate(); }, 500);
+    else setTimeout(() => { toast('🎄 모든 선물 추첨이 끝났습니다! 메리 크리스마스! 🎄', 5000); S3.celebrate(true); }, 500);
   }
   $('cntInput').value = 1;
   renderAll();
@@ -420,6 +453,7 @@ function renderGiftRows() {
     return `<div class="gift-row" data-i="${i}">
       <div class="ord"><button data-up="${i}" title="위로" ${i === 0 ? 'disabled' : ''}>▲</button><button data-down="${i}" title="아래로" ${i === draft.gifts.length - 1 ? 'disabled' : ''}>▼</button></div>
       <input type="text" data-name="${i}" value="${esc(g.name)}" placeholder="선물 이름">
+      <select data-tier="${i}" title="등급이 높을수록 연출이 화려해집니다">${[1, 2, 3].map((t) => `<option value="${t}" ${tierOf(g) === t ? 'selected' : ''}>${stars(t)} ${TIERS[t]}</option>`).join('')}</select>
       <input type="number" data-qty="${i}" value="${g.qty}" min="1" title="${used ? `이미 ${used}명 추첨됨` : ''}">
       <button class="del" data-delg="${i}" title="삭제">🗑</button>
     </div>`;
@@ -445,7 +479,7 @@ function saveSettings() {
   if (!Number.isFinite(start) || !Number.isFinite(end)) return toast('시작 번호와 끝 번호를 입력해 주세요.');
   if (Math.abs(end - start) > 100000) return toast('번호 범위가 너무 큽니다 (최대 10만 개).');
   const gifts = draft.gifts
-    .map((g) => ({ ...g, name: String(g.name || '').trim(), qty: Math.max(1, parseInt(g.qty, 10) || 1) }))
+    .map((g) => ({ ...g, name: String(g.name || '').trim(), qty: Math.max(1, parseInt(g.qty, 10) || 1), tier: tierOf(g) }))
     .filter((g) => g.name);
   if (!gifts.length) return toast('선물을 하나 이상 입력해 주세요.');
   state.settings = {
@@ -523,6 +557,7 @@ $('setDuration').oninput = (e) => ($('setDurationVal').textContent = e.target.va
 $('giftRows').addEventListener('input', (e) => {
   const t = e.target;
   if (t.dataset.name !== undefined) draft.gifts[+t.dataset.name].name = t.value;
+  if (t.dataset.tier !== undefined) draft.gifts[+t.dataset.tier].tier = +t.value;
   if (t.dataset.qty !== undefined) {
     draft.gifts[+t.dataset.qty].qty = t.value;
     const total = draft.gifts.reduce((s, g) => s + (+g.qty || 0), 0);
@@ -539,7 +574,7 @@ $('giftRows').addEventListener('click', (e) => {
   else if (b.dataset.delg !== undefined) { draft.gifts.splice(+b.dataset.delg, 1); renderGiftRows(); }
 });
 $('giftAdd').onclick = () => {
-  draft.gifts.push({ id: uid(), name: '', qty: 1 });
+  draft.gifts.push({ id: uid(), name: '', qty: 1, tier: 1 });
   renderGiftRows();
   const inputs = $('giftRows').querySelectorAll('input[type=text]');
   inputs[inputs.length - 1].focus();
@@ -547,16 +582,18 @@ $('giftAdd').onclick = () => {
 $('giftBulkToggle').onclick = () => {
   const b = $('giftBulk');
   b.hidden = !b.hidden;
-  if (!b.hidden) $('giftBulkText').value = draft.gifts.map((g) => `${g.name}, ${g.qty}`).join('\n');
+  if (!b.hidden) $('giftBulkText').value = draft.gifts.map((g) => `${g.name}, ${g.qty}, ${TIERS[tierOf(g)]}`).join('\n');
 };
 $('giftBulkApply').onclick = () => {
   const lines = $('giftBulkText').value.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+  const tierWord = { 1: 1, 2: 2, 3: 3, '일반': 1, '특별': 2, '대상': 3 };
   const gifts = lines.map((l) => {
-    const m = l.match(/^(.*?)[,\t]\s*(\d+)\s*(개|명)?$/);
+    const m = l.match(/^(.*?)[,\t]\s*(\d+)\s*(?:개|명)?\s*(?:[,\t]\s*(일반|특별|대상|[123]))?\s*$/);
     const name = (m ? m[1] : l).trim();
     const qty = m ? +m[2] : 1;
     const old = draft.gifts.find((g) => g.name === name);
-    return { id: old ? old.id : uid(), name, qty };
+    const tier = m && m[3] ? tierWord[m[3]] : old ? tierOf(old) : 1;
+    return { id: old ? old.id : uid(), name, qty, tier };
   }).filter((g) => g.name);
   if (!gifts.length) return toast('입력된 선물이 없습니다.');
   draft.gifts = gifts;
@@ -638,4 +675,11 @@ if (location.protocol.startsWith('http') && /^(127\.0\.0\.1|localhost)$/.test(lo
 }
 
 audio.sfx = state.settings.sfx;
+audio.onSong = (title) => { renderPanel(); if (!busy) toast(`♪ ${title}`, 2000); };
+// 배경 캐롤: 켜져 있으면 바로 재생 (브라우저가 막으면 첫 클릭·키 입력 때 시작)
+if (state.settings.bgm) {
+  audio.startBgm();
+  const kick = () => audio.unlock();
+  window.addEventListener('keydown', kick, { once: true });
+}
 renderAll();

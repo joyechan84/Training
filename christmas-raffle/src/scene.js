@@ -106,7 +106,7 @@ function starShape(outer, inner) {
   return shape;
 }
 
-export function createScene(canvas) {
+export function createScene(canvas, opts = {}) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.shadowMap.enabled = true;
@@ -127,7 +127,8 @@ export function createScene(canvas) {
   camera.position.copy(camPos);
 
   // ---------- 조명 ----------
-  scene.add(new THREE.HemisphereLight(0x9bb7ff, 0xe8eefc, 0.75));
+  const hemi = new THREE.HemisphereLight(0x9bb7ff, 0xe8eefc, 0.75);
+  scene.add(hemi);
   const moonLight = new THREE.DirectionalLight(0xc9d8ff, 1.3);
   moonLight.position.set(-8, 16, 10);
   moonLight.castShadow = true;
@@ -348,7 +349,7 @@ export function createScene(canvas) {
   card.visible = false;
   scene.add(card);
 
-  function drawCard(big, small, top) {
+  function drawCard(big, small, top, tier = 1) {
     const g = cardCanvas.getContext('2d');
     const W = cardCanvas.width, H = cardCanvas.height;
     g.clearRect(0, 0, W, H);
@@ -359,16 +360,31 @@ export function createScene(canvas) {
       g.arcTo(x, y + h, x, y, rad); g.arcTo(x, y, x + w, y, rad); g.closePath();
     };
     const gold = g.createLinearGradient(0, 0, W, H);
-    gold.addColorStop(0, '#fff1b0'); gold.addColorStop(0.5, '#e0a82e'); gold.addColorStop(1, '#fff1b0');
+    if (tier === 3) {
+      gold.addColorStop(0, '#fff7c8'); gold.addColorStop(0.25, '#ffb300'); gold.addColorStop(0.5, '#fff1b0'); gold.addColorStop(0.75, '#d98c00'); gold.addColorStop(1, '#fff7c8');
+    } else {
+      gold.addColorStop(0, '#fff1b0'); gold.addColorStop(0.5, '#e0a82e'); gold.addColorStop(1, '#fff1b0');
+    }
     rr(8, 8, W - 16, H - 16, r); g.fillStyle = gold; g.fill();
     rr(34, 34, W - 68, H - 68, r - 20);
     const bg = g.createLinearGradient(0, 0, 0, H);
     bg.addColorStop(0, '#fffaf0'); bg.addColorStop(1, '#ffe9c4');
     g.fillStyle = bg; g.fill();
     // 위쪽 리본 띠
-    g.fillStyle = '#c8102e';
+    if (tier === 3) {
+      const band = g.createLinearGradient(0, 34, 0, 184);
+      band.addColorStop(0, '#7a0019'); band.addColorStop(1, '#c8102e');
+      g.fillStyle = band;
+    } else g.fillStyle = tier === 2 ? '#1f4fa8' : '#c8102e';
     rr(34, 34, W - 68, 150, r - 20); g.fill();
     g.fillRect(34, 120, W - 68, 64);
+    if (tier >= 2) {
+      // 별 장식
+      g.fillStyle = '#ffd24a';
+      g.font = '900 40px sans-serif';
+      g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText('★'.repeat(tier), W / 2, 222);
+    }
     g.fillStyle = '#fff';
     g.textAlign = 'center'; g.textBaseline = 'middle';
     const font = '"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif';
@@ -405,7 +421,7 @@ export function createScene(canvas) {
   }
   scene.add(confetti);
   let confNext = 0;
-  function burst(n, origin, power = 1) {
+  let burst = function (n, origin, power = 1) {
     for (let k = 0; k < n; k++) {
       const i = confNext; confNext = (confNext + 1) % CONF;
       cp.set([origin.x + rand(-0.6, 0.6), origin.y + rand(0, 0.3), origin.z + rand(-0.6, 0.6)], i * 3);
@@ -415,8 +431,8 @@ export function createScene(canvas) {
       cw.set([rand(-9, 9), rand(-9, 9), rand(-9, 9)], i * 3);
       cl[i] = rand(3.5, 6);
     }
-  }
-  function rain(n) {
+  };
+  let rain = function (n) {
     for (let k = 0; k < n; k++) {
       const i = confNext; confNext = (confNext + 1) % CONF;
       cp.set([rand(-7, 7), rand(8, 11), rand(-2, 6)], i * 3);
@@ -425,6 +441,137 @@ export function createScene(canvas) {
       cw.set([rand(-6, 6), rand(-6, 6), rand(-6, 6)], i * 3);
       cl[i] = rand(5, 8);
     }
+  };
+
+  // 색종이 색을 등급에 맞게
+  const goldPalette = [0xffd24a, 0xfff1b0, 0xffb300, 0xffffff, 0xffe9a3].map((c) => new THREE.Color(c));
+  let confColors = confPalette;
+  function recolor(from, n) {
+    for (let k = 0; k < n; k++) confetti.setColorAt((from + k) % CONF, confColors[Math.floor(Math.random() * confColors.length)]);
+    confetti.instanceColor.needsUpdate = true;
+  }
+  const _burst = burst, _rain = rain;
+  burst = (n, o, pw) => { recolor(confNext, n); _burst(n, o, pw); };
+  rain = (n) => { recolor(confNext, n); _rain(n); };
+
+  // ---------- 불꽃놀이 ----------
+  const FW = 6000;
+  const fwPos = new Float32Array(FW * 3), fwCol = new Float32Array(FW * 3), fwBase = new Float32Array(FW * 3), fwVel = new Float32Array(FW * 3);
+  const fwLife = new Float32Array(FW), fwMax = new Float32Array(FW), fwKind = new Uint8Array(FW);
+  for (let i = 0; i < FW; i++) fwPos[i * 3 + 1] = -999;
+  const fwGeo = new THREE.BufferGeometry();
+  fwGeo.setAttribute('position', new THREE.BufferAttribute(fwPos, 3));
+  fwGeo.setAttribute('color', new THREE.BufferAttribute(fwCol, 3));
+  const fwPts = new THREE.Points(fwGeo, new THREE.PointsMaterial({ size: 0.3, map: radialTexture(), vertexColors: true, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false }));
+  fwPts.frustumCulled = false;
+  scene.add(fwPts);
+  let fwNext = 0;
+  function spark(x, y, z, vx, vy, vz, col, life, kind = 1) {
+    const i = fwNext; fwNext = (fwNext + 1) % FW;
+    fwPos.set([x, y, z], i * 3);
+    fwVel.set([vx, vy, vz], i * 3);
+    fwBase.set([col.r, col.g, col.b], i * 3);
+    fwLife[i] = fwMax[i] = life;
+    fwKind[i] = kind;
+    return i;
+  }
+  const fwColor = (h) => new THREE.Color().setHSL(h, 1, 0.6).multiplyScalar(2.6);
+  function rocket(x, z, hue) {
+    spark(x, 0.3, z, rand(-0.8, 0.8), rand(10.5, 12.5), rand(-0.4, 0.4), fwColor(hue), rand(1.05, 1.3), 2);
+  }
+  function explode(i) {
+    const j = i * 3;
+    const x = fwPos[j], y = fwPos[j + 1], z = fwPos[j + 2];
+    const c1 = new THREE.Color(fwBase[j], fwBase[j + 1], fwBase[j + 2]);
+    const c2 = Math.random() < 0.5 ? new THREE.Color(3, 2.6, 1.6) : fwColor(Math.random());
+    const n = 170;
+    const sp = rand(5, 7.5);
+    for (let k = 0; k < n; k++) {
+      const u = rand(-1, 1), a = rand(0, Math.PI * 2), r = Math.sqrt(1 - u * u);
+      const v = sp * rand(0.85, 1);
+      spark(x, y, z, r * Math.cos(a) * v, u * v, r * Math.sin(a) * v, k % 3 === 0 ? c2 : c1, rand(1.3, 2.3), 1);
+    }
+    if (opts.onBoom) opts.onBoom();
+  }
+  let fwQueue = [];
+  function show(count, seconds, delay = 0) {
+    for (let k = 0; k < count; k++) {
+      fwQueue.push({ at: now + delay + (k / count) * seconds + rand(0, 0.25), x: rand(-13, 13), z: rand(-12, -4), hue: Math.random() });
+    }
+  }
+  function swirl(n) {
+    // 상자 주변을 감아 오르는 금빛 입자
+    for (let k = 0; k < n; k++) {
+      const a = rand(0, Math.PI * 2), r = rand(1.6, 2.2);
+      spark(Math.cos(a) * r, rand(0, 0.5), 2.4 + Math.sin(a) * r, -Math.sin(a) * 2.2, rand(2, 4), Math.cos(a) * 2.2, new THREE.Color(3, 2.2, 0.8), rand(0.9, 1.6), 3);
+    }
+  }
+  function updateFireworks(dt, t) {
+    while (fwQueue.length && fwQueue[0].at <= now) {
+      const f = fwQueue.shift();
+      rocket(f.x, f.z, f.hue);
+    }
+    fwQueue.sort((a, b) => a.at - b.at);
+    const drag = Math.exp(-1.3 * dt);
+    for (let i = 0; i < FW; i++) {
+      if (fwLife[i] <= 0) continue;
+      const j = i * 3;
+      fwLife[i] -= dt;
+      const kind = fwKind[i];
+      if (kind === 2) {
+        fwVel[j + 1] -= 6 * dt;
+        if (Math.random() < 0.8) spark(fwPos[j], fwPos[j + 1], fwPos[j + 2], rand(-0.3, 0.3), rand(-1, 0), rand(-0.3, 0.3), new THREE.Color(fwBase[j] * 0.5, fwBase[j + 1] * 0.45, fwBase[j + 2] * 0.35), 0.4, 1);
+      } else if (kind === 3) {
+        // 소용돌이
+        const x = fwPos[j], z = fwPos[j + 2] - 2.4;
+        fwVel[j] = -z * 1.6; fwVel[j + 2] = x * 1.6;
+      } else {
+        fwVel[j + 1] -= 2.4 * dt;
+        fwVel[j] *= drag; fwVel[j + 1] *= drag; fwVel[j + 2] *= drag;
+      }
+      fwPos[j] += fwVel[j] * dt; fwPos[j + 1] += fwVel[j + 1] * dt; fwPos[j + 2] += fwVel[j + 2] * dt;
+      const f = Math.max(0, fwLife[i] / fwMax[i]);
+      const tw = kind === 1 && f < 0.4 ? (Math.random() < 0.5 ? 1.4 : 0.3) : 1;
+      const b = (kind === 2 ? 1 : f * f) * tw;
+      fwCol[j] = fwBase[j] * b; fwCol[j + 1] = fwBase[j + 1] * b; fwCol[j + 2] = fwBase[j + 2] * b;
+      if (fwLife[i] <= 0) {
+        if (kind === 2) explode(i);
+        fwPos[j + 1] = -999;
+        fwCol[j] = fwCol[j + 1] = fwCol[j + 2] = 0;
+      }
+    }
+    fwGeo.attributes.position.needsUpdate = true;
+    fwGeo.attributes.color.needsUpdate = true;
+  }
+
+  // ---------- 무대 조명 (특별·대상) ----------
+  const spotColors = [0xffd27a, 0xffffff, 0xff7a8a, 0x8ab8ff];
+  const spots = spotColors.map((col, i) => {
+    const light = new THREE.SpotLight(col, 0, 40, 0.22, 0.6, 1);
+    light.position.set(i % 2 ? 10 : -10, 15, i < 2 ? 7 : -1);
+    light.target.position.set(0, 0, 2.4);
+    scene.add(light, light.target);
+    const geo = new THREE.ConeGeometry(1.5, 18, 32, 1, true);
+    geo.translate(0, -9, 0);
+    geo.rotateX(-Math.PI / 2);
+    const mat = new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.FrontSide, fog: false });
+    const cone = new THREE.Mesh(geo, mat);
+    cone.position.copy(light.position);
+    scene.add(cone);
+    return { light, cone, mat, level: 0 };
+  });
+
+  // 바닥 충격파
+  const rings = [0, 1, 2].map(() => {
+    const m = new THREE.Mesh(new THREE.RingGeometry(0.85, 1, 64), new THREE.MeshBasicMaterial({ color: 0xffd27a, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }));
+    m.rotation.x = -Math.PI / 2;
+    m.position.set(0, 0.06, 2.4);
+    scene.add(m);
+    return { m, start: -99 };
+  });
+  function shockwave(delay = 0) {
+    const r = rings.find((x) => now - x.start > 1.8) || rings[0];
+    r.start = now + delay;
   }
 
   // ---------- 후처리 (빛 번짐) ----------
@@ -451,6 +598,8 @@ export function createScene(canvas) {
   let mode = 'idle'; // idle | charge | open | shown | closing
   let modeStart = 0, chargeDur = 5;
   let rainUntil = 0;
+  let tier = 1;
+  let dim = 1;
   let now = 0;
   const clock = new THREE.Clock();
   const tmpV = new THREE.Vector3();
@@ -474,8 +623,15 @@ export function createScene(canvas) {
     camLook.lerp(target.look, k);
     if (mode === 'charge') {
       const p = clamp01(mt / chargeDur);
-      const s = p * p * 0.05;
+      const s = p * p * 0.05 * (1 + (tier - 1) * 0.5);
       camera.position.set(camPos.x + rand(-s, s), camPos.y + rand(-s, s), camPos.z);
+      if (tier === 3) {
+        // 상자 주위를 한 바퀴 돌듯이
+        const ang = Math.sin(p * Math.PI) * 0.9;
+        const dx = camera.position.x, dz = camera.position.z - 2.4;
+        camera.position.x = dx * Math.cos(ang) + dz * Math.sin(ang);
+        camera.position.z = 2.4 - dx * Math.sin(ang) + dz * Math.cos(ang);
+      }
     } else camera.position.copy(camPos);
     camera.lookAt(camLook);
 
@@ -494,7 +650,9 @@ export function createScene(canvas) {
     const c = new THREE.Color();
     for (let i = 0; i < N_BULB; i++) {
       const b = 0.25 + 0.75 * (0.5 + 0.5 * Math.sin(t * blinkSpeed + bulbPhase[i]));
-      c.copy(bulbBase[i]).multiplyScalar(b);
+      if (tier === 3 && mode !== 'idle') c.setRGB(4, 2.8, 0.9).multiplyScalar(b);
+      else if (tier === 2 && mode === 'charge') c.copy(bulbBase[i]).multiplyScalar(b * 1.3);
+      else c.copy(bulbBase[i]).multiplyScalar(b);
       bulbs.setColorAt(i, c);
     }
     bulbs.instanceColor.needsUpdate = true;
@@ -504,6 +662,36 @@ export function createScene(canvas) {
 
     // 작은 선물 흔들림
     smallGifts.forEach((g, i) => { g.position.y = mode === 'charge' ? Math.abs(Math.sin(t * 18 + i)) * 0.04 * clamp01(mt / chargeDur) : 0; });
+
+    // 무대 조명: 특별·대상 추첨 때 주변을 어둡게 하고 스포트라이트
+    const pCharge = mode === 'charge' ? clamp01(mt / chargeDur) : 0;
+    const dimTarget = mode === 'charge' ? (tier === 3 ? 0.25 : tier === 2 ? 0.55 : 1) : (mode === 'open' || mode === 'shown') && tier === 3 ? 0.6 : 1;
+    dim += (dimTarget - dim) * (1 - Math.exp(-dt * 2));
+    hemi.intensity = 0.75 * dim;
+    moonLight.intensity = 1.3 * dim;
+    warm.intensity *= 0.5 + 0.5 * dim;
+    const nSpots = tier === 3 ? 4 : tier === 2 ? 2 : 0;
+    spots.forEach((sp, i) => {
+      const want = mode !== 'idle' && mode !== 'closing' && i < nSpots ? 1 : 0;
+      sp.level += (want - sp.level) * (1 - Math.exp(-dt * 3));
+      // 헤매다가 상자에 모이는 빛
+      const conv = mode === 'charge' ? pCharge * pCharge : 1;
+      const sx = Math.sin(t * (1.1 + i * 0.3) + i * 2) * 5 * (1 - conv);
+      const sz = 2.4 + Math.cos(t * (0.9 + i * 0.25) + i) * 4 * (1 - conv);
+      sp.light.target.position.set(sx, 0, sz);
+      sp.light.intensity = sp.level * 35;
+      sp.cone.lookAt(sx, 0, sz);
+      sp.mat.opacity = sp.level * 0.035;
+      sp.cone.visible = sp.level > 0.01;
+    });
+    if (tier === 3 && mode === 'charge' && Math.random() < 0.3 + pCharge) swirl(2);
+    if (tier >= 2 && mode === 'charge' && pCharge > 0.6 && Math.random() < 0.4) swirl(1);
+    rings.forEach((r) => {
+      const a = now - r.start;
+      if (a >= 0 && a < 1.6) { r.m.scale.setScalar(1 + a * (tier === 3 ? 12 : 8)); r.m.material.opacity = (1 - a / 1.6) * 0.9; }
+      else r.m.material.opacity = 0;
+    });
+    updateFireworks(dt, t);
 
     // 큰 상자
     const G = main.group, L = main.lid;
@@ -517,15 +705,16 @@ export function createScene(canvas) {
       beamMat.opacity *= 0.9;
     } else if (mode === 'charge') {
       const p = clamp01(mt / chargeDur);
-      const amp = 0.015 + p * p * 0.14;
+      const amp = (0.015 + p * p * 0.14) * (1 + (tier - 1) * 0.35);
       G.rotation.set(Math.cos(t * 31) * amp * 0.5, Math.sin(t * 2.5) * 0.15 * (1 - p), Math.sin(t * 43) * amp * 0.7);
       G.position.y = Math.abs(Math.sin(t * 22)) * amp * 1.2;
       G.scale.setScalar(1 + p * 0.08 + Math.sin(t * 30) * p * 0.015);
       L.position.set(lidHome.x, lidHome.y + Math.abs(Math.sin(t * 27)) * p * 0.22, lidHome.z);
       L.rotation.set(Math.sin(t * 19) * p * 0.06, 0, Math.cos(t * 23) * p * 0.06);
       main.boxMat.emissiveIntensity = p * p * 0.9;
-      giftLight.intensity = p * p * 30;
+      giftLight.intensity = p * p * 30 * (1 + (tier - 1) * 0.3);
       beamMat.opacity = p * p * 0.08;
+      beamMat.color.set(0xffe7a8);
     } else if (mode === 'open' || mode === 'shown') {
       G.rotation.set(0, 0, 0);
       G.position.y = 0;
@@ -536,20 +725,24 @@ export function createScene(canvas) {
       L.rotation.set(-o * 4.2, o * 1.5, -o * 1.8);
       L.visible = o < 1;
       main.boxMat.emissiveIntensity = Math.max(0.15, 0.9 - mt * 0.5);
-      giftLight.intensity = mt < 0.15 ? 120 : Math.max(18, 120 * Math.exp(-(mt - 0.15) * 2.2));
-      beamMat.opacity = Math.min(0.13, mt * 0.3) * (0.85 + Math.sin(t * 6) * 0.15);
+      const peak = 120 + (tier - 1) * 30;
+      giftLight.intensity = mt < 0.15 ? peak : Math.max(18, peak * Math.exp(-(mt - 0.15) * 2.2));
+      beamMat.opacity = Math.min(0.1 + tier * 0.03, mt * 0.3) * (0.85 + Math.sin(t * 6) * 0.15);
       beam.rotation.y = t * 0.4;
+      if (tier === 3) beamMat.color.setHSL((t * 0.15) % 1, 0.9, 0.75);
+      else if (tier === 2) beamMat.color.set(0xffd27a);
+      if (tier === 3 && mode === 'shown' && Math.random() < 0.15) swirl(1);
       // 카드 상승
       const q = clamp01((mt - 0.25) / 1.3);
       card.visible = true;
-      card.position.set(0, 1.4 + easeOutBack(q) * 3.6 + Math.sin(t * 1.6) * 0.05 * q, 2.6);
-      card.scale.setScalar((0.15 + 0.85 * easeOutBack(q)) * 0.85);
+      card.position.set(0, 1.4 + easeOutBack(q) * 3.5 + Math.sin(t * 1.6) * 0.05 * q, 2.4 + q * 1.8);
+      card.scale.setScalar((0.15 + 0.85 * easeOutBack(q)) * 0.72);
       card.quaternion.copy(camera.quaternion);
       card.rotateY(Math.sin(t * 1.2) * 0.08 * q);
       if (mode === 'open' && mt > 1.6) mode = 'shown';
     } else if (mode === 'closing') {
       const o = clamp01(mt / 0.7);
-      card.scale.setScalar(Math.max(0.001, 0.85 * (1 - easeOutCubic(o))));
+      card.scale.setScalar(Math.max(0.001, 0.72 * (1 - easeOutCubic(o))));
       card.position.y = 5.0 - o * 3.5;
       if (o >= 1) card.visible = false;
       // 뚜껑이 위에서 떨어져 닫힘
@@ -600,20 +793,44 @@ export function createScene(canvas) {
   loop();
 
   return {
-    startDraw(seconds) {
+    startDraw(seconds, t = 1) {
+      tier = t;
       chargeDur = Math.max(1, seconds);
       card.visible = false;
       setMode('charge');
     },
     reveal(big, small, top) {
-      drawCard(big, small, top);
+      drawCard(big, small, top, tier);
       setMode('open');
-      burst(260, new THREE.Vector3(0, 1.9, 2.4), 1);
-      setTimeout(() => burst(140, new THREE.Vector3(0, 1.9, 2.4), 0.8), 350);
-      rainUntil = now + 4;
+      const o = new THREE.Vector3(0, 1.9, 2.4);
+      confColors = tier === 1 ? confPalette : tier === 2 ? [...goldPalette, confPalette[0], confPalette[3]] : goldPalette;
+      if (tier === 1) {
+        burst(260, o, 1);
+        setTimeout(() => burst(140, o, 0.8), 350);
+        rainUntil = now + 4;
+      } else if (tier === 2) {
+        burst(320, o, 1.15);
+        setTimeout(() => burst(200, o, 0.9), 350);
+        shockwave();
+        show(6, 3.5, 0.2);
+        rainUntil = now + 6;
+      } else {
+        burst(400, o, 1.3);
+        setTimeout(() => burst(250, o, 1.0), 300);
+        setTimeout(() => burst(250, o, 1.1), 900);
+        shockwave(); shockwave(0.25); shockwave(0.5);
+        swirl(160);
+        show(5, 0.6, 0.05);
+        show(26, 9, 0.8);
+        rainUntil = now + 12;
+      }
     },
-    updateCard(big, small, top) { drawCard(big, small, top); },
-    celebrate() { burst(120, new THREE.Vector3(0, 1.9, 2.4), 0.9); rainUntil = now + 2; },
+    updateCard(big, small, top) { drawCard(big, small, top, tier); },
+    celebrate(big = false) {
+      burst(big ? 300 : 120, new THREE.Vector3(0, 1.9, 2.4), 0.9);
+      rainUntil = now + (big ? 6 : 2);
+      if (big) { show(14, 5); shockwave(); }
+    },
     close() { if (mode === 'open' || mode === 'shown') setMode('closing'); else if (mode === 'charge') setMode('idle'); },
     setBloom(on) { useBloom = !!on; },
     get mode() { return mode; },

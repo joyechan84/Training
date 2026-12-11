@@ -18,12 +18,18 @@
 </header>
 
 <nav id="toolbar">
-  <button id="btnBgm" title="배경음악 (M)">🎵</button>
+  <button id="btnBgm" title="배경 캐롤 (M)">🎵</button>
   <button id="btnSfx" title="효과음">🔊</button>
   <button id="btnResults" title="당첨 결과 (R)">📋<span id="resultCount" class="badge">0</span></button>
   <button id="btnSettings" title="설정 (S)">⚙️</button>
   <button id="btnFull" title="전체화면 (F)">⛶</button>
 </nav>
+
+<div id="intro" hidden>
+  <div class="intro-title" id="introTitle"></div>
+  <div class="intro-gift" id="introGift"></div>
+</div>
+<div id="flash"></div>
 
 <div id="roller" hidden>
   <div class="roll-label" id="rollLabel"></div>
@@ -49,7 +55,7 @@
 </section>
 
 <section id="result" class="glass" hidden>
-  <div class="congrats">🎉 축하합니다! 🎉</div>
+  <div class="congrats" id="resCongrats">🎉 축하합니다! 🎉</div>
   <div class="res-gift" id="resGift"></div>
   <div class="chips" id="resChips"></div>
   <div class="res-hint">당첨자가 자리에 없으면 번호 아래 <b>불참·다시뽑기</b>를 누르세요.</div>
@@ -94,17 +100,18 @@
 
       <fieldset>
         <legend>2. 선물 설정 <small>(위에서부터 차례로 추첨됩니다)</small></legend>
-        <div class="gift-head"><span></span><span>선물 이름</span><span>수량</span><span></span></div>
+        <div class="gift-head"><span></span><span>선물 이름</span><span>등급 (연출)</span><span>수량</span><span></span></div>
         <div id="giftRows"></div>
         <div class="gift-tools">
           <button id="giftAdd">＋ 선물 추가</button>
           <button id="giftBulkToggle" class="link">여러 개 한꺼번에 입력</button>
         </div>
         <div id="giftBulk" hidden>
-          <textarea id="giftBulkText" rows="6" placeholder="한 줄에 하나씩 '선물 이름, 수량'&#10;예)&#10;행운상 · 과자 선물세트, 10&#10;1등 · 특별 선물, 1"></textarea>
+          <textarea id="giftBulkText" rows="6" placeholder="한 줄에 하나씩 '선물 이름, 수량, 등급'&#10;등급은 일반·특별·대상 (생략하면 일반)&#10;예)&#10;행운상 · 과자 선물세트, 10&#10;1등 · 특별 선물, 1, 대상"></textarea>
           <button id="giftBulkApply">이 목록으로 바꾸기</button>
         </div>
         <p class="help" id="giftSummary"></p>
+        <p class="help">등급 ★ 일반: 기본 연출 · ★★ 특별: 무대 조명, 불꽃놀이, 금빛 색종이 · ★★★ 대상: 어두워진 무대, 회전 카메라, 웅장한 팡파레와 대형 불꽃놀이</p>
       </fieldset>
 
       <fieldset>
