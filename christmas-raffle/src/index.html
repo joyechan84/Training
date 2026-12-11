@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>성탄 선물 추첨</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E">
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="nowebgl" hidden>이 컴퓨터에서 3D 그래픽(WebGL)을 쓸 수 없어 배경 애니메이션 없이 실행합니다.</div>
+
+<header id="hero">
+  <div class="sub" id="subtitleText">Merry Christmas</div>
+  <h1 id="titleText">성탄 축하 발표회</h1>
+</header>
+
+<nav id="toolbar">
+  <button id="btnBgm" title="배경음악 (M)">🎵</button>
+  <button id="btnSfx" title="효과음">🔊</button>
+  <button id="btnResults" title="당첨 결과 (R)">📋<span id="resultCount" class="badge">0</span></button>
+  <button id="btnSettings" title="설정 (S)">⚙️</button>
+  <button id="btnFull" title="전체화면 (F)">⛶</button>
+</nav>
+
+<div id="roller" hidden>
+  <div class="roll-label" id="rollLabel"></div>
+  <div class="roll-num" id="rollNum">0</div>
+</div>
+
+<section id="panel" class="glass">
+  <div class="gift-pick">
+    <label for="giftSelect">이번 선물</label>
+    <select id="giftSelect"></select>
+    <div class="meta"><span id="remainText"></span><span class="dot">·</span><span id="poolText"></span></div>
+  </div>
+  <div class="count-pick">
+    <label for="cntInput">한 번에 뽑을 수</label>
+    <div class="stepper">
+      <button id="cntMinus" aria-label="줄이기">−</button>
+      <input id="cntInput" type="number" min="1" value="1">
+      <button id="cntPlus" aria-label="늘리기">+</button>
+    </div>
+    <button id="cntAll" class="link">남은 수량 전부</button>
+  </div>
+  <button id="drawBtn" class="draw-btn"><span>🎁 추첨하기</span><small>Space / Enter</small></button>
+</section>
+
+<section id="result" class="glass" hidden>
+  <div class="congrats">🎉 축하합니다! 🎉</div>
+  <div class="res-gift" id="resGift"></div>
+  <div class="chips" id="resChips"></div>
+  <div class="res-hint">당첨자가 자리에 없으면 번호 아래 <b>불참·다시뽑기</b>를 누르세요.</div>
+  <div class="res-actions"><button id="resOk" class="primary">확인 <small>Space</small></button></div>
+</section>
+
+<aside id="drawer" class="glass" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>📋 당첨 결과</h2>
+    <button class="icon" id="drawerClose" aria-label="닫기">✕</button>
+  </div>
+  <div id="drawerBody"></div>
+  <div class="drawer-foot">
+    <button id="btnCsv">CSV 저장</button>
+    <button id="btnCopy">텍스트 복사</button>
+    <button id="btnResetResults" class="danger">결과 초기화</button>
+  </div>
+</aside>
+
+<div id="settings" class="modal" hidden>
+  <div class="modal-card glass">
+    <div class="modal-head">
+      <h2>⚙️ 추첨 설정</h2>
+      <button class="icon" id="setClose" aria-label="닫기">✕</button>
+    </div>
+    <div class="modal-body">
+      <fieldset>
+        <legend>행사</legend>
+        <label class="row">제목 <input id="setTitle" type="text" maxlength="40"></label>
+        <label class="row">부제 <input id="setSubtitle" type="text" maxlength="40"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>1. 번호 설정</legend>
+        <div class="row2">
+          <label class="row">시작 번호 <input id="setStart" type="number"></label>
+          <label class="row">끝 번호 <input id="setEnd" type="number"></label>
+        </div>
+        <label class="row">제외할 번호 <input id="setExclude" type="text" placeholder="예) 3, 7, 20-25"></label>
+        <p class="help">쉼표로 구분하고, 범위는 <b>20-25</b>처럼 적으세요. <span id="setPoolPreview"></span></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. 선물 설정 <small>(위에서부터 차례로 추첨됩니다)</small></legend>
+        <div class="gift-head"><span></span><span>선물 이름</span><span>수량</span><span></span></div>
+        <div id="giftRows"></div>
+        <div class="gift-tools">
+          <button id="giftAdd">＋ 선물 추가</button>
+          <button id="giftBulkToggle" class="link">여러 개 한꺼번에 입력</button>
+        </div>
+        <div id="giftBulk" hidden>
+          <textarea id="giftBulkText" rows="6" placeholder="한 줄에 하나씩 '선물 이름, 수량'&#10;예)&#10;행운상 · 과자 선물세트, 10&#10;1등 · 특별 선물, 1"></textarea>
+          <button id="giftBulkApply">이 목록으로 바꾸기</button>
+        </div>
+        <p class="help" id="giftSummary"></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>추첨 방식</legend>
+        <label class="check"><input id="setAllowDup" type="checkbox"> 한 번호가 여러 번 당첨될 수 있음</label>
+        <label class="row">추첨 연출 시간 <span class="range"><input id="setDuration" type="range" min="2" max="12" step="1"><b id="setDurationVal"></b>초</span></label>
+        <label class="check"><input id="setBloom" type="checkbox"> 빛 번짐 효과 (컴퓨터가 느리면 끄세요)</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>저장 · 불러오기</legend>
+        <div class="btns">
+          <button id="btnExport">설정·결과 파일로 저장</button>
+          <button id="btnImport">파일에서 불러오기</button>
+          <input id="importFile" type="file" accept=".json,application/json" hidden>
+          <button id="btnDefaults" class="danger">처음 상태로</button>
+        </div>
+        <p class="help">설정과 결과는 이 컴퓨터에 자동 저장되어, 프로그램을 다시 켜도 유지됩니다.</p>
+      </fieldset>
+    </div>
+    <div class="modal-foot">
+      <button id="setCancel">취소</button>
+      <button id="setSave" class="primary">저장</button>
+    </div>
+  </div>
+</div>
+
+<div id="confirm" class="modal" hidden>
+  <div class="modal-card glass small">
+    <p id="confirmText"></p>
+    <div class="modal-foot"><button id="confirmNo">취소</button><button id="confirmYes" class="primary">확인</button></div>
+  </div>
+</div>
+
+<div id="toast"></div>
+<script>/*__JS__*/</script>
+</body>
+</html>

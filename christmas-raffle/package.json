@@ -1,0 +1,17 @@
+{
+  "name": "christmas-raffle",
+  "version": "1.0.0",
+  "description": "성탄 선물 추첨 프로그램",
+  "scripts": {
+    "build": "node build.mjs",
+    "exe": "node build.mjs && cd launcher && GOOS=windows GOARCH=amd64 go build -trimpath -ldflags \"-s -w -H windowsgui\" -o ../dist/ChristmasRaffle.exe ."
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  },
+  "private": true,
+  "type": "module"
+}
