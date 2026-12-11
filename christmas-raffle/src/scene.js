@@ -388,7 +388,7 @@ export function createScene(canvas, opts = {}) {
     g.fillStyle = '#fff';
     g.textAlign = 'center'; g.textBaseline = 'middle';
     const font = '"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif';
-    let fs = 54;
+    let fs = 68;
     g.font = `800 ${fs}px ${font}`;
     while (g.measureText(top).width > W - 120 && fs > 24) { fs -= 2; g.font = `800 ${fs}px ${font}`; }
     g.fillText(top, W / 2, 110);

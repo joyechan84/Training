@@ -22,6 +22,7 @@ const DEFAULT = () => ({
     allowDup: false,
     duration: 5,
     bloom: true,
+    giftFont: 150,
     sfx: true,
     bgm: true,
     ver: 2,
@@ -150,6 +151,18 @@ function renderHeader() {
   $('titleText').textContent = state.settings.title || '';
   $('subtitleText').textContent = state.settings.subtitle || '';
   document.title = `${state.settings.title || '성탄'} · 선물 추첨`;
+  applyGiftFont();
+}
+
+function applyGiftFont() {
+  const v = Math.min(250, Math.max(100, +state.settings.giftFont || 150));
+  document.documentElement.style.setProperty('--gs', v / 100);
+}
+function nudgeGiftFont(d) {
+  state.settings.giftFont = Math.min(250, Math.max(100, (+state.settings.giftFont || 150) + d));
+  applyGiftFont();
+  save();
+  toast(`선물 이름 글자 크기 ${state.settings.giftFont}%`, 1200);
 }
 
 function renderPanel() {
@@ -440,6 +453,8 @@ function openSettings() {
   $('setDuration').value = draft.duration;
   $('setDurationVal').textContent = draft.duration;
   $('setBloom').checked = draft.bloom;
+  $('setGiftFont').value = draft.giftFont;
+  $('setGiftFontVal').textContent = draft.giftFont;
   $('giftBulk').hidden = true;
   renderGiftRows();
   updatePoolPreview();
@@ -493,6 +508,7 @@ function saveSettings() {
     allowDup: $('setAllowDup').checked,
     duration: +$('setDuration').value,
     bloom: $('setBloom').checked,
+    giftFont: +$('setGiftFont').value,
   };
   if (scene3d) scene3d.setBloom(state.settings.bloom);
   closeSettings();
@@ -549,11 +565,15 @@ $('btnResetResults').onclick = async () => {
 };
 
 $('btnSettings').onclick = openSettings;
-function closeSettings() { $('settings').hidden = true; if (document.activeElement) document.activeElement.blur(); }
+function closeSettings() { $('settings').hidden = true; applyGiftFont(); if (document.activeElement) document.activeElement.blur(); }
 $('setClose').onclick = $('setCancel').onclick = closeSettings;
 $('setSave').onclick = saveSettings;
 ['setStart', 'setEnd', 'setExclude', 'setAllowDup'].forEach((id) => $(id).addEventListener('input', updatePoolPreview));
 $('setDuration').oninput = (e) => ($('setDurationVal').textContent = e.target.value);
+$('setGiftFont').oninput = (e) => {
+  $('setGiftFontVal').textContent = e.target.value;
+  document.documentElement.style.setProperty('--gs', e.target.value / 100);
+};
 $('giftRows').addEventListener('input', (e) => {
   const t = e.target;
   if (t.dataset.name !== undefined) draft.gifts[+t.dataset.name].name = t.value;
@@ -650,6 +670,8 @@ document.addEventListener('keydown', (e) => {
     return;
   }
   if (typing && e.key !== 'Enter') return;
+  if (e.key === '+' || e.key === '=') { e.preventDefault(); return nudgeGiftFont(10); }
+  if (e.key === '-' || e.key === '_') { e.preventDefault(); return nudgeGiftFont(-10); }
   if (e.key === ' ' || e.key === 'Enter') {
     e.preventDefault();
     if (!$('result').hidden) closeResult();
