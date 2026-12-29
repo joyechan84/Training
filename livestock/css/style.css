@@ -101,13 +101,25 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
 .chip .n { color: var(--muted); font-size: .8rem; margin-left: 4px; font-variant-numeric: tabular-nums; }
 
 .day-head { font-size: .92rem; color: var(--muted); margin: 16px 0 8px; font-weight: 700; }
-.news-item {
-  display: block; background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-  padding: 14px 16px; margin-bottom: 10px; text-decoration: none; color: inherit;
+.news-item { background: var(--card); border: 1px solid var(--border); border-radius: 14px; margin-bottom: 10px; overflow: hidden; }
+.news-item.open, .news-item:hover { border-color: var(--accent); }
+.news-head {
+  display: block; width: 100%; text-align: left; background: none; border: none; color: inherit;
+  padding: 14px 16px; cursor: pointer; font-family: inherit; font-size: inherit;
 }
-.news-item:hover { border-color: var(--accent); }
+.chev { margin-left: auto; color: var(--accent); font-weight: 700; }
+.has-sum { color: var(--accent); }
+.news-body { padding: 0 16px 16px; border-top: 1px solid var(--border); }
+.news-body .sum { margin: 12px 0 0; padding-left: 20px; font-size: 1.02rem; }
+.news-body .sum li { margin-bottom: 6px; }
+.news-body .lead { margin: 12px 0 0; }
+.impact { background: var(--accent-soft); border-radius: 10px; padding: 10px 12px; margin: 10px 0 0; font-size: .98rem; }
+.orig { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+.go {
+  display: block; text-align: center; margin-top: 12px; padding: 12px; border-radius: 12px;
+  background: var(--accent); color: #fff; font-weight: 700; text-decoration: none;
+}
 .news-item h3 { margin: 0; font-size: 1.08rem; font-weight: 700; line-height: 1.45; }
-.news-item p { margin: 6px 0 0; font-size: .95rem; color: var(--muted); }
 .meta { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; font-size: .82rem; color: var(--muted); margin-top: 8px; }
 .tier { border-radius: 6px; padding: 1px 7px; font-weight: 700; }
 .tier-gov { background: var(--gov-bg); color: var(--gov); }

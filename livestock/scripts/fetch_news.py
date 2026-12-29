@@ -85,8 +85,16 @@ LIVESTOCK_RE = re.compile(
 # 농장 경영과 무관한 행사·홍보성 기사와 기관 소개 페이지는 제외
 NOISE_RE = re.compile(
     r"후원|기부|나눔|봉사|표창|수상|장학금|성금|위문|사랑의|감사패|기념식|취임|신년사|인사\b|부고|"
-    r"양식어|수산과학|어업인|어선|동물용 의약품 정보|^홈\b|사이트맵|채용|입찰"
+    r"양식어|수산과학|어업인|어선|동물용 의약품 정보|^홈\b|사이트맵|채용|입찰|합격자|공무직"
 )
+
+
+def is_stale_or_noise(title: str) -> bool:
+    """행사·인사 등 잡음 기사이거나, 제목에 2년 이상 지난 연도가 있는 옛 자료인지."""
+    if NOISE_RE.search(title):
+        return True
+    years = [int(y) for y in re.findall(r"(?<!\d)(20\d\d)(?!\d)", title)]
+    return bool(years) and max(years) < datetime.now(KST).year - 1
 
 CATEGORIES = [
     ("방역·질병", r"방역|구제역|조류인플루엔자|고병원성|AI\b|럼피스킨|아프리카돼지열병|ASF|전염병|살처분|백신|avian|influenza|disease|outbreak|animal health"),
@@ -159,7 +167,7 @@ def parse_feed(raw: bytes, src: dict) -> list[dict]:
         # Google News 제목은 "제목 - 언론사" 형식
         if publisher and title.endswith(" - " + publisher):
             title = title[: -len(" - " + publisher)].strip()
-        if not LIVESTOCK_RE.search(title + " " + desc) or NOISE_RE.search(title):
+        if not LIVESTOCK_RE.search(title + " " + desc) or is_stale_or_noise(title):
             continue
         # Google News 요약은 제목 반복이 대부분이므로 버린다
         if "news.google.com" in src["url"] and desc.startswith(title[:20]):
@@ -204,9 +212,10 @@ def main() -> int:
 
     cutoff = now - timedelta(days=MAX_AGE_DAYS)
     seen, merged = set(), []
-    for item in fresh + existing:
+    # 기존 항목을 먼저 두어 요약·번역 필드가 새로 받은 같은 기사로 덮이지 않게 한다
+    for item in existing + fresh:
         key = norm_title(item["title"])
-        if key in seen:
+        if key in seen or is_stale_or_noise(item["title"]):
             continue
         pub = parse_date(item.get("published"))
         if pub and pub < cutoff:

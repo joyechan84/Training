@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-29T09:42:07.865173+09:00",
+ "updated": "2026-12-29T10:06:57.683453+09:00",
  "sources": [
   {
    "source": "농림축산식품부",
    "ok": true,
-   "count": 99
+   "count": 97
   },
   {
    "source": "농촌진흥청·국립축산과학원",
    "ok": true,
-   "count": 77
+   "count": 76
   },
   {
    "source": "농림축산검역본부",
@@ -18,13 +18,13 @@
   },
   {
    "source": "축산물품질평가원",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "한국농촌경제연구원",
    "ok": true,
-   "count": 78
+   "count": 70
   },
   {
    "source": "대한민국 정책브리핑",
@@ -34,7 +34,7 @@
   {
    "source": "연합뉴스",
    "ok": true,
-   "count": 17
+   "count": 19
   },
   {
    "source": "농민신문",
@@ -54,20 +54,50 @@
   {
    "source": "FAO (유엔식량농업기구)",
    "ok": true,
-   "count": 91
+   "count": 84
   },
   {
    "source": "WOAH (세계동물보건기구)",
    "ok": true,
-   "count": 82
+   "count": 80
   },
   {
    "source": "USDA (미국 농무부)",
    "ok": true,
-   "count": 74
+   "count": 68
   }
  ],
  "items": [
+  {
+   "title": "표시 없이 한우·돼지갈비 판매 목적 보관…대전서 4곳 적발",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NTmFwUkVaQkdxYVUwVklhbG9fZWxxejd2OHhPQklxaDB4VWkxRzdfNFZ6SVV0aERjNEJrUHpYWjVfUTVxNWFZUU54ODB5SHQxNG8zczgwSnNMMmfSAWBBVV95cUxOSS10MkxVemdFTTloV3huVThBNHVYN0ZoYW5CMDFCcDB0WUVJUFM4UXM0bzZSREczQ3VQTmpqOXI0aG5xeVRERUJZOW9vT3ZvNENlSnJUV1l6TWUtbkNPYXU?oc=5",
+   "summary": "",
+   "source": "연합뉴스",
+   "publisher": "연합뉴스",
+   "tier": "press",
+   "region": "kr",
+   "category": "한우·소",
+   "published": "2026-12-29T09:36:18+09:00",
+   "firstSeen": "2026-12-29T09:46:30.801236+09:00",
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261229046400063",
+   "lead": "시 특사경에 따르면 적발된 업체 중 3곳은 가정과 식당에서 많이 소비하는 한우 우둔·한우 치마양지, 돈 전지·돈 목살, 돼지 등갈비를 무표시 상태로 보관하고 있었다. 업체 1곳은 손쉽게 데워 먹는 가정간편식 형태의 한우고기곰탕(식육추출가공품)을 표시 없이 보관해 둔 것으로 나타났다."
+  },
+  {
+   "title": "독립기념관, 미주 독립운동 재정 사료 담은 문서집 발간",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KTkZVaEpHdElxR1JVNDNMY0hHaFBmWnFWRzJORHh3ZEZnN3FtZEZ0MVNWM2VnS1paa2ZGLWJHNnUwTHdicVNTSlhWMXRaZDlpUjZUdkRMaWN2S0XSAWBBVV95cUxNbUEtMzhHZGU4bHM2amU3cy14VlhpeHd3Y0NWajJuT3lLd2k5YllidkdGeGVVeEt6Wl9ZbXN0NDRESTB2VXJsQ1hUbFZKdGVLZzZZdWN3ZS03cHVGcmVZX3M?oc=5",
+   "summary": "",
+   "source": "연합뉴스",
+   "publisher": "연합뉴스",
+   "tier": "press",
+   "region": "kr",
+   "category": "일반",
+   "published": "2026-12-29T09:32:38+09:00",
+   "firstSeen": "2026-12-29T09:46:30.801236+09:00",
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261229042900063",
+   "lead": "이 책자는 2019년 미국 소재 대한인국민회기념재단으로부터 대여받은 자료 가운데 재정 관련 서신 150건을 판독하고 번역해 수록했다. 수록 문서에는 미주 지역 독립운동가들이 독립운동 방안을 논의한 내용과 의연금을 보낸 한인들의 명단 등이 담겨 있다."
+  },
   {
    "title": "농림축산검역본부-축산신문 공동기획 ‘항생제 내성 관리'",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mU2VIblIyelFqMkE5YXJpZE1JdnFoV1Rwb3JDNWxHM045dVlaSWhDOXktdEYxdUN5MkdMS3RmYkZ1OUZqeVo5cXZuMlpHZ3h1dlctcDNxVF91dzM4S1hqcTdQVXZZUzkz?oc=5",
@@ -78,7 +108,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-29T08:42:10+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.chuksannews.co.kr/news/article.html?no=275373",
+   "lead": "반려동물과 함께 산책하고 잠을 자는 모습은 이제 우리 주변에서 쉽게 볼 수 있는 일상이다. 반려동물을 가족의 일원으로 여기는 인식이 확산되고 동물 의료서비스가 발전하면서 반려동물의 건강과 함께 항생제 내성 관리의 중요성도 높아지고 있다."
   },
   {
    "title": "“돼지 1마리 6800원·달걀 1개 1.8원 지급”…새해 ‘동물복지축산 직불제’ 시범 도입",
@@ -90,7 +123,10 @@
    "region": "kr",
    "category": "양돈",
    "published": "2026-12-29T06:02:12+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.nongmin.com/article/20261228500605",
+   "lead": "새해부터 ‘동물복지축산 직불제’가 3년간 시범 시행된다. 농림축산식품부는 2027년 동물복지축산 직불제 시범사업을 추진한다고 29일 밝혔다."
   },
   {
    "title": "농식품부, 동물복지축산 직불제 시범 사업 추진…소득 감소 보전",
@@ -102,7 +138,10 @@
    "region": "kr",
    "category": "정책·제도",
    "published": "2026-12-29T06:00:13+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261228127700030",
+   "lead": "시범 사업 대상은 동물복지축산 인증 농장 가운데 일반 농가보다 소득 감소 폭이 크고, 인증제 참여율이 높은 돼지와 산란계 농가다."
   },
   {
    "title": "2026년도 가축인공수정사 면허 실기시험 시행계획 공고",
@@ -114,7 +153,18 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-29T02:30:50+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.rda.go.kr/board/board.do?boardId=ancmtt&prgId=nei_ancmttEntry&menu_id=pun&currPage=4&dataNo=100000812576&mode=updateCnt&searchKey=&searchVal=",
+   "lead": "2026년도 가축인공수정사 면허 실기시험 시행계획을 다음과 같이 공고합니다. - 시험일시: 2026.",
+   "title_ko": "2026년도 가축인공수정사 면허 실기시험 시행계획 공고",
+   "ai_summary": [
+    "2026년도 가축인공수정사 면허 실기시험이 8월 29일(토) 13:00~18:00에 치러집니다.",
+    "응시자는 12:30까지 응시자대기실에 들어가야 합니다.",
+    "시험 전에 공고 첨부파일의 유의사항을 꼭 읽어야 합니다."
+   ],
+   "impact": "가축인공수정사 면허 실기시험에 응시하는 농장주는 시험 날짜와 입실 시간을 미리 확인해 두어야 합니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "경북 고령 돈사에 불…돼지 1천20마리 폐사(종합)",
@@ -126,7 +176,10 @@
    "region": "kr",
    "category": "양돈",
    "published": "2026-12-28T21:25:31+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261228161751053",
+   "lead": "화재로 돈사 4개 동 중 1개 동이 모두 불에 타고, 다른 1개 동이 절반가량 탔다. 또 새끼 돼지 320마리와 육성 돼지 700마리 등 돼지 1천20마리가 폐사했다."
   },
   {
    "title": "“얘들아, 한우불고기버거로 행복한 연말 보내렴”",
@@ -138,7 +191,10 @@
    "region": "kr",
    "category": "한우·소",
    "published": "2026-12-28T17:38:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.nongmin.com/article/20261228500443",
+   "lead": "전국한우협회와 나눔축산운동본부, 롯데GRS 3곳은 연말을 맞아 홀트아동복지회에 1200만원 상당의 ‘롯데리아 한우불고기버거세트’ 쿠폰 1160여장을 기탁했다고 28일 밝혔다. 행사는 농가·정부가 합심해 조성한 한우자조금을 활용한 ‘사랑의 한우 나눔’ 사회공헌사업으로 추진됐다."
   },
   {
    "title": "철원군, 축산악취 저감 교육·민관협의회 잇따라 개최",
@@ -150,7 +206,9 @@
    "region": "kr",
    "category": "환경·분뇨",
    "published": "2026-12-28T17:32:43+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://cb.yna.co.kr/gate/big5/m-cn.yna.co.kr/view/AKR20261223141000062"
   },
   {
    "title": "구제역, 청주·충주 방역지역 내 예찰 검사 과정서 추가 확인",
@@ -162,7 +220,10 @@
    "region": "kr",
    "category": "방역·질병",
    "published": "2026-12-28T12:02:51+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334513",
+   "lead": "충북 청주와 충주 방역지역 내 농장에 대한 예찰 강화 검사에서 구제역이 추가 확인됐다. 구제역 중앙사고수습본부(이하 중수본)는 지난 25일 충북 청주, 충주 방역지역 내 돼지와 염소농장에 대한 예찰 강화 검사에서 구제역이 추가 확인돼 방역관리를 강화한다고 밝혔다."
   },
   {
    "title": "판로 넓히고 거래방식 다양…해외 축산물 온라인 경매 동향",
@@ -174,7 +235,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-28T11:24:22+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334510",
+   "lead": "축산물품질평가원은 지난 24일 해외 주요국의 축산물 온라인 경매·도매거래 제도와 정책을 조사한 ‘2026 해외 축산물 온라인 경매·도매거래 동향 및 운영모델 분석’ 보고서를 발간했다. 이번 보고서는 정보통신기술과 유통 환경 변화에 따라 현장 중심에서 이미지·영상 기반 상품 확인, 원격 응찰, 원격지 상장 등으로 다양화되고 있는 해외 축산물 온라인 경매 운영모델을 살펴보고 국내 축산물 온라인 경매의 활성화와 제도적 발전 방향을 "
   },
   {
    "title": "'구제역 확산 방지 총력'…충북도지사 특별지시 시달",
@@ -186,7 +250,10 @@
    "region": "kr",
    "category": "방역·질병",
    "published": "2026-12-28T11:11:15+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261228070500064",
+   "lead": "이달 17일 청주와 충주의 돼지농장에서 구제역 발생한 데 이어 25일 방역대 내 농장에서 추가 발생이 확인된 데 따른 조처다. 신용한 지사는 특별지시를 통해 \"구제역 예방을 위해선 철저한 백신 접종과 더불어 농장 내 바이러스 유입 방지를 위해 외부인, 차량 출입통제 및 꼼꼼한 소독이 병행돼야 한다\"면서 \"빈틈없는 방역망 구축을 위해 전 행정력을 집중해 달라\"고 주문했다."
   },
   {
    "title": "강원한우·강원우유·감자빵, 지역 대표 브랜드 상생협력 나선다",
@@ -198,7 +265,10 @@
    "region": "kr",
    "category": "한우·소",
    "published": "2026-12-28T10:46:39+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334488",
+   "lead": "농협경제지주 강원본부(본부장 김병용)는 지난 24일 농업회사법인 밭㈜, 강원한우조합공동사업법인, 춘천철원화천양구축산농협(조합장 이중호)과 함께 강원 농축산물의 부가가치 제고를 위한 상생협력 업무협약을 체결했다. 이번 협약은 강원한우·강원우유와 지역 대표 관광 먹거리인 감자빵을 연계해 새로운 상품과 소비 가치를 창출하고 지역 농축산물의 경쟁력 및 농가 소득을 높이기 위해 마련됐다."
   },
   {
    "title": "인제축협, 축산물판매장 원통점·현리점 새단장 이전 개점",
@@ -210,7 +280,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-28T10:46:25+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334490",
+   "lead": "인제축협(조합장 조동환)이 지역 축산농가의 소득 증대와 소비자 편의 향상을 위해 축산물 전문판매장 2개소를 새롭게 단장하고 이전 개점했다. 인제축협은 기존 축산물 전문판매장의 노후화된 시설과 열악한 운영 환경을 개선하기 위해 원통점과 현리점의 이전을 추진했으며, 지난 12월 24일 새로운 시설에서 본격적인 영업을 시작했다."
   },
   {
    "title": "퇴직 수의직 공무원 ’가축방역관 위촉‘ 가능",
@@ -222,7 +295,10 @@
    "region": "kr",
    "category": "방역·질병",
    "published": "2026-12-28T09:58:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334480",
+   "lead": "농림축산식품부(이하 농식품부)는 지방정부의 가축방역 인력 공백을 해소하기 위해 적극행정위원회 심의·의결을 거쳐 지방자치단체의 장이 퇴직 수의직 공무원을 가축방역관으로 위촉할 수 있도록 했다. 농식품부에 따르면 일선 시·군에서는 가축방역관 결원이 지속되고 신규 공중방역수의사도 급감하면서 가축전염병 예방과 발생 대응에 어려움을 겪어 왔다."
   },
   {
    "title": "서울우유, 내년 사업계획 확정…시장 경쟁력 강화할 것",
@@ -234,7 +310,10 @@
    "region": "kr",
    "category": "낙농",
    "published": "2026-12-28T09:38:10+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334479",
+   "lead": "서울우유협동조합이 지난 23일, 24일 양일간 본조합 대강당에서 내년 사업계획을 결정하는 임시대의원회를 개최하고 사업 규모 약 2조4000억 원을 최종 의결했다고 28일 밝혔다. 내년 서울우유의 경영목표는 ‘더 강한 서울우유, 시장 경쟁력 강화 및 신성장 사업영역 확대를 통한 미래 경쟁력 확보’로 결정됐다."
   },
   {
    "title": "울산 유통 한우 검사 결과 '모두 진짜'…이력 불일치는 9건 적발",
@@ -246,7 +325,10 @@
    "region": "kr",
    "category": "한우·소",
    "published": "2026-12-28T09:05:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261227053600057",
+   "lead": "이 검사는 한우로 표기돼 유통되는 소고기의 대립유전자로 검증해 실제 한우가 맞는지 확인하는 것이다. 보건환경연구원은 올해 1월부터 이달까지 구·군 친환경급식지원센터와 식육판매업소 등에서 수거한 416건을 검사했다."
   },
   {
    "title": "청주·충주서 구제역 추가 발생…방역관리 강화",
@@ -258,7 +340,10 @@
    "region": "kr",
    "category": "방역·질병",
    "published": "2026-12-28T08:52:34+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.chuksannews.co.kr/news/article.html?no=275371",
+   "lead": "[축산신문 김수형 기자] 충북 청주와 충주지역 구제역 방역대 내 농장 5곳에서 구제역이 추가 발생하면서 방역당국이 차단방역을 한층 강화하고 나섰다. 구제역 중앙사고수습본부(본부장 송미령 농림축산식품부 장관)는 지난 25일 충북 청주와 충주 방역지역 내 농장에 대한 예찰 검사 과정에서 돼지농장 1곳과 염소농장 4곳 등 총 5곳에서 구제역 양성축 151두를 확인했다고 밝혔다."
   },
   {
    "title": "[농협사료 우수농장] 김두련 경북 의성 다인농장 대표를 만나다",
@@ -270,7 +355,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-28T07:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334439",
+   "lead": "시장 여건 변화에도 단기적인 시세 등락에 흔들리지 않고 기본에 충실한 사양관리로 압도적인 출하 성적을 거두는 농가가 있다. 지난 7월 열린 ‘제3회 농협사료 우수농가 시상식’에서 거세우 출하성적 전국 최우수상을 수상한 경북 의성 다인농장이 그 주인공이다."
   },
   {
    "title": "[소독GO, 질병STOP 캠페인] 신승일 승일농장 대표 “가축 질병 없는 청정 축사 만들기! 방역부터 시작해야 합니다”",
@@ -282,7 +370,10 @@
    "region": "kr",
    "category": "방역·질병",
    "published": "2026-12-28T07:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334436",
+   "lead": "[농수축산신문=농수축산신문] 이번호 캠페인 참여자는 신승일 승일농장 대표입니다."
   },
   {
    "title": "내년 세계 낙농산업, 원유 증세 둔화 전망",
@@ -294,7 +385,10 @@
    "region": "kr",
    "category": "낙농",
    "published": "2026-12-28T07:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334422",
+   "lead": "내년 세계 낙농산업은 지난 2년간 이어진 원유 생산량 증가세가 둔화하며 공급 과잉 상황에서 수급 균형이 맞춰지는 한 해가 될 것으로 전망됐다. 에너지·비료 등 생산비 상승과 환경규제 강화, 이상기후가 원유 생산량 확대를 제약하는 가운데 고단백·기능성 유제품이 시장 성장을 견인할 것으로 보인다."
   },
   {
    "title": "[사설] 축산연구소까지 뚫린 구제역...확산 저지에 총력을",
@@ -306,7 +400,10 @@
    "region": "kr",
    "category": "방역·질병",
    "published": "2026-12-28T07:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334466",
+   "lead": "구제역이 확산세를 보이면서 관련업계와 방역당국에 비상이 걸렸다. 지난 22일 전남광주통합특별시 강진군 소재 축산연구소에서 사육중인 소 309마리에 대한 예찰 검사 결과 구제역이 확인됐다."
   },
   {
    "title": "[동정] 송미령 농림축산식품부 장관",
@@ -318,7 +415,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-28T07:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334471",
+   "lead": "23일 전남 보성군 소재 제다업체를 방문해 지역 경제 활성화를 위한 차산업 발전방안을 논의하고 농어촌 기본소득 시범사업 추진 상황을 점검했다."
   },
   {
    "title": "[탐방] 효덕목장",
@@ -330,7 +430,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-28T07:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334432",
+   "lead": "생산비 상승과 흰우유 소비 부진, 유업체의 원유 구매량 감축 등으로 낙농가들의 경영 여건이 갈수록 악화되면서 원유 생산 중심의 경영구조에서 벗어나 새로운 수익원을 확보하려는 움직임이 이어지고 있다. 충남 천안시 소재의 효덕목장은 직접 생산한 원유를 활용한 치즈 제조부터 체험·교육, 베이커리 카페 운영까지 사업 영역을 확장하며 낙농의 부가가치를 높이고 있다."
   },
   {
    "title": "[Issue+] 2026 축종별 결산",
@@ -342,7 +445,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-28T07:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334444",
+   "lead": "올해 한우는 사육마릿수 감소의 여파가 연중 수급에 영향을 미쳤고 돼지는 연초 아프리카돼지열병(ASF)에도 불구하고 선방을 한 한 해였다. 낙농산업은 생산비 상승과 음용유 소비 감소, 유제품 수입 확대 등 대내외적인 악재가 맞물리면서 생산기반 위축이 지속된 한 해를 보냈다."
   },
   {
    "title": "11월 전축종 사료 생산량 전월대비 4% 감소",
@@ -354,7 +460,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-28T07:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334437",
+   "lead": "지난달 총사료 생산량이 180만 5457톤으로 전월보다 4% 가량 감소한 것으로 나타났다."
   },
   {
    "title": "[시론] 고병원성 AI 백신 정책 도입 논의, 가금 산업 보호가 출발점이다.",
@@ -366,7 +475,10 @@
    "region": "kr",
    "category": "방역·질병",
    "published": "2026-12-28T07:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334409",
+   "lead": "[농수축산신문=농수축산신문] AI 백신 도입 둘러싼 국제 논의 본격화\n고병원성 조류인플루엔자(AI) 백신을 둘러싼 국제 논의가 빨라지고 있다. 유럽에서는 접종한 가금과 그 생산물을 국제 교역에서 어떤 조건에서 거래할 수 있는지 논의하고 있다."
   },
   {
    "title": "[AFL 칼럼] 한국 축산업에 던지는 질문",
@@ -378,7 +490,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-28T07:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334467",
+   "lead": "우리는 인공지능(AI)이 순식간에 정답을 쏟아내는 시대에 살고 있다. 지난 9월 출간돼 화제가 된 고요엘 저자의 ‘옥스브리지의 철학 수업’은 인간을 인간답게 만드는 핵심으로 ‘질문을 던지는 힘’을 꼽는다."
   },
   {
    "title": "[Issue+] 2026년 10대 뉴스",
@@ -390,7 +505,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-28T07:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334423",
+   "lead": "2026년 병오년 한 해가 지나가고 있다. 매년 그러하듯 올해도 농림축수산업계는 정부 수립 이래 최초로 실시한 농지전수조사와 농협 개혁을 위한 농협법 개정, 겨울 장마 등 이상기후 빈발, 미국·이란 전쟁 장기화, 소나무재선충병 대확산, 계란 가격 파동 등으로 어려운 시간을 겪었지만 한편으로는 농어촌 기본소득 시행, ‘농림위성 시대’ 개막, 한우법 시행, 어업관리제도 전면 개편 등 위기와 기회가 공존하는 한해를 보냈다."
   },
   {
    "title": "동물용 세포외소포치료제 품질, 비임상 및 임상 평가 가이드라인 - 농림축산검역본부",
@@ -402,7 +520,16 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-28T06:37:34+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.qia.go.kr/viewwebQiaCom.do?id=66809&type=2_14dwyp",
+   "title_ko": "동물용 세포외소포치료제 품질, 비임상 및 임상 평가 가이드라인 - 농림축산검역본부",
+   "ai_summary": [
+    "농림축산검역본부의 동물용 세포외소포치료제 평가 가이드라인입니다.",
+    "품질, 비임상, 임상 평가를 다룹니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "농촌진흥청, 정읍 동계 사료작물 생육 점검·현장 기술지원",
@@ -414,19 +541,18 @@
    "region": "kr",
    "category": "기술·연구",
    "published": "2026-12-28T01:26:31+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
-  },
-  {
-   "title": "Livestock, Dairy, and Poultry Outlook: November 2011",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fcTdORHphdGRYMUFKZmZYQUxybjMyeVdQUkh2MWpZcDhocDBoTmZPZERBUlQ5WTFpbFZSc1JMdWdJNVl2WmItRVQwbmY4TWc?oc=5",
-   "summary": "",
-   "source": "USDA (미국 농무부)",
-   "publisher": "USDA Economic Research Service (.gov)",
-   "tier": "intl",
-   "region": "intl",
-   "category": "가금·계란",
-   "published": "2026-12-27T02:51:36+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://m.korea.kr/news/pressReleaseView.do?newsId=156794294&pWise=mSub&pWiseSub=C2",
+   "lead": "농촌진흥청(청장 이승돈) 국립축산과학원 조용민 원장은 12월 15일 전북특별자치도 정읍시의 이탈리안 라이그라스 재배 농가를 찾아 월동 전 생육 상황을 점검했다. 올해 10~11월 전국 평균 강수량은 175㎜로 평년의 약 1.6배에 달했다.",
+   "title_ko": "농촌진흥청, 정읍 동계 사료작물 생육 점검·현장 기술지원",
+   "ai_summary": [
+    "올해 10~11월 전국 평균 강수량이 175㎜로 평년의 약 1.6배에 달해, 일부 지역에서 동계 사료작물 파종이 늦어졌습니다.",
+    "벼 수확 전 이탈리안 라이그라스를 뿌린 논은 볏짚 수거가 늦어져 초기 생육이 부진하고 월동 피해가 우려됩니다.",
+    "국립축산과학원은 12월 9~16일 전국 52개 시군에서 생육을 조사하며 월동 관리 기술을 현장 지원하고 있습니다."
+   ],
+   "impact": "풀사료 재배 농가는 남은 볏짚을 걷어내고 물꼬·배수로를 정비해 습해를 막고, 월동 후 빈 곳은 보충 파종하거나 피해가 심하면 봄 파종을 준비해야 합니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "수입 닭고기·소비 위축…육계산업 ‘빨간불’",
@@ -438,19 +564,10 @@
    "region": "kr",
    "category": "가금·계란",
    "published": "2026-12-26T15:51:43+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
-  },
-  {
-   "title": "2021년 제2회 축산자원개발부 공무직근로자(포장및온실관리원) 차순위 합격자 및 서류제출 안내 공고",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONTU2NHBhQ0dnVVhtWW1CUUZ3N2NSbDFiSF9acE9fYi1nTDJlMG94OG1NWDZNb0IxTXJJbmIzY1dSdWhyQ3c5d0RESzRSM3FBR0YwaXk1dmxKZ3JUQmYzMlFvZ2l2OUV0UWw5aENjOHlueURzeXNzUmVGM1ZBTEZUZEVhS0JLRzdXTjZuVFRUR09xMjBWMlJMbFBQRGpOaG5MV2Y5Q2tELXNhZzlRWVZUVFlCRzBXLWJSWU1wc3ZyTlpOTVlQXzVzZUwwU1pxTDl0M3dIaHN2cW5yX0FmYnZYSTQ4STg5ZldwaHF5Vk1ySUlsUzRXdHUtMDQ3TWZKcE5SX2ZHSVpRWlFxMDdVVGpvb0Y3T0NhSHNmVEdBTmYwUUJ2YUo4aEZyakMxLW4tVmpMbFE?oc=5",
-   "summary": "",
-   "source": "농촌진흥청·국립축산과학원",
-   "publisher": "농촌진흥청",
-   "tier": "gov",
-   "region": "kr",
-   "category": "기술·연구",
-   "published": "2026-12-26T00:50:06+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334441",
+   "lead": "자유무역협정(FTA)에 따른 수입 닭고기 물량 증가와 소비심리 위축이 맞물리면서 산지 육계 가격이 연중 최저 수준으로 떨어지는 등 국내 육계산업의 경영 여건 악화에 대한 우려가 커지고 있다. 수입 닭고기와의 경쟁이 심화되는 가운데 국내산 닭고기의 안정적인 수요처 확보가 중요해지고 있다."
   },
   {
    "title": "청주·충주농장 5곳서 구제역 발생…올해 32건으로 ‘껑충’",
@@ -486,7 +603,18 @@
    "region": "kr",
    "category": "방역·질병",
    "published": "2026-12-25T21:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795411&gubun=pressRelease&pageIndex=1&repCode=",
+   "lead": "구제역 중앙사고수습본부(본부장 송미령 농림축산식품부장관, 이하 '중수본')는 12월 25일(금) 충청북도 청주 및 충주 방역지역 내 농장에 대한 예찰 강화 검사에서 구제역이 추가 확인되어 방역관리를 강화한다고 밝혔다. 중수본은 이번 발생농장(5호 : 돼지 1호, 염소 4호)은 지난 12월 18일 발생(확진)한 충북 청주 및 충주 발생 관련 방역지역(3km) 내에 위치하여 이동제한 등 관리 중인 농장으로 해당 방역지역 전체 농장",
+   "title_ko": "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방역관리 강화",
+   "ai_summary": [
+    "충북 청주·충주 방역지역(3km) 농장 81호를 검사하던 중 5호(돼지 1호, 염소 4호)에서 구제역이 추가 확인됐습니다.",
+    "중수본은 양성 가축 151두만 처분하고, 소독 차량 등 110대를 동원해 발생지역과 인접 시군을 집중 소독합니다.",
+    "12월 24일까지였던 '전국 일제 집중소독 주간'은 12월 30일까지 연장됩니다."
+   ],
+   "impact": "전국 소·돼지·염소 등 우제류 농장은 12월 30일까지 농장과 차량을 꼼꼼히 소독하고 출입을 통제하며, 의심 증상이 보이면 즉시 가축 방역기관에 신고해야 합니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "충북 청주·충주서 구제역 추가 확인…양성 151두 확인",
@@ -522,7 +650,17 @@
    "region": "kr",
    "category": "방역·질병",
    "published": "2026-12-24T19:52:30+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789081",
+   "lead": "(방역정책국-조류인플루엔자방역과) 인천 강화 산란계농장에서 고병원성 조류인플루엔자 발생에 따라 방역관리 강화(11. 12.",
+   "title_ko": "인천 강화 산란계농장에서 고병원성 조류인플루엔자 발생에 따라 방역관리 강화",
+   "ai_summary": [
+    "11월 12일(목) 인천 강화의 산란계 농장(4만8천여 마리)에서 고병원성 조류인플루엔자가 발생했습니다.",
+    "고병원성 조류인플루엔자 중앙사고수습본부(중수본)는 이에 따라 방역관리를 강화한다고 밝혔습니다."
+   ],
+   "impact": "산란계 농장에서 고병원성 조류인플루엔자가 발생해 방역관리가 강화되는 만큼, 가금 농장주는 농장 방역 상태를 점검할 필요가 있습니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "배합사료 연구 성과 확산을 위한 워크숍 개최",
@@ -570,7 +708,17 @@
    "region": "kr",
    "category": "환경·분뇨",
    "published": "2026-12-24T17:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148978715&call_from=media_daum_bottom",
+   "lead": "지난 편에서는 공익직불금을 누가 받고 무엇을 지키는지 알아봤는데요. 이번 「선택형 직불제편」에서는 친환경·전략작물·경관·축산까지, 우리 식탁과 풍경을 지키는 직불제를 확인해 봅니다.",
+   "title_ko": "직불금이 다 같은 돈이 아니라고? 친환경·작물·경관·축산까지",
+   "ai_summary": [
+    "정책브리핑이 공익직불제 가운데 '선택형 직불제'를 소개하는 영상을 공개했습니다.",
+    "친환경·전략작물·경관·축산 분야의 직불제를 다룹니다."
+   ],
+   "impact": "축산 분야도 선택형 직불제에 포함돼 있어, 농장주가 어떤 제도인지 영상으로 살펴볼 수 있습니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "강원한우 품은 감자빵…지역 농축산물 부가가치 높인다",
@@ -642,7 +790,16 @@
    "region": "intl",
    "category": "한우·소",
    "published": "2026-12-24T12:28:19+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.usda.gov/sites/default/files/guidance-documents/RMA.Livestock-Risk-Protection-Breeding-Cattle.pdf",
+   "title_ko": "가축 위험 보호 보험(Livestock Risk Protection) 번식용 소",
+   "ai_summary": [
+    "미국 농무부(USDA)가 번식용 소 관련 가축 위험 보호(LRP) 자료를 올렸습니다.",
+    "본문이 없어 자세한 내용은 확인되지 않습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "전남광주통합특별시, 강진 한우농장 구제역 발생… 확산 차단 총력",
@@ -738,7 +895,15 @@
    "region": "intl",
    "category": "일반",
    "published": "2026-12-24T03:37:23+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://rma.usda.gov/about-crop-insurance/highlighted-initiatives-plans/livestock",
+   "title_ko": "가축(Livestock)",
+   "ai_summary": [
+    "미국 농무부(USDA)가 '가축'이라는 제목으로 올린 자료로, 본문과 설명이 없어 자세한 내용은 확인되지 않습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "2027 Livestock Risk Protection Breeding Cattle Specific Coverage Endorsement",
@@ -750,7 +915,16 @@
    "region": "intl",
    "category": "한우·소",
    "published": "2026-12-24T03:22:15+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.rma.usda.gov/policy-procedure/crop-policies/livestock-risk-protection-breeding-cattle-endorsement-27-lrp",
+   "title_ko": "2027년 가축가격위험보호보험(LRP) 번식용 소 특정 보장 특약",
+   "ai_summary": [
+    "미국 농무부(USDA)가 2027년 가축가격위험보호보험(Livestock Risk Protection)의 번식용 소 보장 특약 문서를 게시했습니다.",
+    "본문이 제공되지 않아 구체적인 보장 내용은 확인되지 않습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "2026년 제9호-가구 소비동향 9. 식품소매점 판매자료(POS데이터)를 활용한 농식품 소비동향 분석: 11월 계란",
@@ -762,7 +936,15 @@
    "region": "kr",
    "category": "가금·계란",
    "published": "2026-12-23T23:47:41+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.krei.re.kr/consumptioninfo/page/413?cmd=view&pst=506065&pageIndex=1",
+   "title_ko": "2026년 제9호-가구 소비동향 9. 식품소매점 판매자료(POS데이터)를 활용한 농식품 소비동향 분석: 11월 계란",
+   "ai_summary": [
+    "한국농촌경제연구원이 식품소매점 판매자료(POS데이터)로 11월 계란 소비동향을 분석한 자료를 냈습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "데이터로 바라본 '계란' 소비 동향(2026년 11월) 품목 정의 자세히 보기",
@@ -774,7 +956,16 @@
    "region": "kr",
    "category": "가금·계란",
    "published": "2026-12-23T23:47:10+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.krei.re.kr/consumptioninfo/board/atchDown.do?no=115306",
+   "title_ko": "데이터로 바라본 '계란' 소비 동향(2026년 11월) 품목 정의 자세히 보기",
+   "ai_summary": [
+    "한국농촌경제연구원이 2026년 11월 '계란' 소비 동향 자료를 냈습니다.",
+    "데이터로 계란 소비 흐름을 살펴본 자료이며, 구체적인 수치는 제공되지 않았습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "알기쉬운 축산정보",
@@ -786,7 +977,17 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-23T22:08:24+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.nias.go.kr/front/prboardList.do?boardTemp1=&searchStr=&listUnit=10&cmCode=M190703090202562&boardTemp2=202611&columnName=&currPage=7",
+   "lead": "농업현장에서 참고할 수 있는 각종 축산기술 콘텐츠를 제공합니다. 해당자료에 답변이 필요하신 경우 의견남기기를 하여주십시요.",
+   "title_ko": "알기쉬운 축산정보",
+   "ai_summary": [
+    "국립축산과학원이 농업현장에서 참고할 수 있는 각종 축산기술 콘텐츠를 제공합니다.",
+    "자료에 답변이 필요하면 '의견남기기'를 이용하면 되며, 담당부서는 기획조정과(063-238-7140)입니다."
+   ],
+   "impact": "농장에서 필요한 축산기술 자료를 찾아보고, 궁금한 점은 의견남기기로 물어볼 수 있습니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "PM-26-084: Livestock Risk Protection - Breeding Cattle Specific Coverage Endorsement and modifications to Livestock Risk Protection - Feeder Cattle Effective for the 2027 and Succeeding Crop Years | Risk Management Agency",
@@ -798,7 +999,16 @@
    "region": "intl",
    "category": "한우·소",
    "published": "2026-12-23T21:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://rma.usda.gov/policy-procedure/bulletins-memos/product-management-bulletin/pm-26-084-livestock-risk-protection",
+   "title_ko": "미 농무부, 2027년부터 번식우 가축가격보험 특약 적용·비육 밑소 보험 변경",
+   "ai_summary": [
+    "미국 농무부 위험관리청(RMA)이 가축위험보장보험(LRP)의 번식우 전용 보장 특약을 공지했습니다.",
+    "비육 밑소(Feeder Cattle) 대상 LRP도 일부 변경되며, 2027년과 이후 보험연도에 적용됩니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "서해안 항만 해충 급증 뒤 ‘럼피스킨’ 속출…“매개곤충 관리해야”",
@@ -822,7 +1032,18 @@
    "region": "kr",
    "category": "낙농",
    "published": "2026-12-23T16:17:41+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156790212&gubun=pressRelease&pageIndex=1&repCode=",
+   "lead": "농촌진흥청(청장 이승돈) 국립축산과학원 조용민 원장은 11월 19일 경북 경주시 안강읍 태운목장을 방문해 한파 대비 상황을 점검하고, 젖소 케토시스 예방·회복 기술 활용 상황을 살폈다. 이번 방문은 겨울철 기온 하강에 따른 농가 피해를 예방하고, 국립축산과학원이 개발한 케토시스 예방·회복 기술의 현장 활용을 지원하고자 마련됐다.",
+   "title_ko": "농촌진흥청, 젖소농장 한파 대비 점검·케토시스 관리 기술지원",
+   "ai_summary": [
+    "국립축산과학원 조용민 원장이 11월 19일 경북 경주시 안강읍 태운목장을 찾아 방풍·보온, 급수시설 동파 예방 등을 점검했습니다.",
+    "케토시스는 주로 분만 초기 젖소에서 에너지가 부족해 생기는 병으로, 식욕과 사료 섭취량, 우유 생산량이 줄어듭니다.",
+    "국립축산과학원은 보조사료를 먹여 케토시스를 예방·회복하는 기술을 신기술보급 시범사업으로 보급하고 있습니다."
+   ],
+   "impact": "젖소 농가는 겨울철 축사 보온·급수시설 점검과 함께 분만 전후 젖소의 영양 관리를 챙길 필요가 있습니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "사단법인 한국축산진흥회의 소식을 알려드립니다.",
@@ -834,7 +1055,17 @@
    "region": "kr",
    "category": "정책·제도",
    "published": "2026-12-23T16:06:27+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.nias.go.kr/front/prboardList.do?boardTemp1=&searchStr=&listUnit=10&cmCode=M200514104838363&boardTemp2=202612&columnName=&currPage=1",
+   "lead": "해당자료에 답변이 필요하신 경우 의견남기기를 하여주십시요. 담당부서 : 기획조정과[063-238-7129] 갱신주기 : 변경시",
+   "title_ko": "사단법인 한국축산진흥회의 소식을 알려드립니다.",
+   "ai_summary": [
+    "국립축산과학원이 사단법인 한국축산진흥회의 소식을 알리는 글을 올렸습니다.",
+    "구체적인 소식 내용은 본문에 없으며, 담당 부서는 기획조정과(063-238-7129)입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "축산 스마트팜, 기본에서 다시 생각하자",
@@ -966,7 +1197,16 @@
    "region": "intl",
    "category": "낙농",
    "published": "2026-12-23T01:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.usda.gov/about-usda/news/press-releases/2026/12/22/usda-announces-state-organic-certification-cost-share-application-deadline-proposes-mandatory-dairy",
+   "title_ko": "미국 농무부, 주(州) 유기농 인증비 지원 신청 마감일 발표·유제품 제조비용 의무 조사 제안",
+   "ai_summary": [
+    "미국 농무부(USDA)가 주(州) 유기농 인증 비용 분담 지원의 신청 마감일을 발표했습니다.",
+    "유제품 제조비용 조사를 의무화하는 방안도 함께 제안했습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "구제역 전남광주 올 첫 발생…강진서 확진",
@@ -1098,7 +1338,15 @@
    "region": "intl",
    "category": "한우·소",
    "published": "2026-12-22T05:37:59+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://virtual-learning-center.fao.org/admin/tool/custompage/view.php?id=163",
+   "title_ko": "열대 기후에서 젖소의 고온 스트레스 관리하기",
+   "ai_summary": [
+    "유엔식량농업기구(FAO)가 열대 기후에서 젖소의 고온 스트레스를 관리하는 방법을 주제로 한 자료를 소개했습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "‘돼지 구제역’ 발생 심상찮다…올해 26건 중 12월에만 6건 몰려",
@@ -1230,7 +1478,17 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-21T11:01:29+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://nias.go.kr/front/prboardList.do?boardTemp1=&searchStr=&listUnit=10&cmCode=M090814150850297&boardTemp2=202612&columnName=&currPage=68",
+   "lead": "해당자료에 답변이 필요하신 경우 의견남기기를 하여주십시요. 담당부서 : 기획조정과[063-238-7146] 갱신주기 : 변경시",
+   "title_ko": "보도자료",
+   "ai_summary": [
+    "국립축산과학원 누리집의 보도자료 안내 페이지로, 구체적인 소식 내용은 실려 있지 않습니다.",
+    "자료에 답변이 필요하면 '의견남기기'를 이용하면 되고, 담당부서는 기획조정과(063-238-7146)입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "농협사료, ‘2026년 연구과제 최종보고회’ 개최",
@@ -1254,7 +1512,18 @@
    "region": "kr",
    "category": "수급·가격",
    "published": "2026-12-21T07:18:41+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.nias.go.kr/front/prboardList.do?boardTemp1=&searchStr=&listUnit=10&cmCode=M090814150936065&boardTemp2=202612&columnName=title&currPage=27",
+   "lead": "통계청, 농협중앙회, 축산물등급판정소 통계정보를 분석한 주간 축산물가격동향을 제공합니다. 해당자료에 답변이 필요하신 경우 의견남기기를 하여주십시요.",
+   "title_ko": "축산가격동향",
+   "ai_summary": [
+    "국립축산과학원이 매주 축산물 가격동향 자료를 제공합니다.",
+    "통계청, 농협중앙회, 축산물등급판정소의 통계정보를 분석한 자료입니다.",
+    "답변이 필요하면 의견남기기를 이용하면 되고, 담당부서는 기술지원과(063-238-7216)입니다."
+   ],
+   "impact": "매주 갱신되는 자료로 축산물 가격 흐름을 확인하는 데 참고할 수 있습니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "[Issue+] 낙농, ‘유가공’으로 고부가가치 창출… 경쟁력 높인다",
@@ -1278,7 +1547,18 @@
    "region": "kr",
    "category": "환경·분뇨",
    "published": "2026-12-21T02:48:53+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.rda.go.kr/board/board.do?boardId=nonpcorp&prgId=plc_nonpcorpEntry&menu_id=ofc&currPage=5&dataNo=100000748594&mode=updateCnt&searchKey=&searchVal=",
+   "lead": "민법 제32조 및 농림축산식품부장관 및 그 소속청장 소관 비영리법인의 설립 및 감독에 관한 규칙 제4조의 규정에 의하여「한국축산환경학회」를 사단법인으로 설립허가 하였기에 공고합니다. 3.",
+   "title_ko": "사단법인「한국축산환경학회」설립허가 공고",
+   "ai_summary": [
+    "「한국축산환경학회」가 민법 제32조 등에 따라 사단법인으로 설립허가를 받았습니다.",
+    "축산환경 이론과 기술을 발전시켜 친환경축산과 축산업 경쟁력 강화에 기여하는 것이 목적입니다.",
+    "사무소는 강원도 원주시 상지대길 83, 302호(한방의료기기산업진흥센터)에 있습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "용인 돼지농장서 구제역 추가 확인…‘일시이동중지’ 발령",
@@ -1302,7 +1582,18 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-20T21:41:20+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://nias.go.kr/front/prboardView.do?cmCode=M090814151125016&boardSeqNum=1338&columnName=&searchStr=&currPage=5",
+   "lead": "우리 원 소속직원이 내·외부에 제공한 기고문중 공개를 허락한 원고를 제공합니다. 본 저작물은 \"공공누리\" 제1유형[출처표시] 조건에 따라 이용 할 수 있습니다.",
+   "title_ko": "상세",
+   "ai_summary": [
+    "국립축산과학원이 소속 직원이 내·외부에 제공한 기고문 중 공개를 허락한 원고를 제공합니다.",
+    "자료는 출처를 표시하면 이용할 수 있습니다(공공누리 제1유형).",
+    "답변이 필요하면 의견남기기를 이용하면 되며, 담당은 기획조정과(063-238-7146)입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "인사발령",
@@ -1314,7 +1605,17 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-20T11:26:11+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.nias.go.kr/front/prboardList.do?boardTemp1=&searchStr=&listUnit=10&cmCode=M090814150826163&boardTemp2=202612&columnName=&currPage=53",
+   "lead": "우리 원 인사발령과 관련된 자료를 모아 정보를 제공합니다. 해당자료에 답변이 필요하신 경우 의견남기기를 하여주십시요.",
+   "title_ko": "인사발령",
+   "ai_summary": [
+    "국립축산과학원이 인사발령 관련 자료를 모아 제공하는 안내 페이지입니다.",
+    "자료는 변경이 있을 때마다 갱신되며, 담당부서는 운영지원과(063-238-7152)입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "2026년 가축인공수정사 면허시험 시행계획 공고",
@@ -1326,7 +1627,18 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-20T05:45:10+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.rda.go.kr/board/board.do?boardId=ancmtt&prgId=nei_ancmttEntry&menu_id=pun&currPage=6&dataNo=100000809650&mode=updateCnt&searchKey=&searchVal=",
+   "lead": "2026년도 가축인공수정사 면허시험 시행계획을「축산법」제12조 및 「축산법 시행규칙」제16조에 의하여 다음과 같이 공고합니다. - 필기시험: 7.11.(토) [원서접수: 5.15.(금) ~ 5.22.(금)]\n- 실기시험: 8.29.(토) [원서접수: 7.31.(금) ~ 8.",
+   "title_ko": "2026년 가축인공수정사 면허시험 시행계획 공고",
+   "ai_summary": [
+    "필기시험은 7월 11일(토)이며, 원서는 5월 15일(금)~22일(금)에 접수합니다.",
+    "실기시험은 8월 29일(토)이며, 원서는 7월 31일(금)~8월 7일(금)에 접수합니다.",
+    "접수는 가축인공수정사 원서접수시스템에서 하며, 문의는 국립축산과학원 기술지원과(063-238-7000)로 하면 됩니다."
+   ],
+   "impact": "가축인공수정사 면허를 따려는 농장주는 필기와 실기의 원서접수 기간이 다르니 각각 챙겨야 합니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "월별행사",
@@ -1338,7 +1650,17 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-20T05:01:38+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://nias.go.kr/front/prboardList.do?boardTemp1=&searchStr=&listUnit=10&cmCode=M090814151021013&boardTemp2=202611&columnName=&currPage=11",
+   "lead": "우리 원에서 추진하는 대내·외 행사를 주간단위로 제공합니다. 해당자료에 답변이 필요하신 경우 의견남기기를 하여주십시요.",
+   "title_ko": "월별행사",
+   "ai_summary": [
+    "국립축산과학원이 추진하는 대내·외 행사를 주간 단위로 안내하는 페이지입니다.",
+    "답변이 필요하면 의견남기기를 이용하면 되며, 담당은 기획조정과(063-238-7149)입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "한우 초지 방목",
@@ -1350,7 +1672,17 @@
    "region": "kr",
    "category": "한우·소",
    "published": "2026-12-19T20:50:23+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.rda.go.kr/board/board.do?boardId=potobiz&prgId=day_potobizEntry&currPage=1&dataNo=100000771661&mode=updateCnt&searchSDate=&searchEDate=&searchVal=&searchKey=",
+   "lead": "강원도 평창군 국립축산과학원 한우연구소에서 겨우내 축사생활을 마치고 초지에 방목된 한우들이 초지에서 싱싱한 풀을 뜯고 있다.",
+   "title_ko": "한우 초지 방목",
+   "ai_summary": [
+    "강원도 평창군 국립축산과학원 한우연구소가 한우를 초지에 방목했다.",
+    "겨우내 축사에서 지낸 한우들이 초지에서 싱싱한 풀을 뜯고 있다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "돼지 사료에 ‘이것’ 넣었더니…성장 차이 없고 사료비는 줄어",
@@ -1374,7 +1706,17 @@
    "region": "intl",
    "category": "일반",
    "published": "2026-12-19T02:54:50+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602498&tz=GMT%2B01%3A00&tzname=Europe%2FRome",
+   "lead": "Click the link provided to see the complete job description.",
+   "title_ko": "직무기술서 - 축산개발 담당관(2602498)",
+   "ai_summary": [
+    "유엔식량농업기구(FAO)가 축산개발 담당관(Livestock Development Officer) 직무기술서를 게시했습니다.",
+    "공고 번호는 2602498이며, 자세한 내용은 원문 링크에서 볼 수 있습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "한우 수출 물류비 지원 개편 놓고 업계 의견 분분",
@@ -1446,7 +1788,18 @@
    "region": "intl",
    "category": "방역·질병",
    "published": "2026-12-17T17:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://rr-asia.woah.org/en/news/a-day-in-the-life-of-an-animal-health-worker-discover-woahs-new-documentary-series/",
+   "lead": "What does a typical day look like for an animal health worker? From protecting wildlife and caring for livestock to preventing disease outbreaks and safeguarding food safety, their work goes far beyond what many people imagine.",
+   "title_ko": "동물위생 종사자의 하루: WOAH, 새 다큐멘터리 시리즈 공개",
+   "ai_summary": [
+    "세계동물보건기구(WOAH)가 전 세계 수의 전문가의 일상을 담은 6부작 다큐멘터리를 공개했습니다.",
+    "아프리카, 아시아·태평양, 미주, 유럽의 6개국 종사자들이 가축 돌봄, 질병 예방, 식품 안전을 지키는 이야기를 전합니다.",
+    "수의 인력의 중요성이 간과되고 있다며 이들의 일을 더 인정해야 한다고 강조합니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "제주양돈농협 돼지고기, 마카오 시장 진출 ‘눈앞’",
@@ -1494,7 +1847,16 @@
    "region": "intl",
    "category": "가금·계란",
    "published": "2026-12-16T17:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.ers.usda.gov/media/30538/ldp-m-390.pdf?v=39007",
+   "title_ko": "축산·낙농·가금 전망: 2026년 12월호",
+   "ai_summary": [
+    "미국 농무부(USDA)가 2026년 12월 축산·낙농·가금 전망 보고서를 냈습니다.",
+    "본문이 제공되지 않아 구체적인 전망 수치는 확인되지 않습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "포천시에서 축산의 희망을 만나다",
@@ -1530,7 +1892,17 @@
    "region": "kr",
    "category": "기술·연구",
    "published": "2026-12-16T08:05:29+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://nias.go.kr/front/prboardList.do?boardTemp1=&searchStr=&listUnit=12&cmCode=M190703090202562&boardTemp2=202612&columnName=&currPage=6",
+   "lead": "농업현장에서 참고할 수 있는 각종 축산기술 콘텐츠를 제공합니다. 해당자료에 답변이 필요하신 경우 의견남기기를 하여주십시요.",
+   "title_ko": "농업현장에서 참고할 수 있는 각종 축산기술 콘텐츠를 제공합니다.",
+   "ai_summary": [
+    "국립축산과학원이 농업현장에서 참고할 수 있는 각종 축산기술 콘텐츠를 제공합니다.",
+    "자료에 답변이 필요하면 '의견남기기'를 이용하면 되고, 담당부서는 기획조정과(063-238-7140)입니다."
+   ],
+   "impact": "농장 운영에 참고할 축산기술 자료를 찾아보고, 궁금한 점은 의견을 남겨 물어볼 수 있습니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "우리 원 인사발령과 관련된 자료를 모아 정보를 제공합니다.",
@@ -1542,7 +1914,17 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-16T03:00:55+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://nias.go.kr/front/prboardList.do?boardTemp1=&searchStr=&listUnit=10&cmCode=M090814150826163&boardTemp2=202612&columnName=&currPage=9",
+   "lead": "우리 원 인사발령과 관련된 자료를 모아 정보를 제공합니다. 해당자료에 답변이 필요하신 경우 의견남기기를 하여주십시요.",
+   "title_ko": "우리 원 인사발령과 관련된 자료를 모아 정보를 제공합니다.",
+   "ai_summary": [
+    "국립축산과학원이 인사발령 관련 자료를 모아 제공하는 안내 페이지입니다.",
+    "자료는 변경될 때마다 갱신되며, 담당부서는 운영지원과(063-238-7152)입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "팜스코, 축산식품 미래 인재 육성 지원",
@@ -1602,7 +1984,18 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-15T07:56:05+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://nias.go.kr/front/prboardView.do?cmCode=M090814151125016&boardSeqNum=1316&columnName=&searchStr=&currPage=7",
+   "lead": "우리 원 소속직원이 내·외부에 제공한 기고문중 공개를 허락한 원고를 제공합니다. 본 저작물은 \"공공누리\" 제1유형[출처표시] 조건에 따라 이용 할 수 있습니다.",
+   "title_ko": "전문지투고",
+   "ai_summary": [
+    "국립축산과학원이 소속 직원의 내·외부 기고문 중 공개를 허락한 원고를 제공합니다.",
+    "자료는 출처를 표시하면 '공공누리' 제1유형 조건에 따라 이용할 수 있습니다.",
+    "답변이 필요하면 의견남기기를 이용하면 되며, 담당은 기획조정과(063-238-7146)입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "럼피스킨·브루셀라도 최초 신고 땐 보상금 최대 100%",
@@ -1662,7 +2055,18 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-14T10:36:02+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000814925&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=allOrgDept&searchOrgDeptVal=&searchKey=&searchVal=",
+   "lead": "농촌진흥청(청장 이승돈)은 (재)농축산용미생물산업육성지원센터, 우진비앤지㈜와 공동으로 고양이 건식사료에 들어가는 탄수화물 원료의 종류에 따라 단백질과 아미노산 소화율이 달라지는 사실을 확인했다고 밝혔다. 고양이는 단백질을 많이 필요로 하는 육식동물이다.",
+   "title_ko": "[보도자료]고양이 건식사료, 어떤 탄수화물 넣느냐에 따라 단백질 소화율 달라져",
+   "ai_summary": [
+    "농촌진흥청이 고양이 건식사료의 탄수화물 원료에 따라 단백질 소화율이 달라지는 것을 확인했습니다.",
+    "고양이 59마리에게 시험사료 6종을 먹인 결과, 쌀 사료의 조단백질 소화율이 85.7%로 가장 높았습니다.",
+    "이어 옥수수 76.8%, 밀 75.2%, 타피오카 74.4%, 감자 72.5%, 고구마 72.0% 순이었습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "서울우유, 경기 소외계층에 3600만원 상당 우유 전달",
@@ -1746,7 +2150,16 @@
    "region": "intl",
    "category": "낙농",
    "published": "2026-12-11T00:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.fas.usda.gov/data/dairy-monthly-imports-12102026",
+   "title_ko": "월간 유제품 수입 현황",
+   "ai_summary": [
+    "미국 농무부(USDA)가 월간 유제품 수입(Dairy Monthly Imports) 자료를 냈습니다.",
+    "본문이 제공되지 않아 구체적인 수입량이나 품목은 확인되지 않습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "가축 등에 대한 일시 이동중지 명령(구제역)",
@@ -1758,7 +2171,17 @@
    "region": "kr",
    "category": "방역·질병",
    "published": "2026-12-10T17:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.mafra.go.kr/bbs/home/791/582564/artclView.do",
+   "lead": "가축전염병 예방법 제19조의2 및 같은 법 시행규칙 제22조의5 규정에 따라\n\"가축·시설출입차량 및 축산관련 종사자에 대한 일시 이동중지\" 명령을 붙임과 같이 공고합니다. 농림축산식품부 이(가) 창작한 가축 등에 대한 일시 이동중지 명령(구제역) 저작물은 \"공공누리\" 출처표시 조건에 따라 이용 할 수 있습니다.",
+   "title_ko": "가축 등에 대한 일시 이동중지 명령(구제역)",
+   "ai_summary": [
+    "농림축산식품부가 구제역과 관련해 일시 이동중지 명령을 공고했습니다.",
+    "대상은 가축, 시설출입차량, 축산관련 종사자이며 가축전염병 예방법 제19조의2 등에 따른 조치입니다."
+   ],
+   "impact": "적용 지역과 기간은 본문에 없으니, 농장주는 공고 붙임 문서에서 본인 농장이 해당되는지 바로 확인해야 합니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "양돈용 배합사료 안전성 ‘합격점’",
@@ -1950,7 +2373,16 @@
    "region": "intl",
    "category": "방역·질병",
    "published": "2026-12-09T17:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.nifa.usda.gov/about-nifa/award-announcements/nifa-awards-19m-animal-health-production-animal-products",
+   "title_ko": "미국 NIFA, 동물 건강·생산·축산물 분야 박사후연구원 지원에 190만 달러 수여",
+   "ai_summary": [
+    "미국 농무부 산하 국립식품농업연구소(NIFA)가 박사후연구원 지원금 190만 달러를 수여했습니다.",
+    "지원 분야는 동물 건강, 동물 생산, 축산물입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "보은군, 내년 축산·방역사업 45억원 지원",
@@ -2082,7 +2514,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-12-07T16:28:09+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://aglook.krei.re.kr/main/uObserveMonth/OVR0000000016?queryType=2026&queryType2=8078",
+   "lead": "『농업관측정보』 의 내용은 한국농촌경제연구원 농업관측센터에서 표본농가의 재배(의향)면적, 작황, 출하 등 다양한 조사결과를 토대로 현장조사 및 전문가의 자문을 거쳐 작성된 자료입니다. 전망 결과는 향후 기상 및 수급상황 변화에 따라 달라질 수 있습니다."
   },
   {
    "title": "농협자산관리 서울인천지사, 방역복 지원…구제역 예방 힘보태",
@@ -2142,7 +2577,9 @@
    "region": "intl",
    "category": "방역·질병",
    "published": "2026-12-04T07:04:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602458&tz=GMT%2B05%3A00&tzname=Asia%2FKarachi"
   },
   {
    "title": "겨울철 불청객 가축전염병 주의…한파 전 ‘방역 빈틈’ 점검",
@@ -2154,7 +2591,9 @@
    "region": "kr",
    "category": "방역·질병",
    "published": "2026-12-03T17:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://nias.go.kr/front/soboarddown.do?cmCode=M090814150850297&boardSeqNum=4612&fileSeqNum=4656"
   },
   {
    "title": "부경양돈농협, 2026년 양돈전문교육 세미나",
@@ -2262,7 +2701,16 @@
    "region": "intl",
    "category": "한우·소",
    "published": "2026-12-02T06:04:55+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://virtual-learning-center.fao.org/admin/tool/custompage/view.php?id=156&lang=tr",
+   "title_ko": "열대 기후에서의 젖소 더위 스트레스 관리",
+   "ai_summary": [
+    "유엔식량농업기구(FAO)가 열대 기후에서 젖소의 더위 스트레스를 관리하는 방법을 주제로 다룬 자료입니다.",
+    "본문이 제공되지 않아 구체적인 관리 방법은 원문에서 확인해야 합니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29"
   },
   {
    "title": "안성 돼지농장서 구제역 발생…올해 21번째",
@@ -2346,7 +2794,17 @@
    "region": "kr",
    "category": "방역·질병",
    "published": "2026-11-30T17:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.mafra.go.kr/home/5108/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaG9tZSUyRjc5MSUyRjU4MjQyNiUyRmFydGNsVmlldy5kbyUzRnNyY2hDb2x1bW4lM0QlMjZwYXNzd29yZCUzRCUyNmlzVmlld01pbmUlM0RmYWxzZSUyNnJvdyUzRDEwJTI2YmJzT3BlbldyZFNlcSUzRCUyNnNyY2hXcmQlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNnJnc0JnbmRlU3RyJTNEJTI2YmJzQ2xTZXElM0QlMjZwYWdlJTNEMSUyNg%3D%3D",
+   "lead": "「조류인플루엔자 방역실시요령」(농림축산식품부 고시 제2026-113호) 일부 개정을 붙임과 같이 알려드립니다. 농림축산식품부 이(가) 창작한 「조류인플루엔자 방역실시요령」(농림축산식품부 고시 제2026-113호) 일부 개정 저작물은 \"공공누리\" 출처표시 조건에 따라 이용 할 수 있습니다.",
+   "title_ko": "「조류인플루엔자 방역실시요령」(농림축산식품부 고시 제2026-113호) 일부 개정",
+   "ai_summary": [
+    "농림축산식품부가 「조류인플루엔자 방역실시요령」(고시 제2026-113호)을 일부 개정했다고 알렸습니다.",
+    "바뀐 내용은 본문에 없으며, 농림축산식품부 공고의 붙임 문서에 담겨 있습니다."
+   ],
+   "impact": "가금 농장주는 방역 요령이 일부 바뀌었으니 붙임 문서에서 개정 내용을 확인할 필요가 있습니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "구제역·AI 이어 ‘PED’까지…어미돼지 항체 10% 밑돌아",
@@ -2430,7 +2888,18 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-11-29T19:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 2,
+   "url": "https://www.mafra.go.kr/bbs/FMD-AI2/395/582403/artclView.do?layout=unknown",
+   "lead": "구제역 중앙사고수습본부(본부장 송미령 농림축산식품부 장관, 이하 ‘중수본’)는 11월 29일(일) 인천 강화군 기존 방역지역 내 예찰 검사에서 소(牛) 농장 4호에서 구제역이 추가 확인되어 방역관리를 강화한다고 밝혔다. 중수본은 이번 발생농장(4호)는 지난번 인천 강화 발생 3건(확진일 : 9월 16일, 9월 19일, 10월 28일) 관련 방역지역(3km) 내에 위치하여 이동제한 등 관리 중인 소 농장으로 해당 방역지역 해제를",
+   "title_ko": "농림축산식품부 -",
+   "ai_summary": [
+    "11월 29일 인천 강화군 방역지역 내 소 농장 4호에서 구제역 양성축 24두가 추가 확인됐습니다.",
+    "중수본은 발생농장 출입을 통제하고, 강화군과 인접한 경기 김포시를 집중 소독합니다.",
+    "11월 30일~12월 6일 전국 우제류 농장을 집중 소독하고, 소 농장의 백신 누락 의심 개체를 조사합니다."
+   ],
+   "impact": "소·돼지 등 우제류 농장은 백신 누락 개체가 없는지 확인하고, 소독과 외부인 출입통제를 철저히 하며 의심증상은 즉시 신고해야 합니다.",
+   "ai": "2026-12-29"
   },
   {
    "title": "경주시, 침수 볏짚 사료로 활용…건조·안전성 검사 지원",
@@ -2478,7 +2947,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-11-27T05:41:33+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "http://qia.go.kr/livestock/qua/livestock_imp_sum2.jsp?type=4",
+   "lead": "과학적인 수입위험분석을 통해 안전한 동.축산물을 수입합니다."
   },
   {
    "title": "돼지유행성설사(PED) 방어항체 보유율 하락, 양돈농가 방역 강화 해야",
@@ -2502,7 +2974,10 @@
    "region": "intl",
    "category": "방역·질병",
    "published": "2026-11-25T17:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://rr-middleeast.woah.org/en/our-mission/one-health/highly-pathogenic-avian-influenza/",
+   "lead": "Avian influenza is a highly contagious viral disease affecting domestic and wild birds. Highly pathogenic avian influenza (HPAI) poses a major threat to animal health, poultry production, wildlife and livelihoods."
   },
   {
    "title": "농협사료 전남지사, ‘제2회 화순군 축산인 한마음대회’서 사료 홍보부스 운영",
@@ -2526,7 +3001,9 @@
    "region": "intl",
    "category": "한우·소",
    "published": "2026-11-20T17:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://esmis.nal.usda.gov/sites/default/release-files/796154/cofd1126.pdf"
   },
   {
    "title": "K2WebWizard",
@@ -2538,7 +3015,10 @@
    "region": "kr",
    "category": "일반",
    "published": "2026-11-19T17:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.mafra.go.kr/bbs/FMD-AI2/851/582318/artclView.do",
+   "lead": "누구나 인터넷으로부터 자유롭기를 희망하며"
   },
   {
    "title": "올해 소 럼피스킨병 332건 발생 ‘역대 최대치’",
@@ -2574,7 +3054,10 @@
    "region": "intl",
    "category": "방역·질병",
    "published": "2026-11-16T17:00:00+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00"
+   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
+   "attempts": 1,
+   "url": "https://www.woah.org/en/woah-calls-for-heightened-vigilance-as-reported-avian-influenza-outbreaks-rise/",
+   "lead": "An increase in reported outbreaks of high pathogenicity avian influenza (HPAI) in recent weeks highlights the need for preparedness and early detection. WOAH urges its Members to strengthen surveillance, reinforce farm biosecurity and monit"
   }
  ]
 }

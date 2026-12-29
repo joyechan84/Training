@@ -1,6 +1,6 @@
 name: Livestock daily update
 
-# 매일 오전 5시 43분(KST) 축산 뉴스 + 원/달러 환율·국제 곡물가 수집
+# 매일 오전 5시 43분(KST) 축산 뉴스 수집·요약·번역 + 원/달러 환율·국제 곡물가 수집
 on:
   schedule:
     - cron: "43 20 * * *"   # UTC 20:43 = KST 05:43
@@ -27,6 +27,13 @@ jobs:
 
       - name: Fetch livestock news
         run: python3 livestock/scripts/fetch_news.py
+
+      - name: Summarize and translate news
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -n "$ANTHROPIC_API_KEY" ]; then pip install --quiet anthropic; fi
+          python3 livestock/scripts/summarize_news.py
 
       - name: Fetch exchange rate and grain prices
         run: python3 livestock/scripts/fetch_market.py
