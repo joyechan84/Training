@@ -24,7 +24,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "news.json"
 KST = timezone(timedelta(hours=9))
-MAX_ITEMS = 300
+# 화면에 남길 기사 수: 국내 30건 + 해외 10건(최신순). 모자라면 다른 쪽으로 채운다.
+KEEP = {"kr": 30, "intl": 10}
 MAX_AGE_DAYS = 45
 UA = "Mozilla/5.0 (compatible; LivestockNewsBot/1.0)"
 
@@ -241,7 +242,15 @@ def main() -> int:
         merged.append(item)
 
     merged.sort(key=lambda x: x.get("published") or x.get("firstSeen") or "", reverse=True)
-    merged = merged[:MAX_ITEMS]
+    merged = [m for m in merged if not m.get("hidden")]  # 축산과 무관하다고 판단된 기사는 버림
+    total = sum(KEEP.values())
+    picked = []
+    for region, n in KEEP.items():
+        picked += [m for m in merged if m.get("region") == region][:n]
+    rest = [m for m in merged if m not in picked]
+    picked += rest[: total - len(picked)]
+    picked.sort(key=lambda x: x.get("published") or x.get("firstSeen") or "", reverse=True)
+    merged = picked
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({

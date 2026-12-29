@@ -83,15 +83,25 @@ def resolve_google_news(link: str) -> str:
 
 # ---------- 2. 기사 본문 추출 ----------
 class ArticleParser(HTMLParser):
-    SKIP = {"script", "style", "nav", "footer", "header", "aside", "form", "noscript", "figcaption", "button"}
+    SKIP = {"script", "style", "nav", "footer", "header", "aside", "form", "noscript", "figcaption", "button",
+            "select", "option", "iframe", "svg"}
+    BLOCK = {"p", "div", "br", "li", "td", "article", "section", "h1", "h2", "h3", "h4", "tr", "dd", "blockquote"}
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.depth_skip = 0
         self.in_p = False
         self.buf: list[str] = []
-        self.paras: list[str] = []
+        self.paras: list[str] = []      # <p> 문단
+        self.line: list[str] = []
+        self.lines: list[str] = []      # <p>를 안 쓰는 사이트용: 블록 단위 글줄
         self.meta: dict[str, str] = {}
+
+    def _flush_line(self):
+        t = re.sub(r"\s+", " ", "".join(self.line)).strip()
+        if len(t) >= 40:
+            self.lines.append(t)
+        self.line = []
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -101,6 +111,8 @@ class ArticleParser(HTMLParser):
                 self.meta.setdefault(key, a["content"])
         if tag in self.SKIP:
             self.depth_skip += 1
+        if tag in self.BLOCK:
+            self._flush_line()
         if tag == "br" and self.in_p:
             self.buf.append(" ")
         if tag == "p":
@@ -109,6 +121,8 @@ class ArticleParser(HTMLParser):
     def handle_endtag(self, tag):
         if tag in self.SKIP and self.depth_skip:
             self.depth_skip -= 1
+        if tag in self.BLOCK:
+            self._flush_line()
         if tag == "p" and self.in_p:
             self.in_p = False
             t = re.sub(r"\s+", " ", "".join(self.buf)).strip()
@@ -116,12 +130,30 @@ class ArticleParser(HTMLParser):
                 self.paras.append(t)
 
     def handle_data(self, data):
-        if self.in_p and not self.depth_skip:
+        if self.depth_skip:
+            return
+        self.line.append(data)
+        if self.in_p:
             self.buf.append(data)
 
 
-NOISE_P = re.compile(r"무단 ?전재|재배포 ?금지|저작권자|Copyright|구독|기자 ?=|@\w+\.(com|co\.kr|kr)|cookie|"
+# 어느 문단이든 버릴 것
+NOISE_P = re.compile(r"무단 ?전재|재배포 ?금지|저작권자|Copyright|cookie|"
                      r"Official websites use|\.gov website|official website of|Secure \.gov|JavaScript", re.I)
+# 짧은 문단일 때만 버릴 것(기자 이름·메일, 구독 안내 등)
+SHORT_NOISE_P = re.compile(r"구독|기자|@\w+\.(com|co\.kr|kr|net)|제보|ⓒ|▶|많이 본|관련 기사|댓글", re.I)
+# "(서울=연합뉴스) 홍길동 기자 = " 같은 머리말은 문단에서 떼어 낸다
+BYLINE_RE = re.compile(r"^\s*[\(\[][^\)\]]{1,30}=[^\)\]]{1,20}[\)\]]\s*(?:[가-힣]{2,4}\s*(?:기자|특파원)\s*=?)?\s*")
+
+
+def clean_paras(paras: list[str]) -> list[str]:
+    out = []
+    for t in paras:
+        t = BYLINE_RE.sub("", t).strip()
+        if not t or NOISE_P.search(t) or (len(t) < 120 and SHORT_NOISE_P.search(t)):
+            continue
+        out.append(t)
+    return out
 
 
 def extract(url: str) -> tuple[str, str]:
@@ -130,12 +162,30 @@ def extract(url: str) -> tuple[str, str]:
     p = ArticleParser()
     try:
         p.feed(page)
+        p._flush_line()
     except Exception:
         pass
-    paras = [t for t in p.paras if not NOISE_P.search(t)]
-    body = "\n".join(paras)[:TEXT_LIMIT]
+    body = "\n".join(clean_paras(p.paras))
+    if len(body) < FETCH_IF_BODY_UNDER:
+        # <p>로 본문을 못 찾으면 블록 단위 글줄 중 가장 긴 연속 구간을 본문으로 본다
+        alt = "\n".join(clean_paras(longest_run(p.lines)))
+        if len(alt) > len(body):
+            body = alt
     desc = html.unescape(p.meta.get("og:description") or p.meta.get("description") or "").strip()
-    return body, desc
+    return body[:TEXT_LIMIT], desc
+
+
+def longest_run(lines: list[str]) -> list[str]:
+    """메뉴·목록 같은 짧은 글줄 사이에서, 문장형(마침표로 끝나는) 글줄이 이어지는 가장 긴 구간."""
+    best, cur = [], []
+    for t in lines:
+        if re.search(r"[.!?다요]\W{0,3}$", t) and len(t) >= 40:
+            cur.append(t)
+        else:
+            if sum(map(len, cur)) > sum(map(len, best)):
+                best = cur
+            cur = []
+    return cur if sum(map(len, cur)) > sum(map(len, best)) else best
 
 
 # ---------- 3. Claude 요약·번역 ----------
@@ -254,8 +304,7 @@ def main() -> int:
 
     queue = [it for it in items if todo(it)]
     # 해외 기사(번역 필요)와 정부 기관 기사를 먼저, 그 안에서는 최신순
-    queue.sort(key=lambda it: it.get("published") or "", reverse=True)
-    queue.sort(key=lambda it: it.get("region") != "intl" and it.get("tier") != "gov")  # 안정 정렬
+    queue.sort(key=lambda it: it.get("published") or it.get("firstSeen") or "", reverse=True)  # 최신 기사부터
     queue = queue[:MAX_ITEMS]
     print(f"처리 대상 {len(queue)}건")
 
