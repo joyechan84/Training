@@ -288,7 +288,7 @@
   /* ---------------- 로딩 ---------------- */
   (async () => {
     const [n, m] = await Promise.allSettled([loadJSON("data/news.json"), loadJSON("data/market.json")]);
-    if (n.status === "fulfilled") news.items = n.value.items || [];
+    if (n.status === "fulfilled") news.items = (n.value.items || []).filter((x) => !x.hidden); // AI가 축산과 무관하다고 본 기사 제외
     renderAlerts(); renderNews();
 
     if (m.status === "fulfilled" && m.value.fx?.daily?.length) {

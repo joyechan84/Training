@@ -89,9 +89,23 @@ NOISE_RE = re.compile(
 )
 
 
+# '사료(史料)'처럼 축산 낱말과 글자만 같은 역사·문화 기사
+HISTORY_RE = re.compile(r"독립운동|독립기념관|역사|사료집|문서집|실록|고문서|기록물|박물관|유물|문화재|발굴|사학|국사편찬")
+# 수산 양식, 경조사·인사, 기부·전달, 사이트 메뉴 같은 제목
+EXTRA_NOISE_RE = re.compile(
+    r"양식 ?어가|양식장|수산물|넙치|광어|전복|김 양식|"
+    r"부친상|모친상|빙부상|빙모상|별세|발인|인사발령|보이스피싱|"
+    r"상당 .{0,10}전달|kg 전달|원 상당|학자금|노인회|소외계층|취약계층|"
+    r"WebWizard|제공합니다|알려드립니다|모아 정보|^[-–]\s|\s[-–|]$|멀티미디|Job Description"
+)
+
+
 def is_stale_or_noise(title: str) -> bool:
-    """행사·인사 등 잡음 기사이거나, 제목에 2년 이상 지난 연도가 있는 옛 자료인지."""
-    if NOISE_RE.search(title):
+    """잡음 기사(행사·인사·역사 사료·수산·메뉴 제목)이거나, 제목에 2년 이상 지난 연도가 있는 옛 자료인지."""
+    t = title.strip()
+    if NOISE_RE.search(t) or EXTRA_NOISE_RE.search(t) or len(t) < 8:
+        return True
+    if HISTORY_RE.search(t) and not LIVESTOCK_RE.search(t.replace("사료", "")):
         return True
     years = [int(y) for y in re.findall(r"(?<!\d)(20\d\d)(?!\d)", title)]
     return bool(years) and max(years) < datetime.now(KST).year - 1
