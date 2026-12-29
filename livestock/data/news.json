@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:42:26.089029+09:00",
+ "updated": "2026-12-29T10:50:53.535439+09:00",
  "sources": [
   {
    "source": "농림축산식품부",
@@ -34,7 +34,7 @@
   {
    "source": "연합뉴스",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "source": "농민신문",
@@ -79,8 +79,19 @@
    "category": "정책·제도",
    "published": "2026-12-29T10:11:23+09:00",
    "firstSeen": "2026-12-29T10:31:11.395687+09:00",
-   "attempts": 0,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334535"
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334535",
+   "lead": "농림축산식품부(이하 농식품부)는 동물복지축산 인증제를 활성화하고 지속 가능한 축산 기반을 조성하기 위해 내년부터 ‘동물복지축산 직불제 시범 사업’을 추진한다. 이번 시범 사업은 동물복지축산 인증 농장 중 일반 농가 대비 소득 감소 폭이 크고 인증제 참여율이 높은 돼지와 산란계를 대상으로 3년간 추진할 계획이다.",
+   "title_ko": "내년부터 ‘동물복지축산 직불제 시범 사업‘ 추진",
+   "ai_summary": [
+    "농식품부는 내년부터 3년간 ‘동물복지축산 직불제 시범 사업’을 추진합니다.",
+    "대상은 동물복지 인증을 받은 돼지와 산란계 농장으로, 사육 감소 등에 따른 소득 감소분 일부를 지원합니다.",
+    "지원 단가는 돼지 1마리당 6800원, 계란 1개당 1.8원이며 농가당 연간 한도는 3000만 원입니다.",
+    "신청은 내년 2~3월 농장 소재 시군구 담당부서에서 받고, 현장점검 뒤 12월 말까지 지급할 예정입니다."
+   ],
+   "impact": "동물복지 인증 돼지·산란계 농가는 내년 2~3월에 직불금을 신청할 수 있고, 인증을 고민하는 농가는 지원 단가를 따져볼 만합니다.",
+   "ai": "2026-12-29",
+   "ai_full": false
   },
   {
    "title": "표시 없이 한우·돼지갈비 판매 목적 보관…대전서 4곳 적발",
@@ -133,8 +144,19 @@
    "category": "양돈",
    "published": "2026-12-29T06:02:12+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://www.nongmin.com/article/20261228500605"
+   "attempts": 1,
+   "url": "https://www.nongmin.com/article/20261228500605",
+   "lead": "새해부터 ‘동물복지축산 직불제’가 3년간 시범 시행된다. 농림축산식품부는 2027년 동물복지축산 직불제 시범사업을 추진한다고 29일 밝혔다.",
+   "title_ko": "“돼지 1마리 6800원·달걀 1개 1.8원 지급”…새해 ‘동물복지축산 직불제’ 시범 도입",
+   "ai_summary": [
+    "농림축산식품부는 2027년부터 3년간 ‘동물복지축산 직불제’를 시범 시행한다.",
+    "대상은 동물복지축산 인증을 받은 돼지·산란계 농장으로, 사육마릿수 감소와 시설 개선 등에 따른 소득 감소분 일부를 지원한다.",
+    "지급단가는 돼지 1마리당 6800원, 달걀 1개당 1.8원이며 농가당 연간 한도는 3000만원이다.",
+    "신청은 2027년 2~3월 농장 소재 시·군·구 담당부서에서 받고, 현장점검을 거쳐 12월 말까지 지급할 예정이다."
+   ],
+   "impact": "동물복지 인증을 받은 양돈·산란계 농가는 2027년 2~3월에 직불금을 신청할 수 있으며, 정부는 대상 축종을 단계적으로 넓힐 계획입니다.",
+   "ai": "2026-12-29",
+   "ai_full": false
   },
   {
    "title": "농식품부, 동물복지축산 직불제 시범 사업 추진…소득 감소 보전",
@@ -162,8 +184,19 @@
    "category": "일반",
    "published": "2026-12-29T02:30:50+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://www.rda.go.kr/board/board.do?boardId=ancmtt&prgId=nei_ancmttEntry&menu_id=pun&currPage=4&dataNo=100000812576&mode=updateCnt&searchKey=&searchVal="
+   "attempts": 1,
+   "url": "https://www.rda.go.kr/board/board.do?boardId=ancmtt&prgId=nei_ancmttEntry&menu_id=pun&currPage=4&dataNo=100000812576&mode=updateCnt&searchKey=&searchVal=",
+   "lead": "2026년도 가축인공수정사 면허 실기시험 시행계획을 다음과 같이 공고합니다. - 시험일시: 2026.",
+   "title_ko": "2026년도 가축인공수정사 면허 실기시험 시행계획 공고",
+   "ai_summary": [
+    "2026년도 가축인공수정사 면허 실기시험 시행계획이 공고됐습니다.",
+    "시험은 2026년 8월 29일(토) 13:00~18:00에 치러집니다.",
+    "응시자는 12:30까지 응시자대기실에 들어가야 합니다.",
+    "응시 전 공고 첨부파일의 유의사항을 꼭 읽어야 합니다."
+   ],
+   "impact": "가축인공수정사 면허 실기시험에 응시하는 농장주는 시험일과 입실 시간, 유의사항을 미리 확인해야 합니다.",
+   "ai": "2026-12-29",
+   "ai_full": true
   },
   {
    "title": "경북 고령 돈사에 불…돼지 1천20마리 폐사(종합)",
@@ -191,8 +224,19 @@
    "category": "한우·소",
    "published": "2026-12-28T17:38:00+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://www.nongmin.com/article/20261228500443"
+   "attempts": 1,
+   "url": "https://www.nongmin.com/article/20261228500443",
+   "lead": "전국한우협회와 나눔축산운동본부, 롯데GRS 3곳은 연말을 맞아 홀트아동복지회에 1200만원 상당의 ‘롯데리아 한우불고기버거세트’ 쿠폰 1160여장을 기탁했다고 28일 밝혔다. 행사는 농가·정부가 합심해 조성한 한우자조금을 활용한 ‘사랑의 한우 나눔’ 사회공헌사업으로 추진됐다.",
+   "title_ko": "“얘들아, 한우불고기버거로 행복한 연말 보내렴”",
+   "ai_summary": [
+    "전국한우협회, 나눔축산운동본부, 롯데GRS가 홀트아동복지회에 햄버거 쿠폰을 기탁했다고 28일 밝혔습니다.",
+    "기탁품은 1200만원 상당의 ‘롯데리아 한우불고기버거세트’ 쿠폰 1160여장입니다.",
+    "한우자조금을 활용한 ‘사랑의 한우 나눔’ 사회공헌사업으로, 지난해에 이어 2년째입니다.",
+    "쿠폰은 홀트아동복지회를 통해 도움이 필요한 아동·청소년에게 전달될 예정입니다."
+   ],
+   "impact": "농가와 정부가 함께 조성한 한우자조금이 한우를 활용한 나눔 사업에도 쓰이고 있습니다.",
+   "ai": "2026-12-29",
+   "ai_full": false
   },
   {
    "title": "철원군, 축산악취 저감 교육·민관협의회 잇따라 개최",
@@ -205,8 +249,15 @@
    "category": "환경·분뇨",
    "published": "2026-12-28T17:32:43+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://cb.yna.co.kr/gate/big5/m-cn.yna.co.kr/view/AKR20261223141000062"
+   "attempts": 1,
+   "url": "https://cb.yna.co.kr/gate/big5/m-cn.yna.co.kr/view/AKR20261223141000062",
+   "title_ko": "철원군, 축산악취 저감 교육·민관협의회 잇따라 개최",
+   "ai_summary": [
+    "강원 철원군이 축산악취를 줄이기 위한 교육과 민관협의회를 잇따라 열었다는 소식입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29",
+   "ai_full": false
   },
   {
    "title": "구제역, 청주·충주 방역지역 내 예찰 검사 과정서 추가 확인",
@@ -269,8 +320,19 @@
    "category": "방역·질병",
    "published": "2026-12-28T11:11:15+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://www.yna.co.kr/view/AKR20261228070500064"
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261228070500064",
+   "lead": "충북도는 구제역 확산 방지를 위해 도내 11개 시군에 '도지사 특별지시'(제1호)를 시달했다고 28일 밝혔다. 이달 17일 청주와 충주의 돼지농장에서 구제역 발생한 데 이어 25일 방역대 내 농장에서 추가 발생이 확인된 데 따른 조처다.",
+   "title_ko": "'구제역 확산 방지 총력'…충북도지사 특별지시 시달",
+   "ai_summary": [
+    "충북도는 28일 구제역 확산을 막으려고 11개 시군에 '도지사 특별지시' 제1호를 내렸습니다.",
+    "17일 청주·충주 돼지농장에서 구제역이 발생했고, 25일 방역대 안 농장에서 추가 발생이 확인됐습니다.",
+    "재난관리기금 3억2천만원을 들여 발생지 주변 10㎞ 안 농장에 긴급백신을 추가 접종합니다.",
+    "28일부터 내년 1월 1일까지 농장 간 우제류 이동을 막고(도축 출하만 허용), 발생 시군 외 우시장 6곳도 닫습니다."
+   ],
+   "impact": "충북 우제류 농가는 백신 접종과 외부인·차량 통제, 소독을 철저히 하고, 1월 1일까지의 이동 제한에 맞춰 출하·거래 일정을 확인해야 합니다.",
+   "ai": "2026-12-29",
+   "ai_full": false
   },
   {
    "title": "강원한우·강원우유·감자빵, 지역 대표 브랜드 상생협력 나선다",
@@ -283,8 +345,19 @@
    "category": "한우·소",
    "published": "2026-12-28T10:46:39+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334488"
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334488",
+   "lead": "농협경제지주 강원본부(본부장 김병용)는 지난 24일 농업회사법인 밭㈜, 강원한우조합공동사업법인, 춘천철원화천양구축산농협(조합장 이중호)과 함께 강원 농축산물의 부가가치 제고를 위한 상생협력 업무협약을 체결했다. 이번 협약은 강원한우·강원우유와 지역 대표 관광 먹거리인 감자빵을 연계해 새로운 상품과 소비 가치를 창출하고 지역 농축산물의 경쟁력 및 농가 소득을 높이기 위해 마련됐다.",
+   "title_ko": "강원한우·강원우유·감자빵, 지역 대표 브랜드 상생협력 나선다",
+   "ai_summary": [
+    "농협경제지주 강원본부는 지난 24일 밭㈜, 강원한우조합공동사업법인, 춘천철원화천양구축산농협과 상생협력 협약을 맺었습니다.",
+    "강원한우·강원우유를 감자빵과 연계해 지역 농축산물의 경쟁력과 농가 소득을 높이는 것이 목적입니다.",
+    "참여기관들은 한우감자빵 등 신제품과 강원우유·감자 유제품을 개발하고, 공동마케팅과 온·오프라인 판매망 확대에 협력할 계획입니다.",
+    "12월 24일부터 25일까지는 밭㈜에서 신제품 '한우감자빵' 무료시식과 판매 등 소비촉진 행사도 열렸습니다."
+   ],
+   "impact": "한우와 우유를 지역 관광 먹거리와 묶는 방식은 축산물의 새 소비처를 넓히는 사례로 참고할 만합니다.",
+   "ai": "2026-12-29",
+   "ai_full": false
   },
   {
    "title": "인제축협, 축산물판매장 원통점·현리점 새단장 이전 개점",
@@ -347,8 +420,19 @@
    "category": "낙농",
    "published": "2026-12-28T09:38:10+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334479"
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334479",
+   "lead": "서울우유협동조합이 지난 23일, 24일 양일간 본조합 대강당에서 내년 사업계획을 결정하는 임시대의원회를 개최하고 사업 규모 약 2조4000억 원을 최종 의결했다고 28일 밝혔다. 내년 서울우유의 경영목표는 ‘더 강한 서울우유, 시장 경쟁력 강화 및 신성장 사업영역 확대를 통한 미래 경쟁력 확보’로 결정됐다.",
+   "title_ko": "서울우유, 내년 사업계획 확정…시장 경쟁력 강화할 것",
+   "ai_summary": [
+    "서울우유협동조합이 23~24일 임시대의원회를 열어 내년 사업 규모를 약 2조4000억 원으로 의결했습니다.",
+    "내년 경영목표는 시장 경쟁력 강화와 신성장 사업 확대를 통한 미래 경쟁력 확보입니다.",
+    "A2+우유 등 핵심 브랜드를 집중 육성하고, 고품질 원유 기반의 신사업을 넓힐 계획입니다.",
+    "최고 품질 원유를 안정적으로 공급하기 위해 목장 경쟁력 강화에도 힘쓰기로 했습니다."
+   ],
+   "impact": "서울우유가 A2+우유 육성과 목장 경쟁력 강화를 내년 계획에 담아, 낙농가는 관련 후속 지원책을 눈여겨볼 만합니다.",
+   "ai": "2026-12-29",
+   "ai_full": false
   },
   {
    "title": "울산 유통 한우 검사 결과 '모두 진짜'…이력 불일치는 9건 적발",
@@ -361,8 +445,19 @@
    "category": "한우·소",
    "published": "2026-12-28T09:05:00+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://www.yna.co.kr/view/AKR20261227053600057"
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261227053600057",
+   "lead": "울산시 보건환경연구원은 한우 유통 질서 확립을 위해 '한우 확인 검사'를 한 결과, 검사 대상 소고기가 모두 한우가 맞는 것으로 확인됐다고 28일 밝혔다. 이 검사는 한우로 표기돼 유통되는 소고기의 대립유전자로 검증해 실제 한우가 맞는지 확인하는 것이다.",
+   "title_ko": "울산 유통 한우 검사 결과 '모두 진짜'…이력 불일치는 9건 적발",
+   "ai_summary": [
+    "울산시 보건환경연구원이 올해 1월부터 이달까지 소고기 416건을 검사했더니 모두 한우였습니다.",
+    "검사 시료는 구·군 친환경급식지원센터와 식육판매업소 등에서 수거했습니다.",
+    "판매업소와 도축단계 시료를 대조한 동일성 검사에서는 100건 중 9건이 불일치했습니다.",
+    "연구원은 해당 업체에 과태료 부과 등 행정조치를 하도록 관할 기관에 통보했습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29",
+   "ai_full": false
   },
   {
    "title": "청주·충주서 구제역 추가 발생…방역관리 강화",
@@ -473,8 +568,19 @@
    "category": "방역·질병",
    "published": "2026-12-28T07:00:00+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334466"
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334466",
+   "lead": "구제역이 확산세를 보이면서 관련업계와 방역당국에 비상이 걸렸다. 지난 22일 전남광주통합특별시 강진군 소재 축산연구소에서 사육중인 소 309마리에 대한 예찰 검사 결과 구제역이 확인됐다.",
+   "title_ko": "[사설] 축산연구소까지 뚫린 구제역...확산 저지에 총력을",
+   "ai_summary": [
+    "22일 전남광주통합특별시 강진군 축산연구소의 소 309마리 예찰 검사에서 구제역이 확인됐습니다.",
+    "이달에는 안성(1일·10일 3건), 청주·충주(18일), 용인(20일) 등에서도 발생해 올해 총 21건 중 7건이 나왔습니다.",
+    "방역당국은 강진군의 위기경보를 '심각'으로 올리고 일시 이동중지와 백신접종 등 긴급 방역에 나섰습니다.",
+    "사설은 백신접종을 빈틈없이 점검하고, 농가는 외부인 출입 통제와 축사 안팎 소독을 강화하라고 당부했습니다."
+   ],
+   "impact": "구제역이 여러 지역에서 잇따르는 만큼 농가는 백신접종 누락이 없는지 확인하고 출입 통제와 소독을 강화해야 합니다.",
+   "ai": "2026-12-29",
+   "ai_full": false
   },
   {
    "title": "[탐방] 효덕목장",
@@ -537,8 +643,19 @@
    "category": "일반",
    "published": "2026-12-28T07:00:00+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334437"
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334437",
+   "lead": "지난달 총사료 생산량이 180만 5457톤으로 전월보다 4% 가량 감소한 것으로 나타났다.",
+   "title_ko": "11월 전축종 사료 생산량 전월대비 4% 감소",
+   "ai_summary": [
+    "11월 총사료 생산량은 180만5457톤으로 전월보다 약 4% 줄었고, 모든 축종에서 감소했습니다.",
+    "육계사료가 23만4629톤으로 5.7% 줄어 감소 폭이 가장 컸고, 산란계사료는 4.1%, 양계사료 전체는 4.8% 감소했습니다.",
+    "양돈사료는 60만7146톤(-3.4%), 낙농 9만5317톤(-2.4%), 비육 41만488톤(-3.1%), 기타 14만4011톤(-4.2%)이었습니다.",
+    "업계 관계자는 전 축종 감소는 이례적이며, 낙농·비육은 지난해보다도 적어 사육 마릿수가 줄고 있다는 판단이 나온다고 말했습니다."
+   ],
+   "impact": "낙농·비육사료가 지난해보다도 줄어든 만큼, 소 사육 농가는 사육 마릿수 감소 흐름과 이에 따른 수급 변화를 살펴볼 필요가 있습니다.",
+   "ai": "2026-12-29",
+   "ai_full": false
   },
   {
    "title": "[시론] 고병원성 AI 백신 정책 도입 논의, 가금 산업 보호가 출발점이다.",
@@ -616,6 +733,30 @@
    "ai_full": true
   },
   {
+   "title": "[동정] 송미령 농림축산식품부 장관",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIaHE0UlA4b0hOTEE0Nm1HX1A4UEswUjI0a3llVkpSNW5GYUhYTnRCYVRrckJPZ19NOFZxSzFIT0FjeGVqMkxvU3V5Z0Q1LTlKZ2paZkdnV0xBSGJVTDVydU1qek1iZFhpNTlkcg?oc=5",
+   "summary": "",
+   "source": "농수축산신문",
+   "publisher": "농수축산신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "일반",
+   "published": "2026-12-28T07:00:00+09:00",
+   "firstSeen": "2026-12-29T10:50:53.535439+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334471",
+   "lead": "23일 전남 보성군 소재 제다업체를 방문해 지역 경제 활성화를 위한 차산업 발전방안을 논의하고 농어촌 기본소득 시범사업 추진 상황을 점검했다.",
+   "title_ko": "[동정] 송미령 농림축산식품부 장관",
+   "ai_summary": [
+    "송미령 농림축산식품부 장관이 23일 전남 보성군의 제다업체를 방문했습니다.",
+    "지역 경제를 살릴 차산업 발전방안을 논의하고, 농어촌 기본소득 시범사업 추진 상황을 점검했습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29",
+   "ai_full": false,
+   "hidden": true
+  },
+  {
    "title": "동물용 세포외소포치료제 품질, 비임상 및 임상 평가 가이드라인 - 농림축산검역본부",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IZGEzcGZ4MVNFX0VBbkJ2bFJZU0tCTXlwLV94d1NoRmtEWE8tMlUyZERzTHBSbllvQlNxcXZYTVQ0UzJfR1NQY2tyRnkxZnB6NkRiU2tOaXNJRFBhWjBRSzg0M0ZscHU5LTFwUkxB?oc=5",
    "summary": "",
@@ -626,22 +767,16 @@
    "category": "일반",
    "published": "2026-12-28T06:37:34+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://www.qia.go.kr/viewwebQiaCom.do?id=66809&type=2_14dwyp"
-  },
-  {
-   "title": "농촌진흥청, 정읍 동계 사료작물 생육 점검·현장 기술지원",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObURQYmR3VE5qbUZqSkRUR3VHem5NTWdhdWtuRV84Y1J0YUxwMjhfT3ZUTnBOclRXd1NyZmdBNmhHcEI4aE1FYkx5WEEtRjdhWGp6RHJXazhwS1F2N1Etek9EdHdqWl93bWtIMGgySnFwUUNDbUFjWDV0QU9fY1FGMkdGaWxhdzd5UGE0?oc=5",
-   "summary": "",
-   "source": "대한민국 정책브리핑",
-   "publisher": "대한민국 정책브리핑",
-   "tier": "gov",
-   "region": "kr",
-   "category": "기술·연구",
-   "published": "2026-12-28T01:26:31+09:00",
-   "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://m.korea.kr/news/pressReleaseView.do?newsId=156794294&pWise=mSub&pWiseSub=C2"
+   "attempts": 1,
+   "url": "https://www.qia.go.kr/viewwebQiaCom.do?id=66809&type=2_14dwyp",
+   "title_ko": "동물용 세포외소포치료제 품질, 비임상 및 임상 평가 가이드라인 - 농림축산검역본부",
+   "ai_summary": [
+    "농림축산검역본부 자료로, 제목은 동물용 세포외소포치료제의 품질·비임상·임상 평가 가이드라인입니다.",
+    "원문 본문을 읽지 못해 구체적인 평가 기준과 적용 시점은 확인되지 않았습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29",
+   "ai_full": false
   },
   {
    "title": "Livestock Risk Protection Breeding Cattle",
@@ -808,8 +943,20 @@
    "category": "방역·질병",
    "published": "2026-12-17T17:00:00+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://rr-asia.woah.org/en/news/a-day-in-the-life-of-an-animal-health-worker-discover-woahs-new-documentary-series/"
+   "attempts": 1,
+   "url": "https://rr-asia.woah.org/en/news/a-day-in-the-life-of-an-animal-health-worker-discover-woahs-new-documentary-series/",
+   "lead": "What does a typical day look like for an animal health worker? From protecting wildlife and caring for livestock to preventing disease outbreaks and safeguarding food safety, their work goes far beyond what many people imagine.",
+   "title_ko": "동물보건 종사자의 하루: WOAH, 새 다큐멘터리 시리즈 공개",
+   "ai_summary": [
+    "세계동물보건기구(WOAH)가 '동물보건 종사자의 하루'라는 6부작 다큐멘터리를 공개했습니다.",
+    "아프리카, 아시아·태평양, 아메리카, 유럽의 6개국 수의 전문가들의 삶을 담았습니다.",
+    "이들은 가축 돌보기, 야생동물 보호, 질병 발생 예방, 식품 안전 지키기 등의 일을 합니다.",
+    "시리즈는 이들이 겪는 어려움과 헌신, 동물·사람·지역사회 건강에 대한 기여를 조명합니다.",
+    "WOAH는 간과되기 쉬운 수의 인력의 중요성과 더 큰 인정의 필요성도 강조했습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29",
+   "ai_full": true
   },
   {
    "title": "Livestock, Dairy, and Poultry Outlook: December 2026",
@@ -848,8 +995,16 @@
    "category": "낙농",
    "published": "2026-12-11T00:00:00+09:00",
    "firstSeen": "2026-12-29T09:42:07.865173+09:00",
-   "attempts": 0,
-   "url": "https://www.fas.usda.gov/data/dairy-monthly-imports-12102026"
+   "attempts": 1,
+   "url": "https://www.fas.usda.gov/data/dairy-monthly-imports-12102026",
+   "title_ko": "낙농품 월간 수입 현황 (Dairy Monthly Imports)",
+   "ai_summary": [
+    "미국 농무부(USDA)가 '낙농품 월간 수입(Dairy Monthly Imports)'이라는 제목의 자료를 게시했습니다.",
+    "원문을 열 수 없어 수입 물량, 품목, 대상 기간 등 구체적인 내용은 확인하지 못했습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-29",
+   "ai_full": false
   },
   {
    "title": "NIFA Awards $1.9M in Animal Health, Production and Animal Products Postdoctoral Fellowships",
