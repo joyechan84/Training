@@ -44,10 +44,6 @@ EN_KW = "(livestock OR cattle OR swine OR pig OR poultry OR dairy OR \"animal he
 # tier: gov = 정부·공공기관, intl = 국제기구, press = 공영·전문 언론
 SOURCES = [
     # --- 국내 정부·공공기관 ---
-    {"name": "농림축산식품부", "tier": "gov", "region": "kr", "filter": True,  # 부처 전체 피드 → 축산 키워드 필터
-     "url": "https://www.korea.kr/rss/dept_mafra.xml"},
-    {"name": "농촌진흥청", "tier": "gov", "region": "kr", "filter": True,
-     "url": "https://www.korea.kr/rss/dept_rda.xml"},
     {"name": "농림축산식품부", "tier": "gov", "region": "kr", "filter": False,
      "url": gnews(f"site:mafra.go.kr {KO_KW}")},
     {"name": "농촌진흥청·국립축산과학원", "tier": "gov", "region": "kr", "filter": False,
@@ -84,6 +80,12 @@ LIVESTOCK_RE = re.compile(
     r"흑염소|양봉|꿀벌|말산업|분뇨|퇴비|동물복지|가축전염병|livestock|cattle|swine|pig|poultry|dairy|"
     r"avian|animal health|beef|pork|egg",
     re.IGNORECASE,
+)
+
+# 농장 경영과 무관한 행사·홍보성 기사와 기관 소개 페이지는 제외
+NOISE_RE = re.compile(
+    r"후원|기부|나눔|봉사|표창|수상|장학금|성금|위문|사랑의|감사패|기념식|취임|신년사|인사\b|부고|"
+    r"양식어|수산과학|어업인|어선|동물용 의약품 정보|^홈\b|사이트맵|채용|입찰"
 )
 
 CATEGORIES = [
@@ -157,7 +159,7 @@ def parse_feed(raw: bytes, src: dict) -> list[dict]:
         # Google News 제목은 "제목 - 언론사" 형식
         if publisher and title.endswith(" - " + publisher):
             title = title[: -len(" - " + publisher)].strip()
-        if not LIVESTOCK_RE.search(title + " " + desc):
+        if not LIVESTOCK_RE.search(title + " " + desc) or NOISE_RE.search(title):
             continue
         # Google News 요약은 제목 반복이 대부분이므로 버린다
         if "news.google.com" in src["url"] and desc.startswith(title[:20]):
