@@ -161,6 +161,10 @@ def parse_feed(raw: bytes, src: dict) -> list[dict]:
             title = title[: -len(" - " + publisher)].strip()
         if not LIVESTOCK_RE.search(title + " " + desc) or NOISE_RE.search(title):
             continue
+        # 제목에 2년 이상 지난 연도가 있으면 검색에 섞인 옛 자료로 보고 제외
+        years = [int(y) for y in re.findall(r"(?<!\d)(20\d\d)(?!\d)", title)]
+        if years and max(years) < datetime.now(KST).year - 1:
+            continue
         # Google News 요약은 제목 반복이 대부분이므로 버린다
         if "news.google.com" in src["url"] and desc.startswith(title[:20]):
             desc = ""
@@ -204,7 +208,8 @@ def main() -> int:
 
     cutoff = now - timedelta(days=MAX_AGE_DAYS)
     seen, merged = set(), []
-    for item in fresh + existing:
+    # 기존 항목을 먼저 두어 요약·번역 필드가 새로 받은 같은 기사로 덮이지 않게 한다
+    for item in existing + fresh:
         key = norm_title(item["title"])
         if key in seen:
             continue

@@ -41,7 +41,7 @@
   const ALERT_RE = /발생|확진|의심|이동중지|일시이동|스탠드스틸|살처분|위기경보|심각 단계|주의 단계|경계 단계/;
   const TIER = { gov: "정부·공공", intl: "국제기구", press: "언론" };
   const PAGE = 30;
-  const news = { items: [], region: "all", kind: "all", q: "", shown: PAGE };
+  const news = { items: [], region: "all", kind: "all", q: "", shown: PAGE, open: new Set() };
 
   const kindMatch = (n, k) => {
     if (k.id === "all") return true;
@@ -64,7 +64,7 @@
     return news.items.filter((n) =>
       (news.region === "all" || n.region === news.region) &&
       (ignoreKind || kindMatch(n, kind)) &&
-      (!q || (n.title + " " + (n.summary || "") + " " + n.source).toLowerCase().includes(q)));
+      (!q || [n.title, n.title_ko, n.summary, ...(n.ai_summary || []), n.source].join(" ").toLowerCase().includes(q)));
   }
 
   function renderAlerts() {
@@ -72,8 +72,22 @@
     const hits = news.items.filter((n) => n.region === "kr" && when(n).getTime() >= cutoff &&
       (n.category === "방역·질병" || /방역|가축전염병/.test(n.title)) && ALERT_RE.test(n.title)).slice(0, 4);
     $("#alerts").innerHTML = hits.length ? `<div class="alert" role="alert"><h2>🚨 최근 3일 방역 소식</h2><ul>${
-      hits.map((n) => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a> <small>(${esc(n.source)}, ${dayLabel(when(n))})</small></li>`).join("")
+      hits.map((n) => `<li><a href="${esc(n.url || n.link)}" target="_blank" rel="noopener noreferrer">${esc(n.title_ko || n.title)}</a> <small>(${esc(n.source)}, ${dayLabel(when(n))})</small></li>`).join("")
     }</ul></div>` : "";
+  }
+
+  function detail(n) {
+    const sum = n.ai_summary?.length
+      ? `<ul class="sum">${n.ai_summary.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>`
+      : n.lead ? `<p class="lead">${esc(n.lead)}</p><p class="src">자동 요약이 아직 없어 기사 첫 부분을 보여 드립니다.</p>`
+      : `<p class="src">요약이 아직 없습니다. 원문에서 내용을 확인해 주세요.</p>`;
+    return `<div class="news-body">
+      ${sum}
+      ${n.impact ? `<p class="impact"><b>농장에서는</b> ${esc(n.impact)}</p>` : ""}
+      ${n.title_ko && n.title_ko !== n.title ? `<p class="orig">원래 제목: ${esc(n.title)}</p>` : ""}
+      <a class="go" href="${esc(n.url || n.link)}" target="_blank" rel="noopener noreferrer">원문 기사 보기 ↗</a>
+      ${n.region === "intl" && n.ai_summary ? '<p class="src">요약과 제목은 AI가 번역했습니다. 정확한 내용은 원문을 확인하세요.</p>' : ""}
+    </div>`;
   }
 
   function renderNews() {
@@ -94,10 +108,18 @@
     list.slice(0, news.shown).forEach((n) => {
       const label = dayLabel(when(n));
       if (label !== last) { html += `<div class="day-head">${label}</div>`; last = label; }
-      html += `<a class="news-item" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer">
-        <h3>${esc(n.title)}</h3>${n.summary ? `<p>${esc(n.summary)}</p>` : ""}
-        <div class="meta"><span class="tier tier-${esc(n.tier)}">${TIER[n.tier] || ""}</span><span>${esc(n.source)}</span>
-        ${n.region === "intl" ? "<span>· 🌐 해외</span>" : ""}</div></a>`;
+      const i = news.items.indexOf(n);
+      const title = n.title_ko || n.title;
+      const open = news.open.has(i);
+      html += `<article class="news-item ${open ? "open" : ""}">
+        <button class="news-head" data-i="${i}" aria-expanded="${open}">
+          <h3>${esc(title)}</h3>
+          <div class="meta"><span class="tier tier-${esc(n.tier)}">${TIER[n.tier] || ""}</span><span>${esc(n.source)}</span>
+          ${n.region === "intl" ? "<span>· 🌐 해외</span>" : ""}${n.ai_summary ? '<span class="has-sum">· 요약 있음</span>' : ""}
+          <span class="chev" aria-hidden="true">${open ? "접기 ▲" : "펼치기 ▼"}</span></div>
+        </button>
+        ${open ? detail(n) : ""}
+      </article>`;
     });
     $("#news-list").innerHTML = html;
     $("#news-more").hidden = list.length <= news.shown;
@@ -114,6 +136,12 @@
   });
   $("#news-search").addEventListener("input", (e) => { news.q = e.target.value; news.shown = PAGE; renderNews(); });
   $("#news-more").addEventListener("click", () => { news.shown += PAGE; renderNews(); });
+  $("#news-list").addEventListener("click", (e) => {
+    const b = e.target.closest(".news-head"); if (!b) return;
+    const i = Number(b.dataset.i);
+    news.open.has(i) ? news.open.delete(i) : news.open.add(i);
+    renderNews();
+  });
 
   /* ================= 환율·사료비 ================= */
   // 기본 구입가는 대략적인 예시값. 농장주가 실제 단가로 바꿔 입력한다.
