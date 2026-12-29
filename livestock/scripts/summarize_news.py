@@ -11,7 +11,7 @@
 
 환경변수
 - NEWS_SUMMARY_MAX: 한 번에 처리할 기사 수 (기본 40)
-- NEWS_SUMMARY_MODEL: 모델 ID (기본 claude-opus-5-6)
+- NEWS_SUMMARY_MODEL: 모델 ID (기본 claude-sonnet-5-6)
 """
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ KST = timezone(timedelta(hours=9))
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 MAX_ITEMS = int(os.environ.get("NEWS_SUMMARY_MAX", "40"))
-MODEL = os.environ.get("NEWS_SUMMARY_MODEL", "claude-opus-5-6")
+MODEL = os.environ.get("NEWS_SUMMARY_MODEL", "claude-sonnet-5-6")
 MAX_ATTEMPTS = 2
 TEXT_LIMIT = 6000
 
