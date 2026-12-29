@@ -120,7 +120,8 @@ class ArticleParser(HTMLParser):
             self.buf.append(data)
 
 
-NOISE_P = re.compile(r"무단 ?전재|재배포 ?금지|저작권자|Copyright|구독|기자 ?=|@\w+\.(com|co\.kr|kr)|cookie", re.I)
+NOISE_P = re.compile(r"무단 ?전재|재배포 ?금지|저작권자|Copyright|구독|기자 ?=|@\w+\.(com|co\.kr|kr)|cookie|"
+                     r"Official websites use|\.gov website|official website of|Secure \.gov|JavaScript", re.I)
 
 
 def extract(url: str) -> tuple[str, str]:
