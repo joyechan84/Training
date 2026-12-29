@@ -163,6 +163,7 @@ SYSTEM = """당신은 한국 축산 농장주를 위한 뉴스 편집자입니�
 - 최종 답은 지정된 JSON 형식으로만 냅니다."""
 
 FETCH_IF_BODY_UNDER = 800
+FETCH_BLOCKED: set[str] = set()  # 원문 읽기를 거부한 사이트(이번 실행 동안 기억)
 
 
 def summarize(client, item: dict, body: str, desc: str) -> dict | None:
@@ -183,8 +184,10 @@ def summarize(client, item: dict, body: str, desc: str) -> dict | None:
         output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
         system=SYSTEM,
     )
+    host = urllib.parse.urlparse(url).hostname if url else None
+    if host in FETCH_BLOCKED:
+        can_fetch = False
     if can_fetch:
-        host = urllib.parse.urlparse(url).hostname
         # 서버에서 원문을 한 번만 읽게 하고, 그 사이트로만 제한
         kwargs["tools"] = [{"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": 1,
                             "allowed_domains": [host], "max_content_tokens": 12000}]
@@ -200,6 +203,11 @@ def summarize(client, item: dict, body: str, desc: str) -> dict | None:
         print(f"  요청 한도 초과: {e}", file=sys.stderr)
         raise
     except anthropic.APIStatusError as e:
+        if can_fetch and e.status_code == 400 and "not accessible" in str(e.message):
+            # 사이트가 원문 읽기를 막음: 그 사이트는 건너뛰고 원문 읽기 없이 다시 요약
+            FETCH_BLOCKED.add(host)
+            print(f"  원문 읽기 거부({host}): 받아 둔 내용으로 요약", file=sys.stderr)
+            return summarize(client, item, body, desc)
         print(f"  API 오류 {e.status_code}: {e.message}", file=sys.stderr)
         return None
     except anthropic.APIConnectionError as e:
