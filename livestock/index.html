@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="농장주를 위한 국내외 주요 축산뉴스와 원/달러 환율·예상 사료비를 한 화면에서 봅니다." />
+  <title>축산 데일리</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐄</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-top">
+      <h1>축산 데일리</h1>
+      <span id="updated" class="updated"></span>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-view="news" role="tab">📰 오늘의 축산 소식</button>
+      <button class="tab-btn" data-view="feed" role="tab">💱 환율·사료비</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 뉴스 -->
+    <section id="view-news" class="view active">
+      <div id="alerts"></div>
+      <div class="filter-row">
+        <div class="seg" id="news-region" role="group" aria-label="지역">
+          <button data-v="all" class="on">전체</button>
+          <button data-v="kr">국내</button>
+          <button data-v="intl">해외</button>
+        </div>
+        <input type="search" id="news-search" placeholder="검색" aria-label="뉴스 검색" />
+      </div>
+      <div class="chips" id="news-kinds" role="group" aria-label="분야"></div>
+      <div id="news-list"></div>
+      <button id="news-more" class="more-btn" hidden>더 보기</button>
+      <p id="news-empty" class="empty" hidden></p>
+      <p class="foot">출처: 농림축산식품부, 농촌진흥청, 농림축산검역본부, 축산물품질평가원, 한국농촌경제연구원, 정책브리핑, FAO, WOAH, USDA, 연합뉴스, 농민신문, 축산신문, 농수축산신문</p>
+    </section>
+
+    <!-- 환율·사료비 -->
+    <section id="view-feed" class="view">
+      <div id="market-empty" class="empty" hidden></div>
+      <div id="market">
+        <div class="grid2">
+          <article class="panel">
+            <h2>원/달러 환율</h2>
+            <div class="big" id="fx-rate">-</div>
+            <div class="deltas" id="fx-deltas"></div>
+            <div id="fx-chart" class="chart"></div>
+            <p class="src" id="fx-src"></p>
+          </article>
+          <article class="panel outlook" id="outlook"></article>
+        </div>
+
+        <article class="panel">
+          <h2>우리 농장 사료비 계산</h2>
+          <div class="calc">
+            <label>축종
+              <select id="calc-kind"></select>
+            </label>
+            <label>사료 구입가 (원/kg)
+              <input type="number" id="calc-price" inputmode="numeric" min="0" step="10" />
+            </label>
+            <label>한 달 사용량 (톤)
+              <input type="number" id="calc-tons" inputmode="decimal" min="0" step="0.5" />
+            </label>
+          </div>
+          <div class="calc-out" id="calc-out"></div>
+          <p class="src">기본 구입가는 대략적인 예시값입니다. 실제 거래하는 사료 단가로 바꿔 주세요. 입력값은 이 기기에만 저장됩니다.</p>
+        </article>
+
+        <div class="grid2">
+          <article class="panel">
+            <h2>국제 사료곡물 가격</h2>
+            <table class="tbl" id="grain-table"></table>
+            <p class="src" id="grain-src"></p>
+          </article>
+          <article class="panel">
+            <h2>사료 원료 수입단가 (원화 환산)</h2>
+            <div id="cost-chart" class="chart"></div>
+            <p class="src">옥수수·대두박·소맥을 배합 비율로 섞은 1톤의 원화 가격입니다.</p>
+          </article>
+        </div>
+
+        <details class="panel how">
+          <summary>예상 사료비는 어떻게 계산하나요?</summary>
+          <ul id="how-list"></ul>
+          <p class="warn">실제 사료 가격은 사료회사 정책, 운임, 정부 지원 등에 따라 달라집니다. 방향을 가늠하는 참고 지표로 보세요.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
