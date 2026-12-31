@@ -71,7 +71,7 @@
     const cutoff = Date.now() - 3 * 86400e3;
     const hits = news.items.filter((n) => n.region === "kr" && when(n).getTime() >= cutoff &&
       (n.category === "방역·질병" || /방역|가축전염병/.test(n.title)) && ALERT_RE.test(n.title)).slice(0, 4);
-    $("#alerts").innerHTML = hits.length ? `<div class="alert" role="alert"><h2>🚨 최근 3일 방역 소식</h2><ul>${
+    $("#alerts").innerHTML = hits.length ? `<div class="alert" role="alert"><h2>🚨 오늘의 방역 소식</h2><ul>${
       hits.map((n) => `<li><a href="${esc(n.url || n.link)}" target="_blank" rel="noopener noreferrer">${esc(n.title_ko || n.title)}</a> <small>(${esc(n.source)}, ${dayLabel(when(n))})</small></li>`).join("")
     }</ul></div>` : "";
   }
