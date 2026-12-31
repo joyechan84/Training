@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:11:59.989605+09:00",
+ "updated": "2026-12-31T11:15:12.657045+09:00",
  "sources": [
   {
    "source": "농림축산식품부",
@@ -23,18 +23,18 @@
   },
   {
    "source": "한국농촌경제연구원",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 64
   },
   {
    "source": "대한민국 정책브리핑",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "source": "연합뉴스",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "source": "농민신문",
@@ -44,12 +44,37 @@
   {
    "source": "축산신문",
    "ok": true,
-   "count": 87
+   "count": 86
   },
   {
    "source": "농수축산신문",
    "ok": true,
    "count": 80
+  },
+  {
+   "source": "Reuters (로이터)",
+   "ok": true,
+   "count": 89
+  },
+  {
+   "source": "Feedstuffs",
+   "ok": true,
+   "count": 96
+  },
+  {
+   "source": "Farmers Weekly (영국)",
+   "ok": true,
+   "count": 83
+  },
+  {
+   "source": "WATTPoultry (가금 전문)",
+   "ok": true,
+   "count": 96
+  },
+  {
+   "source": "National Hog Farmer (양돈 전문)",
+   "ok": true,
+   "count": 95
   },
   {
    "source": "FAO (유엔식량농업기구)",
@@ -59,7 +84,7 @@
   {
    "source": "WOAH (세계동물보건기구)",
    "ok": true,
-   "count": 78
+   "count": 77
   },
   {
    "source": "USDA (미국 농무부)",
@@ -92,6 +117,60 @@
    "impact": "경기·충북에서 구제역이 발생한 만큼 우제류 농가는 농장 소독과 백신 접종 관리를 더 꼼꼼히 해야 합니다.",
    "ai": "2026-12-31",
    "ai_full": false
+  },
+  {
+   "title": "Outlook 2027: Beef price positive but margins less certain",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbXBmWU5sZHprdFJnVnpmQkdEd1UtN0hMd0E4TWpEd3RQNHhsdkpuRkYwR3pPUTg5MGY1cjVob1lSaWJILU5YTGkwU2pzbVFPUVlpUS1HbUVRS05keWtOa25mYnFiNGl0Qmw0V1FGN3VpbHZwM3Ntd2xpMW5mRnpLbEpjdkdvejEtQ2xCbHNlUHlPRDRxcjZ0SHh4UGJPQmNpMThaNU84ZXlEcEN5QVJPSzhLTDFzVEhOamFvNWlfSk9PZ09BWl9MWGZwSmFwOHpteFVHUWhUdWwxS28?oc=5",
+   "summary": "",
+   "source": "Farmers Weekly (영국)",
+   "publisher": "Farmers Weekly",
+   "tier": "press",
+   "region": "intl",
+   "category": "한우·소",
+   "published": "2026-12-31T10:04:24+09:00",
+   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
+   "attempts": 1,
+   "url": "https://www.fwi.co.uk/business/markets-and-trends/meat-prices/outlook-2027-beef-price-positive-but-margins-less-certain?fw_source=home_business",
+   "lead": "After several years of volatility, 2026 has proved to be another strong year for the UK beef sector. Finished cattle and cull cow values have eased from the exceptional highs seen in 2025, but remain well above historical averages, providin",
+   "title_ko": "2027년 영국 소고기 전망: 가격은 긍정적, 수익성은 불확실",
+   "ai_summary": [
+    "영국 육우 업계는 2026년에도 호황으로, 소 값이 2025년 최고치보다 내렸지만 평년을 크게 웃돕니다.",
+    "영국 환경식품농촌부(Defra) 2025년 6월 조사에서 번식 육우 암소는 4.1% 줄어 129만 마리였습니다.",
+    "영국과 주요 수입처 아일랜드의 공급이 빠듯해 2027년에도 소 값은 비교적 견조할 전망입니다.",
+    "다만 가계 부담으로 소비가 제약될 수 있고, 연료·비료·인건비 상승이 이익을 깎을 수 있습니다.",
+    "비육농가는 비싼 밑소와 송아지 값 때문에 출하가격이 내리면 수익이 줄 위험이 있습니다.",
+    "컨설팅업체 앤더슨스(Andersons)는 지금의 수익으로 빚을 정리하고 효율 개선에 선별 투자하라고 조언했습니다."
+   ],
+   "impact": "소 값이 높은 시기에도 최고가를 기준으로 예산을 짜지 말고, 일당증체량·사료효율·송아지 폐사율 같은 생산성 지표를 관리하라는 조언은 국내 한우·육우 농가에도 참고가 됩니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "How dairy’s plan B is building resilience to drought",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQjMzRTZJeEpNLXNSNkRsMlF2djJiUGNOZkZqdk90c2NmUDRGcEpSaGN1bXBud1lPMm5kemdLbWU3c1ZfVTFJeW1pX2l3ZWdpblh1NGVuTUxZM1BpTVVlQjJpejhNQ3BKM0NrcFZtU0lpcUVlUUhCTGdzSUhUa2NPajVTM2pJTExQUmNyaWNHVlA2QnE1X1RnMzA2T2RkbDdUOUtaZ2tOQWl0TkZodWxCbzF2dTB1eGdlRWY0amN6dHRyT3N6NzVpWA?oc=5",
+   "summary": "",
+   "source": "Farmers Weekly (영국)",
+   "publisher": "Farmers Weekly",
+   "tier": "press",
+   "region": "intl",
+   "category": "낙농",
+   "published": "2026-12-31T10:04:22+09:00",
+   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
+   "attempts": 1,
+   "url": "https://www.fwi.co.uk/livestock/grassland-management/how-dairys-plan-b-is-building-resilience-to-drought?fw_source=home_livestock",
+   "lead": "Planning milk production based around grazed grass depends on a dairy farmer’s appetite for risk as climate change starts to produce variable weather patterns and extreme weather events. Sharemilker Olin Greenan, trading as Ban Oir, admits ",
+   "title_ko": "낙농가의 '플랜 B', 가뭄에 버티는 힘 키운다",
+   "ai_summary": [
+    "뉴질랜드 해밀턴 인근의 수익분배 낙농가 올린 그리넌은 가뭄 대비책을 세워 운영합니다.",
+    "여름 비가 줄자 사육 밀도를 낮추고, 옥수수 사료 6주분을 늘 비축하며 보충 사료를 미리 계약합니다.",
+    "분만을 7월 4일로 5일 앞당겨 우유의 약 70%를 크리스마스 전에 생산하고, 봄에 고에너지 사료를 보충합니다.",
+    "건기가 오면 방목 순환을 24일에서 30일로 늘리고, 더위가 심해지면 하루 한 번 착유로 바꿉니다.",
+    "임신하지 않은 소는 팔고, 가뭄이 이어지면 초산우부터 건유(착유 중단)합니다.",
+    "그는 풀 양과 사료 재고를 매주 점검하고, 직원과의 소통과 주변의 조언·지원망도 중요하다고 말합니다."
+   ],
+   "impact": "폭염과 가뭄에 대비해 조사료·보충사료를 미리 확보하고, 사육 두수 조절 기준을 정해 두는 데 참고할 만합니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
   },
   {
    "title": "올해 농축산물 물가 0.4% 하락…농산물 내리고 축산물 올라",
@@ -142,6 +221,110 @@
    "impact": "",
    "ai": "2026-12-31",
    "ai_full": false
+  },
+  {
+   "title": "APHIS updates information on South Dakota HPAI cases",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTDRzZTFuX2JHMGVUTjNUWklxb042aV82OVJuTmZZSnRncDRUTmQxOWh6R2p2RnhGSVlzbHRzQVlEYTBXOWJvZmM3MTlzb3lrQ05QSFBuN2laM0NTaUR6dUh3MUd6bFZtU3ZvU0wwbXBtQUROQXhmbkxfTkktd2NfcUpGajlERjJ6cERXQ1BndWVhSjhlTjRnem96ZkUwUHBOY0xwOW1TMEJkRWoxX2lYSHd3eFluaXpiRlMtQlZUQ1ZfMFNPTzJXSVp2a0ZEWVNXdDFuVzZUOWU?oc=5",
+   "summary": "",
+   "source": "WATTPoultry (가금 전문)",
+   "publisher": "WATTPoultry.com",
+   "tier": "press",
+   "region": "intl",
+   "category": "방역·질병",
+   "published": "2026-12-31T02:57:11+09:00",
+   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
+   "attempts": 1,
+   "url": "https://www.wattagnet.com/broilers-turkeys/diseases-health/avian-influenza/news/16614493/aphis-updates-information-on-south-dakota-hpai-cases",
+   "title_ko": "미국 APHIS, 사우스다코타 고병원성 AI 발생 농장 정보 추가 공개",
+   "ai_summary": [
+    "미국 농무부 동식물검역청(APHIS)이 사우스다코타주의 고병원성 AI 발생 정보를 보완했습니다.",
+    "12월 28일 상업용 가금농장 5곳에서 감염이 확인됐고, 당초 3곳의 사육 규모만 공개됐습니다.",
+    "추가 공개된 곳은 킹스버리 카운티 산란계 204,200마리와 햄린 카운티 육용 칠면조 44,500마리 농장입니다.",
+    "나머지는 칠면조 농장으로 브룰 43,700마리, 맥퍼슨 42,800마리, 스핑크 46,600마리입니다.",
+    "5곳을 합치면 38만 마리가 넘습니다.",
+    "사우스다코타주의 상업용 농장 발생은 12월에만 17곳, 2026년 누적 35곳입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "2027 outlook for U.S. beef and pork exports",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONG4xMUtBUXQwcW1uMDdKZkFEVmNhMkw0czJ4d3A5dlZrNUt3Y1B1OTNsVVZfeHprcE5fT3NRQWlkWWVLYUg4Q29TNXNxN00zSHA1eFZaajlkRDJ5S2k2X0p4SngwdkIyeWVReWRpZ0hqWlZ5X09PZUpaQTlYV2FtYjJrM2hzVXpoanVVVVNTajRlNVQ4RkFoRDBXRUVGX29LRW13ZnFn?oc=5",
+   "summary": "",
+   "source": "Feedstuffs",
+   "publisher": "Feedstuffs",
+   "tier": "press",
+   "region": "intl",
+   "category": "한우·소",
+   "published": "2026-12-31T02:52:47+09:00",
+   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
+   "attempts": 1,
+   "url": "https://www.feedstuffs.com/livestock-and-poultry-market-news/2027-outlook-for-u-s-beef-and-pork-exports",
+   "title_ko": "2027년 미국산 쇠고기·돼지고기 수출 전망",
+   "ai_summary": [
+    "미국육류수출협회(USMEF) 댄 할스트롬 회장이 2027년 쇠고기·돼지고기 수출을 전망했습니다.",
+    "그는 가격 압박과 공급 부족에도 고품질 미국산 쇠고기의 세계 수요는 여전히 강하다고 했습니다.",
+    "2026년 대만 판매액은 약 7억5천만 달러로 최고 기록에 근접했고, 한국은 약 23억~24억 달러였습니다.",
+    "말레이시아·인도네시아·태국과의 상호무역협정 진전이 쇠고기 수출의 새 기회로 꼽혔습니다.",
+    "태국의 50% 관세와 베트남의 약 20% 관세가 걸림돌이며, 호주·뉴질랜드는 베트남에 무관세입니다.",
+    "돼지고기는 세계 공급이 많아 시장을 다변화하고, 다진 고기나 육포형 간식 같은 편의 제품을 늘릴 계획입니다."
+   ],
+   "impact": "미국이 한국을 쇠고기·돼지고기의 주요 시장으로 보고 지키겠다는 방침이어서, 국내 한우·한돈 농가는 미국산과의 경쟁이 이어질 것에 대비할 필요가 있습니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "Secondary infections deepen AMPV losses in poultry",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHF3eTZ1U3FTNkRZV2JsbGJxZGFpRGpEd3FTVFU4SU5XV0ZxNzdFeGZxcUljQXZmbU5JWFQ3Ympfa2tCSWp6WVJuV2IxbGd2REh6MG9XRThiQldLYU0wcUNfNFJDOUo1UjNyYkNEeVpzeTJWZWFTZ1lmeWRhNlIwenFEam5zT01icHNrTnAydHFaUzN3cEV3bWNydUlmOEtzTFlFR2llSzkzUHJIckdvcEw1MjQwTlRUdFlkTDZQSTM?oc=5",
+   "summary": "",
+   "source": "WATTPoultry (가금 전문)",
+   "publisher": "WATTPoultry.com",
+   "tier": "press",
+   "region": "intl",
+   "category": "가금·계란",
+   "published": "2026-12-31T02:52:11+09:00",
+   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
+   "attempts": 1,
+   "url": "https://www.wattagnet.com/broilers-turkeys/diseases-health/news/16614489/secondary-infections-deepen-ampv-losses-in-poultry",
+   "title_ko": "2차 세균 감염이 가금 메타뉴모바이러스(AMPV) 피해 키운다",
+   "ai_summary": [
+    "조류 메타뉴모바이러스(AMPV)는 2차 세균 감염이 겹치면 폐사와 도체 폐기가 크게 늘 수 있습니다.",
+    "사우스다코타주립대 타머 샤라펠딘 조교수가 9월 델마바 닭고기협회 회의에서 설명한 내용입니다.",
+    "감염된 칠면조 무리는 7~8일째쯤 하루 수백 마리로 폐사가 급증할 수 있으며, 주로 2차 감염 탓입니다.",
+    "펜실베이니아주립대의 2025년 조사에서 AMPV 사례 중 칠면조는 약 42%, 육계는 13%였습니다.",
+    "칠면조의 출혈성 장염 바이러스, 육계의 전염성 F낭병 바이러스처럼 면역을 떨어뜨리는 질병은 피해를 키웁니다.",
+    "모체이행항체가 높을 때 출혈성 장염 백신을 접종하면 효과가 떨어질 수 있어 접종 시기가 중요합니다."
+   ],
+   "impact": "가금 농가는 AMPV가 의심되면 2차 세균 감염에 함께 대비하고, 면역저하 질병 관리와 백신 접종 시기를 점검할 필요가 있습니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "Are we asking the right questions about pig welfare?",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUFCSkcwZEs4bE12ZUdseklmdVk2eldOdldKdnRtQmJhYTA5LWVpWFBlRGlyOTlva0ZVRmljejJmcmJ6V3hNc0ZXeERreGtkTkdWYXpJVHBtR0ZMaGZqWlczZ051dmFac2hfTkd4ZFNLaDRHSnI5eW5wZEdVSk5aTENpallLRG1EWnE3eGF1NGV5LThFX2d3ZU9CQ2lnMGk2eElvN3NNczRKZkE?oc=5",
+   "summary": "",
+   "source": "National Hog Farmer (양돈 전문)",
+   "publisher": "National Hog Farmer",
+   "tier": "press",
+   "region": "intl",
+   "category": "양돈",
+   "published": "2026-12-31T00:09:57+09:00",
+   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
+   "attempts": 1,
+   "url": "https://www.nationalhogfarmer.com/livestock-management/are-we-asking-the-right-questions-about-pig-welfare-",
+   "title_ko": "돼지 복지, 우리는 올바른 질문을 하고 있나",
+   "ai_summary": [
+    "미국 오하이오주립대의 케이티 클라센이 돼지 복지를 점검하는 관점을 제안하는 글을 썼습니다.",
+    "핵심은 새 관행을 더하기보다 지금의 관리가 의도한 효과를 내는지 따져보자는 것입니다.",
+    "평균 성적은 개체 차이를 가릴 수 있습니다. 2002년 연구에서 작은 돼지는 급이 경쟁이 심하면 덜 먹었습니다.",
+    "이 돼지들은 밤에 먹는 비중이 늘고 사료효율은 좋아져, 수치만으로 판단하기 어려웠습니다.",
+    "꼬리 물기는 겉보기 상처가 비슷해도 원인이 다를 수 있어, 재발을 막으려면 원인을 살펴야 합니다.",
+    "18개 상업농장의 비육돈 약 2,500마리 연구에선 거친 몰이와 돼지의 스트레스 행동이 서로 연관됐습니다."
+   ],
+   "impact": "국내 양돈농가도 평균 성적뿐 아니라 돈방 안 개체 차이, 꼬리 물기의 원인, 돼지를 모는 방식을 함께 점검해 볼 만합니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
   },
   {
    "title": "돼지 체외 수정란 이식 후 임신율 높아져",
@@ -294,32 +477,6 @@
    "ai_full": false
   },
   {
-   "title": "도드람, 전국 지자체 4곳에 한돈간편식 8000개 기탁",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12aGRBSVlDTzZVUi1DTHRncWpzWkN5N0RqVllWVzEwOTNoeWZESTRZTTVLVEJlWEtPWThYdzVqVkZUR2tqWGtpTXNKak54V1RNSzItakxsTUd3UQ?oc=5",
-   "summary": "",
-   "source": "농민신문",
-   "publisher": "농민신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "양돈",
-   "published": "2026-12-30T13:59:00+09:00",
-   "firstSeen": "2026-12-31T11:11:59.989605+09:00",
-   "attempts": 1,
-   "url": "https://www.nongmin.com/article/20261230500002",
-   "lead": "도드람양돈농협(조합장 박광욱)의 사료 전문 자회사 도드람양돈서비스는 연말을 맞아 전국 4개 지역에 간편식제품 8000개를 기탁하며 취약계층 식생활 지원에 나섰다고 29일 밝혔다. 도드람양돈서비스는 16일 전북 정읍시청을 시작으로 21일 충남 논산시청, 22일 경북 김천시 남면사무소, 23일 충북 충주시청을 차례로 찾아 도드람한돈 간편식제품인 ‘도드람 뼈해장국’과 ‘고추장불고기’를 전달했다.",
-   "title_ko": "도드람, 전국 지자체 4곳에 한돈간편식 8000개 기탁",
-   "ai_summary": [
-    "도드람양돈농협의 사료 자회사 도드람양돈서비스가 간편식 8000개를 기탁했습니다.",
-    "전북 정읍, 충남 논산, 경북 김천 남면, 충북 충주에 차례로 전달했습니다.",
-    "품목은 ‘도드람 뼈해장국’과 ‘고추장불고기’ 각 4000개입니다.",
-    "물품은 지자체를 통해 저소득 가정과 복지 사각지대 이웃에게 배분됩니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-31",
-   "ai_full": false,
-   "hidden": true
-  },
-  {
    "title": "대한한돈협회장 “양돈농가 체감하는 현장 변화 이루겠다”",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FaHBBdWQxYmQtbVZPRTB2TTRDOXJKQTgyNHZnc2dNTTJvZmQtUTlCR3dvU28zNXBQWXVoSXNlVm9VX1JJY2Y1VjN5bWdZZ0FiNU0zbWhLRWtadw?oc=5",
    "summary": "",
@@ -442,6 +599,155 @@
    "impact": "월동 폐사와 벌무리 소실을 겪는 양봉농가는 새 대안이 될 수 있는 이 기술의 농가 실증 결과를 지켜볼 만합니다.",
    "ai": "2026-12-31",
    "ai_full": true
+  },
+  {
+   "title": "Farmer Focus: Flock grows to optimise use of cattle ground",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnpUcDYzN2MyY0JmM3FENTVPQjNIZ3AyTGNEenNTRHIxLTlEcGlSNmxrWXctNlZRY0tvVHFuay1Zc2JvX3ZKV01wQUJ5Sl83U21NN3hWVGdVUVFNVDlqcDY3aWhOQWFfcGlkZGlFUEJfMUZDZlBXRFpXSmU0dFVvREIyb2JwRE4xc3J5RERPaDYzVUZhR3hSYjdlQ2ZCTUZQMXlrdEh6YXpwSVhDeXRNXzVB?oc=5",
+   "summary": "",
+   "source": "Farmers Weekly (영국)",
+   "publisher": "Farmers Weekly",
+   "tier": "press",
+   "region": "intl",
+   "category": "한우·소",
+   "published": "2026-12-30T11:18:44+09:00",
+   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
+   "attempts": 1,
+   "url": "https://www.fwi.co.uk/livestock/livestock-farmer-focus/farmer-focus-flock-grows-to-optimise-use-of-cattle-ground",
+   "lead": "What a testing year 2026 has been, but we’re still here, still smiling and, most importantly, still pushing forward. As we head into the new year, we’re waiting patiently to scan our ewes and find out what lambing might look like this sprin",
+   "title_ko": "[영국 농가 이야기] 소 키우려 빌린 땅 활용하려 양 무리 늘린다",
+   "ai_summary": [
+    "영국의 한 축산 농가는 가뭄 등으로 2026년이 힘든 해였지만 사업을 계속 키우고 있다고 전했습니다.",
+    "오랫동안 외부에서 양을 들이지 않던 이 농가는 이번에 어린 암양 100마리를 새로 샀습니다.",
+    "소를 위해 추가로 확보한 땅에 암소를 한꺼번에 많이 들이기보다 양을 넣는 편이 경제적이라고 판단했습니다.",
+    "소는 자체 번식으로 천천히 늘리고, 2028년에는 암양 약 700마리의 분만을 계획하고 있습니다.",
+    "비가 부족해 겨울 방목지의 풀은 예상보다 빨리 줄고, 사료용 순무(stubble turnips)는 뿌리가 잘 자라지 않았습니다.",
+    "농가는 앞으로 임신 감정(스캔)을 해 봄철 분만 전망과 가뭄이 암양에 준 영향을 확인할 예정입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "Avian flu hits 5 South Dakota poultry flocks on same day",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN0h2QXNuVWpWTUlhNUVRUWM0Tm4tU3dBaHN2RVNvOG5oQlgyNndGWkVjMWM1SGxWd1VQMmQ0N0kzTDBENEhVaVY2WmF2MFpxRDBRSmxGNGFiTGlrVWU5Slo3RkVZV0lETEJndkJCQzhCVjlwb0pJM0cyR05xNS1MWXo1R3lHSE5YN0FVUjd2NnFyT05zODMwS1BRUUEySXZycXp5R2hmU19jTzNvbnVkOEU1YWJtM1Z3cFB0N01RSno5X0lLbnZjaHd4UFYzTVhQTUlhSU5GYzhOcW5SZUE?oc=5",
+   "summary": "",
+   "source": "WATTPoultry (가금 전문)",
+   "publisher": "WATTPoultry.com",
+   "tier": "press",
+   "region": "intl",
+   "category": "방역·질병",
+   "published": "2026-12-30T04:51:42+09:00",
+   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
+   "attempts": 1,
+   "url": "https://www.wattagnet.com/broilers-turkeys/diseases-health/avian-influenza/news/16614427/avian-flu-hits-5-south-dakota-poultry-flocks-on-same-day",
+   "title_ko": "미국 사우스다코타, 하루에 가금농장 5곳 조류인플루엔자 확진",
+   "ai_summary": [
+    "미국 사우스다코타주의 상업용 가금농장 5곳에서 12월 28일 고병원성 조류인플루엔자(HPAI)가 확인됐습니다.",
+    "5곳 중 4곳은 칠면조 농장이고 1곳은 산란계 농장이며, 서로 다른 카운티에 걸쳐 있습니다.",
+    "이번 발생으로 사우스다코타주의 2026년 확진 사례는 모두 35개 계군이 됐습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "Winter biosecurity considerations for commercial pig production",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU192cDg2aS1IZjZGM2pQUXlWeTVsQk1BSHllb0F1SUhSaGFGbDlQNXVXa183b2ZFYVFLRmFSUDI3N1NYYkVzRHI0T0hKRUc5SzdLbDF1T2dsNjhZRmp4bXhjUTJtbWhwdEhtWUVYN1MtbXNJaWpGUG9fZG9BcjZ5a2ZGb2xZNWF3SDBHYldWRllqdXhDeDMyb1BxMkd5c05Xazk2ZkNrSG1LMEIxelE?oc=5",
+   "summary": "",
+   "source": "National Hog Farmer (양돈 전문)",
+   "publisher": "National Hog Farmer",
+   "tier": "press",
+   "region": "intl",
+   "category": "양돈",
+   "published": "2026-12-30T01:00:23+09:00",
+   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
+   "attempts": 1,
+   "url": "https://www.nationalhogfarmer.com/biosecurity/winter-biosecurity-considerations-for-commercial-pig-production",
+   "title_ko": "상업 양돈장의 겨울철 차단방역 점검 사항",
+   "ai_summary": [
+    "돼지생식기호흡기증후군(PRRS), 유행성설사(PED), 인플루엔자 A는 추운 환경에서 잘 살아남습니다.",
+    "특히 햇빛이 적은 겨울에는 위험이 커져 차단방역에 더 신경 써야 합니다.",
+    "PRRS는 여름과 가을에도 생기지만 주로 12월부터 3월 사이에 가장 많이 발생합니다.",
+    "캔자스주립대의 조시 플로어 전문가는 병원체에 환경 스트레스가 겹치면 감염될 수 있다고 말했습니다.",
+    "환기는 유해가스를 빼고 산소를 공급하되, 찬 공기가 과하게 들어와 돼지가 춥지 않게 해야 합니다.",
+    "히터가 설정온도에 맞게 켜지고 꺼지는지 점검하고, 세척한 돈방은 충분히 말리고 데운 뒤 입식해야 합니다. 젖은 콘크리트 슬랫은 돼지에게 약 10도(화씨 추정) 더 춥게 느껴집니다."
+   ],
+   "impact": "겨울철에는 환기량과 히터 설정을 함께 점검하고, 자돈 입식 전에 돈방 바닥이 완전히 마르고 따뜻해졌는지 확인하는 것이 좋습니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "Top 10 poultry consumer trends of 2026",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSW5BaWlId2NKU2pXaklQTFgyelJKenpOTndFU2wzZGx6VDV6TkswQl9TMHpsZlk5Y25nb0hXUHp1cFhiNDdNdVYyamQzd00xWVlDTEN2MjRXMGlBUFlLa1lCRk02dHJKdEpqbGM2Qk5Lc0NweG5IVzNMYzVqODQ3cDNLelFJd0FXS1l5MkljMkhoT3JPam45d2JHYmExS3pYZGIyY1M0THZCU1V3cmc?oc=5",
+   "summary": "",
+   "source": "WATTPoultry (가금 전문)",
+   "publisher": "WATTPoultry.com",
+   "tier": "press",
+   "region": "intl",
+   "category": "가금·계란",
+   "published": "2026-12-29T02:50:39+09:00",
+   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
+   "attempts": 1,
+   "url": "https://www.wattagnet.com/poultry-future/consumer-trends/news/16614355/top-10-poultry-consumer-trends-of-2026",
+   "title_ko": "2026년 가금류 소비 트렌드 톱10",
+   "ai_summary": [
+    "가금 전문매체 WATTPoultry가 2026년 가장 많이 읽힌 가금 소비 트렌드 기사 10건을 꼽았습니다.",
+    "소비자는 간편하고 새로우며 화제성 있는 제품, 가성비와 고급스러움을 갖춘 제품을 찾았습니다.",
+    "퍼듀의 유행어 '6-7' 한정판 너깃과 월마트의 통닭구이 모양 가방은 화제 마케팅 사례로 꼽혔습니다.",
+    "고병원성 조류인플루엔자(HPAI)로 공급이 흔들리자 방사 사육란 등 프리미엄 계란을 찾는 소비자가 늘었습니다.",
+    "네스트프레시(NestFresh)는 부화 전 성 감별(in-ovo sexing)을 거친 계란만 팔기 시작했습니다.",
+    "닭고기 스틱 간식은 해당 간식 부문 전체보다 6배 빠르게 성장했고, 다진 닭고기는 피자 도우 재료로 떠올랐습니다."
+   ],
+   "impact": "국내 양계농가도 간편식·간식용 닭고기와 사육환경을 차별화한 계란 수요의 흐름을 참고할 만합니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "A larger swine herd",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oaTNLVElZR2MxM1ZjMEI5WTVKMXg3SWVDUkMzbVdST1poNFlvc0Q2ZGVvVkVtaTdTYWVsOFlMZDNGTWZRSGRUcGlBRVZkVWhDcFFOc0k2alRHaUtJTXhmWUxMd3gyWF9vN1A3eDRpQWFkaXM?oc=5",
+   "summary": "",
+   "source": "National Hog Farmer (양돈 전문)",
+   "publisher": "National Hog Farmer",
+   "tier": "press",
+   "region": "intl",
+   "category": "양돈",
+   "published": "2026-12-29T00:53:22+09:00",
+   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
+   "attempts": 1,
+   "url": "https://www.nationalhogfarmer.com/market-news/a-larger-swine-herd",
+   "title_ko": "미국 돼지 사육두수 증가…2027년 도축 늘 전망",
+   "ai_summary": [
+    "미국 농무부(USDA) 조사에서 12월 1일 돼지 사육두수가 1년 전보다 0.6% 늘었습니다.",
+    "시장은 1.1% 감소를 예상해, 필자인 론 플레인 미주리대 명예교수는 가격에 악재로 봤습니다.",
+    "비육돈도 0.6% 늘어 2020년 12월 이후 12월 기준 최대이며, 겨울·봄 돼지값에 부담입니다.",
+    "분만 의향은 올겨울(12~2월) 2%, 내년 봄(3~5월) 1.8% 늘어 2027년 도축 증가가 예상됩니다.",
+    "9~11월 복당 산자수는 0.7% 늘어난 12.01마리로 최고 기록을 세웠습니다.",
+    "아이오와 일관농장은 9월까지 30개월 연속 흑자였지만, 이후 손실이 커 분만은 시차를 두고 줄 전망입니다."
+   ],
+   "impact": "미국의 돼지고기 생산 증가는 수입 돼지고기 가격을 통해 국내 시장에 영향을 줄 수 있어 수입 동향을 살필 필요가 있습니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "Philippines extends pork import ban, allows limited exemptions",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU3NXY044SlJjQlljQkdfY0EwSlJ0dUFCS0xVRVV0Ylp0OWNJN3QyOWlNRXhfeE16TmpiUWxKMFVuRnR4ZGNUY0o5ZmZLSzFjaElhcUpLRnNtbnlpVXNJTVpfUHhPWXgySDZQOWhoanluN0RtLVlFZ1l2bDJUbFJra3E5UGVOMm44Q2JuNGdpMUJMTF95Mnl2UVB0S2NEd2oxZnpESW9FR0J3ZnZpUjgzRDRCZWZwTUcx?oc=5",
+   "summary": "",
+   "source": "Reuters (로이터)",
+   "publisher": "Reuters",
+   "tier": "press",
+   "region": "intl",
+   "category": "양돈",
+   "published": "2026-12-28T15:45:00+09:00",
+   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
+   "attempts": 1,
+   "url": "https://www.reuters.com/markets/commodities/philippines-extends-pork-import-ban-allows-limited-exemptions-2026-12-28/",
+   "title_ko": "필리핀, 돼지고기 수입 금지 연장…제한적 예외 허용",
+   "ai_summary": [
+    "필리핀이 돼지고기 수입 금지 조치를 연장하되, 제한적인 예외는 허용하기로 했다고 로이터가 전했습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-31",
+   "ai_full": false
   }
  ]
 }
