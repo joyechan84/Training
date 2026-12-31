@@ -26,7 +26,9 @@ OUT = ROOT / "data" / "news.json"
 KST = timezone(timedelta(hours=9))
 # 화면에 남길 기사 수: 국내 30건 + 해외 10건(최신순). 모자라면 다른 쪽으로 채운다.
 KEEP = {"kr": 30, "intl": 10}
-RECENT_HOURS = 24  # 이 시간 안에 올라온 기사만 남긴다(새벽 수집 기준: 어제 아침~오늘 새벽)
+# 이 시간 안에 올라온 기사만 남긴다. 국내는 24시간(새벽 수집 기준: 어제 아침~오늘 새벽),
+# 해외 기관은 글이 드물어 3일.
+RECENT_HOURS = {"kr": 24, "intl": 72}
 MAX_AGE_DAYS = 45
 UA = "Mozilla/5.0 (compatible; LivestockNewsBot/1.0)"
 
@@ -244,8 +246,8 @@ def main() -> int:
 
     merged.sort(key=lambda x: x.get("published") or x.get("firstSeen") or "", reverse=True)
     merged = [m for m in merged if not m.get("hidden")]  # 축산과 무관하거나 옛 기사로 판단된 기사는 버림
-    recent = now - timedelta(hours=RECENT_HOURS)
-    merged = [m for m in merged if (d := parse_date(m.get("published"))) and d >= recent]
+    merged = [m for m in merged if (d := parse_date(m.get("published")))
+              and d >= now - timedelta(hours=RECENT_HOURS.get(m.get("region"), 24))]
     total = sum(KEEP.values())
     picked = []
     for region, n in KEEP.items():
