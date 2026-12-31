@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:19:16.871858+09:00",
+ "updated": "2026-12-31T11:10:09.807426+09:00",
  "sources": [
   {
    "source": "농림축산식품부",
@@ -9,7 +9,7 @@
   {
    "source": "농촌진흥청·국립축산과학원",
    "ok": true,
-   "count": 31
+   "count": 34
   },
   {
    "source": "농림축산검역본부",
@@ -39,12 +39,12 @@
   {
    "source": "농민신문",
    "ok": true,
-   "count": 85
+   "count": 86
   },
   {
    "source": "축산신문",
    "ok": true,
-   "count": 86
+   "count": 87
   },
   {
    "source": "농수축산신문",
@@ -53,8 +53,8 @@
   },
   {
    "source": "FAO (유엔식량농업기구)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 80
   },
   {
    "source": "WOAH (세계동물보건기구)",
@@ -68,6 +68,31 @@
   }
  ],
  "items": [
+  {
+   "title": "'구제역 청정지역' 경남, 연말연시 양돈농장 542곳 일제 소독",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KUm9oMU1qYjN2RVpjTXpNdUoyZW9sTi1oc1JId2lxel9GZjJKUkZXR1BZVFdPTFNuVjFqNmYxT3M4cW1ZdlZWS3lCakZSbHM0dnRrLXprTmRnLUXSAWBBVV95cUxQUDZKX0RaUVIyUkEzOGg5bkRha0xJVFVNTEhpTExKQ1dmSmR6M1RoQ1EzRnlZdVpNN0d4RThNNk5LaUtMUEtqekZqNzlFclJtXzlXalMtazllOTFzdlRNT1U?oc=5",
+   "summary": "",
+   "source": "연합뉴스",
+   "publisher": "연합뉴스",
+   "tier": "press",
+   "region": "kr",
+   "category": "방역·질병",
+   "published": "2026-12-31T10:15:40+09:00",
+   "firstSeen": "2026-12-31T11:10:09.807426+09:00",
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261231055600052",
+   "lead": "경남도는 최근 경기도, 충북에서 구제역이 발생함에 따라 새해 1월 13일까지 전체 양돈농장 542곳을 대상으로 일제 세척·소독을 한다고 31일 밝혔다. 농협 공동방제단과 18개 시군이 남은 음식물을 수거해 돼지를 키우는 농장, 백신 항체 양성률이 낮은 농장, 돼지 밀집사육단지, 방목형 농장 등 취약지역을 포함한 모든 양돈농장과 농장 진입로, 주변 도로를 집중 소독한다.",
+   "title_ko": "'구제역 청정지역' 경남, 연말연시 양돈농장 542곳 일제 소독",
+   "ai_summary": [
+    "경남도는 경기도와 충북에서 구제역이 발생함에 따라 일제 세척·소독에 나선다고 12월 31일 밝혔습니다.",
+    "새해 1월 13일까지 도내 전체 양돈농장 542곳이 대상입니다.",
+    "농협 공동방제단과 18개 시군이 농장과 진입로, 주변 도로를 집중 소독하며 남은 음식물 급여 농장 등 취약지역도 포함합니다.",
+    "경남은 2014년 합천군 발생 이후 12년째 구제역 청정지역을 유지하고 있습니다."
+   ],
+   "impact": "경기·충북에서 구제역이 발생한 만큼 우제류 농가는 농장 소독과 백신 접종 관리를 더 꼼꼼히 해야 합니다.",
+   "ai": "2026-12-31",
+   "ai_full": false
+  },
   {
    "title": "올해 농축산물 물가 0.4% 하락…농산물 내리고 축산물 올라",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50blVaRzIyNWdEVGhacDRpbVhhMDRfeHVHQUlqUTlhYUtoaHl6NkMyLXpUN1pUb2ZTYk52cXFMdVoxaV96Snp1S0dGSW1LOHRJYmViOUZwU1F0WE3SAWBBVV95cUxOd0hyTFhxRFAwSWxkMmk3blNWSWxwNFVsT2FLX3h5WjhjVHF4cnJsTmJORkJXaXNTbGRfN1BmeGY0Y29XQ0JPNE96bzBfVm1uVjR4SC1aUTFwTVBXVFBVR2I?oc=5",
@@ -269,31 +294,6 @@
    "ai_full": false
   },
   {
-   "title": "도드람, 전국 지자체 4곳에 한돈간편식 8000개 기탁",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12aGRBSVlDTzZVUi1DTHRncWpzWkN5N0RqVllWVzEwOTNoeWZESTRZTTVLVEJlWEtPWThYdzVqVkZUR2tqWGtpTXNKak54V1RNSzItakxsTUd3UQ?oc=5",
-   "summary": "",
-   "source": "농민신문",
-   "publisher": "농민신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "양돈",
-   "published": "2026-12-30T13:59:00+09:00",
-   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
-   "attempts": 1,
-   "url": "https://www.nongmin.com/article/20261230500002",
-   "lead": "도드람양돈농협(조합장 박광욱)의 사료 전문 자회사 도드람양돈서비스는 연말을 맞아 전국 4개 지역에 간편식제품 8000개를 기탁하며 취약계층 식생활 지원에 나섰다고 29일 밝혔다. 도드람양돈서비스는 16일 전북 정읍시청을 시작으로 21일 충남 논산시청, 22일 경북 김천시 남면사무소, 23일 충북 충주시청을 차례로 찾아 도드람한돈 간편식제품인 ‘도드람 뼈해장국’과 ‘고추장불고기’를 전달했다.",
-   "title_ko": "도드람, 전국 지자체 4곳에 한돈간편식 8000개 기탁",
-   "ai_summary": [
-    "도드람양돈농협의 사료 전문 자회사 도드람양돈서비스가 간편식 8000개를 기탁했습니다.",
-    "16일 정읍시를 시작으로 21일 논산시, 22일 김천시 남면, 23일 충주시에 전달했습니다.",
-    "물품은 뼈해장국과 고추장불고기 각 4000개이며, 저소득 가정 등에 배분될 예정입니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-31",
-   "ai_full": false,
-   "hidden": true
-  },
-  {
    "title": "대한한돈협회장 “양돈농가 체감하는 현장 변화 이루겠다”",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FaHBBdWQxYmQtbVZPRTB2TTRDOXJKQTgyNHZnc2dNTTJvZmQtUTlCR3dvU28zNXBQWXVoSXNlVm9VX1JJY2Y1VjN5bWdZZ0FiNU0zbWhLRWtadw?oc=5",
    "summary": "",
@@ -416,97 +416,6 @@
    "impact": "월동 폐사와 벌무리 소실을 겪는 양봉농가는 새 대안이 될 수 있는 이 기술의 농가 실증 결과를 지켜볼 만합니다.",
    "ai": "2026-12-31",
    "ai_full": true
-  },
-  {
-   "title": "가축분뇨 고체연료, 첫 상업 발전…여수발전본부, 2호기 개시",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VQXZXdzJWVVdib1dYc2YwX2FxX2RkQW85MDZualFBYUpRS3FBY0lXLWhLWUdOUDRuWUQyVDJuWG9aRjI5VXN4YnBQQlB3cWpTWEw0a0Eza1B3eTTSAWBBVV95cUxOWHpoVGNBVllfa2s5eFVXTUJxd0lWc2ppNkZnajR4NzQzUFFpVkxjdk9mZ2Y5QUtLMzlrVWtNYnpVZFhZcVNGVGQ4QTVnNTl3WWtMS01iLTZjd3VRTHZfWXQ?oc=5",
-   "summary": "",
-   "source": "연합뉴스",
-   "publisher": "연합뉴스",
-   "tier": "press",
-   "region": "kr",
-   "category": "환경·분뇨",
-   "published": "2026-12-30T11:02:33+09:00",
-   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
-   "attempts": 1,
-   "url": "https://www.yna.co.kr/view/AKR20261230069800030",
-   "lead": "농림축산식품부는 30일 전남 여수시 한국남동발전 여수발전본부 2호기에서 가축분뇨 고체연료를 이용한 상업발전을 시작한다고 밝혔다. 가축분뇨 고체연료가 시험연소 단계를 넘어 상업발전에 투입되는 것은 이번이 처음이다.",
-   "title_ko": "가축분뇨 고체연료, 첫 상업 발전…여수발전본부, 2호기 개시",
-   "ai_summary": [
-    "농림축산식품부는 30일 여수발전본부 2호기에서 가축분뇨 고체연료 상업발전을 시작한다고 밝혔습니다.",
-    "시험연소를 넘어 상업발전에 쓰는 것은 처음이며, 순천광양축협 등의 연료가 석탄 일부를 대체합니다.",
-    "농식품부는 농축협 자원화시설 등에 생산설비를 집중 설치하고 지역 단위 공급체계를 만들 계획입니다.",
-    "2027년에는 가축분뇨만 태우는 전소발전소를 지을 수 있는지 타당성을 검토합니다."
-   ],
-   "impact": "퇴비·액비 살포가 어려운 농가에는 고체연료가 새로운 분뇨 처리 방법으로 넓어질 수 있습니다.",
-   "ai": "2026-12-31",
-   "ai_full": false
-  },
-  {
-   "title": "럼피스킨 600건 돌파…방역체계 재정비 시급",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZW9WY3RYUGxHNF9QS0Y0QUFZdXVOUXNPVEotOVBhbVFYRTNVdmM1d0R1M2FlLXR0ZXBVVGdsd2lZTlJnRkttZVNVX0FKUUIxb2xFWHMwcHBlaXBldnc1WklxTV9QcFNk?oc=5",
-   "summary": "",
-   "source": "축산신문",
-   "publisher": "축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "방역·질병",
-   "published": "2026-12-30T10:52:17+09:00",
-   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
-   "attempts": 1,
-   "title_ko": "럼피스킨 600건 돌파…방역체계 재정비 시급",
-   "ai_summary": [
-    "럼피스킨 발생이 600건을 넘어섰다는 소식입니다.",
-    "기사 제목은 방역체계를 시급히 재정비해야 한다고 지적합니다."
-   ],
-   "impact": "소 사육 농가는 럼피스킨 예방접종과 흡혈곤충 방제 등 방역 상황을 점검할 필요가 있습니다.",
-   "ai": "2026-12-31",
-   "ai_full": false
-  },
-  {
-   "title": "구제역 전남까지 확산…한우농가 긴장 고조",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aYU5FX3hzT3NiYUNkb3gwQThmSGFkR2dCMUNpNWFzUzlnVnM4QjB4TjhON2FVcC1hRlEzUnY2N0ZEeTRxaWRiWnpZSDVzWTBuQlV1Z2E1d01GN2NGS3pWZ2M2TkM1d3p1?oc=5",
-   "summary": "",
-   "source": "축산신문",
-   "publisher": "축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "방역·질병",
-   "published": "2026-12-30T10:49:35+09:00",
-   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
-   "attempts": 1,
-   "url": "https://www.chuksannews.co.kr/news/article.html?no=275413",
-   "lead": "경북과 인천, 경기, 충북 등에서 구제역 발생이 이어진 가운데 전남 강진에서도 구제역이 확인되면서 한우농가들이 긴장하고 있다. 방역당국은 강진군의 구제역 위기경보 단계를 ‘심각’으로 상향하고 추가 확산 차단에 나섰다.",
-   "title_ko": "구제역 전남까지 확산…한우농가 긴장 고조",
-   "ai_summary": [
-    "12월 22일 전남 강진군 축산연구소 한우농장(약 309마리)에서 구제역 양성축 1마리가 확인됐습니다.",
-    "12월 22일 기준 지난해 전국 구제역은 총 27건으로, 경북 예천 10건, 인천 강화 8건, 경기 안성 3건 등입니다.",
-    "방역당국은 강진군 위기경보를 '심각'으로 올리고, 인접한 장흥·해남·영암 등 4개 군 가축시장을 잠정 폐쇄했습니다.",
-    "해당 지역 우제류 농장과 축산시설 종사자·차량에는 24시간 일시이동중지 명령이 내려졌습니다."
-   ],
-   "impact": "이동제한과 가축시장 폐쇄가 길어지면 출하가 늦어지고 사료비가 늘 수 있어, 농가는 백신 접종과 차단방역을 점검해야 합니다.",
-   "ai": "2026-12-31",
-   "ai_full": true
-  },
-  {
-   "title": "산란계 시설 개선 시급…계란 생산기반 지켜야",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51bFRQa0tENzF0SjJ0MGVoOGRsYzUzdWxxRi1NTjBsclVxY0ZDcnR4OUQtVmJhRWxQUEdNUktZQmV4Tm02bHBuSnRSRnNkM0xGYko3ODRtajRFd3BIY28zbl8wNHB5SWow?oc=5",
-   "summary": "",
-   "source": "축산신문",
-   "publisher": "축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "가금·계란",
-   "published": "2026-12-30T10:40:47+09:00",
-   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
-   "attempts": 1,
-   "title_ko": "산란계 시설 개선 시급…계란 생산기반 지켜야",
-   "ai_summary": [
-    "산란계 시설 개선이 시급하며, 계란 생산기반을 지켜야 한다는 내용의 기사입니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-31",
-   "ai_full": false
   }
  ]
 }
