@@ -69,6 +69,17 @@ SOURCES = [
      "url": gnews("site:chuksannews.co.kr 축산")},
     {"name": "농수축산신문", "tier": "press", "region": "kr", "filter": False,
      "url": gnews(f"site:aflnews.co.kr {KO_KW}")},
+    # --- 해외 축산 전문·통신 언론 ---
+    {"name": "Reuters (로이터)", "tier": "press", "region": "intl", "filter": False,
+     "url": gnews(f"site:reuters.com {EN_KW}", "en")},
+    {"name": "Feedstuffs", "tier": "press", "region": "intl", "filter": False,
+     "url": gnews(f"site:feedstuffs.com {EN_KW}", "en")},
+    {"name": "Farmers Weekly (영국)", "tier": "press", "region": "intl", "filter": False,
+     "url": gnews(f"site:fwi.co.uk {EN_KW}", "en")},
+    {"name": "WATTPoultry (가금 전문)", "tier": "press", "region": "intl", "filter": False,
+     "url": gnews(f"site:wattagnet.com {EN_KW}", "en")},
+    {"name": "National Hog Farmer (양돈 전문)", "tier": "press", "region": "intl", "filter": False,
+     "url": gnews(f"site:nationalhogfarmer.com {EN_KW}", "en")},
     # --- 국제기구·해외 정부 ---
     {"name": "FAO (유엔식량농업기구)", "tier": "intl", "region": "intl", "filter": False,
      "url": gnews(f"site:fao.org {EN_KW}", "en")},
@@ -100,7 +111,8 @@ EXTRA_NOISE_RE = re.compile(
     r"양식 ?어가|양식장|수산물|넙치|광어|전복|김 양식|"
     r"부친상|모친상|빙부상|빙모상|별세|발인|인사발령|보이스피싱|"
     r"상당 .{0,10}전달|kg 전달|원 상당|학자금|노인회|소외계층|취약계층|"
-    r"WebWizard|제공합니다|알려드립니다|모아 정보|^[-–]\s|\s[-–|]$|멀티미디|Job Description"
+    r"WebWizard|제공합니다|알려드립니다|모아 정보|^[-–]\s|\s[-–|]$|멀티미디|Job Description|"
+    r"\b(?:[Dd]ies|[Oo]bituary|[Aa]ppointed|[Nn]amed (?:CEO|president)|[Hh]ires|[Pp]romot(?:ed|es)|[Rr]etires|[Ww]ebinar|[Pp]odcast)\b"
 )
 
 
