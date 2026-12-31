@@ -172,7 +172,29 @@ def extract(url: str) -> tuple[str, str]:
         if len(alt) > len(body):
             body = alt
     desc = html.unescape(p.meta.get("og:description") or p.meta.get("description") or "").strip()
-    return body[:TEXT_LIMIT], desc
+    return body[:TEXT_LIMIT], desc, page_date(page)
+
+
+# 기사 원문에 적힌 작성일. Google 뉴스가 옛 기사를 새 날짜로 다시 올리는 경우를 가려내는 데 쓴다.
+DATE_PATTERNS = [
+    r'article:published_time"\s+content="(\d{4})-(\d{1,2})-(\d{1,2})',
+    r'content="(\d{4})-(\d{1,2})-(\d{1,2})[^"]*"\s+(?:property|name)="article:published_time"',
+    r'"datePublished"\s*:\s*"(\d{4})-(\d{1,2})-(\d{1,2})',
+    r'itemprop="datePublished"[^>]*content="(\d{4})-(\d{1,2})-(\d{1,2})',
+    r'(?:기사\s*)?(?:입력|등록|승인|작성)\s*[:：]?\s*(?:일\s*)?[:：]?\s*(\d{4})[.\-/년]\s*(\d{1,2})[.\-/월]\s*(\d{1,2})',
+]
+
+
+def page_date(page: str):
+    from datetime import date
+    for pat in DATE_PATTERNS:
+        m = re.search(pat, page)
+        if m:
+            try:
+                return date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+            except ValueError:
+                continue
+    return None
 
 
 def longest_run(lines: list[str]) -> list[str]:
@@ -314,10 +336,16 @@ def main() -> int:
         try:
             if not it.get("url"):
                 it["url"] = resolve_google_news(it["link"])
-            body, desc = extract(it["url"])
+            body, desc, real = extract(it["url"])
         except Exception as e:
             print(f"[skip] {it['title'][:40]}: {e}", file=sys.stderr)
-            body, desc = "", it.get("summary", "")
+            body, desc, real = "", it.get("summary", ""), None
+        pub = (it.get("published") or "")[:10]
+        if real and pub and (datetime.fromisoformat(pub).date() - real).days > 2:
+            # 원문 작성일이 수집 날짜보다 사흘 넘게 앞섬: 다시 올라온 옛 기사로 보고 숨긴다(요약 비용도 아낌)
+            it["hidden"], it["real_date"] = True, real.isoformat()
+            print(f"[old]  {it['title'][:40]}: 원문 작성일 {real}")
+            continue
         if not it.get("lead"):
             lead = lead_of(body, desc)
             if lead:
