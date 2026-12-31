@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:10:09.807426+09:00",
+ "updated": "2026-12-31T11:11:59.989605+09:00",
  "sources": [
   {
    "source": "농림축산식품부",
@@ -9,7 +9,7 @@
   {
    "source": "농촌진흥청·국립축산과학원",
    "ok": true,
-   "count": 34
+   "count": 31
   },
   {
    "source": "농림축산검역본부",
@@ -23,13 +23,13 @@
   },
   {
    "source": "한국농촌경제연구원",
-   "ok": true,
-   "count": 64
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "대한민국 정책브리핑",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "source": "연합뉴스",
@@ -292,6 +292,32 @@
    "impact": "국산 돼지고기가 싱가포르에서 수출판로를 넓히려는 시도로, 양돈농가의 소득증대로 이어질지 지켜볼 만합니다.",
    "ai": "2026-12-31",
    "ai_full": false
+  },
+  {
+   "title": "도드람, 전국 지자체 4곳에 한돈간편식 8000개 기탁",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12aGRBSVlDTzZVUi1DTHRncWpzWkN5N0RqVllWVzEwOTNoeWZESTRZTTVLVEJlWEtPWThYdzVqVkZUR2tqWGtpTXNKak54V1RNSzItakxsTUd3UQ?oc=5",
+   "summary": "",
+   "source": "농민신문",
+   "publisher": "농민신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "양돈",
+   "published": "2026-12-30T13:59:00+09:00",
+   "firstSeen": "2026-12-31T11:11:59.989605+09:00",
+   "attempts": 1,
+   "url": "https://www.nongmin.com/article/20261230500002",
+   "lead": "도드람양돈농협(조합장 박광욱)의 사료 전문 자회사 도드람양돈서비스는 연말을 맞아 전국 4개 지역에 간편식제품 8000개를 기탁하며 취약계층 식생활 지원에 나섰다고 29일 밝혔다. 도드람양돈서비스는 16일 전북 정읍시청을 시작으로 21일 충남 논산시청, 22일 경북 김천시 남면사무소, 23일 충북 충주시청을 차례로 찾아 도드람한돈 간편식제품인 ‘도드람 뼈해장국’과 ‘고추장불고기’를 전달했다.",
+   "title_ko": "도드람, 전국 지자체 4곳에 한돈간편식 8000개 기탁",
+   "ai_summary": [
+    "도드람양돈농협의 사료 자회사 도드람양돈서비스가 간편식 8000개를 기탁했습니다.",
+    "전북 정읍, 충남 논산, 경북 김천 남면, 충북 충주에 차례로 전달했습니다.",
+    "품목은 ‘도드람 뼈해장국’과 ‘고추장불고기’ 각 4000개입니다.",
+    "물품은 지자체를 통해 저소득 가정과 복지 사각지대 이웃에게 배분됩니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-31",
+   "ai_full": false,
+   "hidden": true
   },
   {
    "title": "대한한돈협회장 “양돈농가 체감하는 현장 변화 이루겠다”",
