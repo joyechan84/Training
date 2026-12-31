@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-30T10:35:39.010712+09:00",
+ "updated": "2026-12-31T10:19:16.871858+09:00",
  "sources": [
   {
    "source": "농림축산식품부",
    "ok": true,
-   "count": 67
+   "count": 66
   },
   {
    "source": "농촌진흥청·국립축산과학원",
    "ok": true,
-   "count": 43
+   "count": 31
   },
   {
    "source": "농림축산검역본부",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "source": "축산물품질평가원",
@@ -24,7 +24,7 @@
   {
    "source": "한국농촌경제연구원",
    "ok": true,
-   "count": 65
+   "count": 64
   },
   {
    "source": "대한민국 정책브리핑",
@@ -34,40 +34,500 @@
   {
    "source": "연합뉴스",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "source": "농민신문",
    "ok": true,
-   "count": 88
+   "count": 85
   },
   {
    "source": "축산신문",
    "ok": true,
-   "count": 84
+   "count": 86
   },
   {
    "source": "농수축산신문",
    "ok": true,
-   "count": 77
+   "count": 80
   },
   {
    "source": "FAO (유엔식량농업기구)",
-   "ok": true,
-   "count": 80
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "WOAH (세계동물보건기구)",
    "ok": true,
-   "count": 79
+   "count": 78
   },
   {
    "source": "USDA (미국 농무부)",
    "ok": true,
-   "count": 62
+   "count": 60
   }
  ],
  "items": [
+  {
+   "title": "올해 농축산물 물가 0.4% 하락…농산물 내리고 축산물 올라",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50blVaRzIyNWdEVGhacDRpbVhhMDRfeHVHQUlqUTlhYUtoaHl6NkMyLXpUN1pUb2ZTYk52cXFMdVoxaV96Snp1S0dGSW1LOHRJYmViOUZwU1F0WE3SAWBBVV95cUxOd0hyTFhxRFAwSWxkMmk3blNWSWxwNFVsT2FLX3h5WjhjVHF4cnJsTmJORkJXaXNTbGRfN1BmeGY0Y29XQ0JPNE96bzBfVm1uVjR4SC1aUTFwTVBXVFBVR2I?oc=5",
+   "summary": "",
+   "source": "연합뉴스",
+   "publisher": "연합뉴스",
+   "tier": "press",
+   "region": "kr",
+   "category": "수급·가격",
+   "published": "2026-12-31T08:46:24+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261231027900030",
+   "lead": "올해 농축산물 소비자물가가 농산물 가격 하락 영향으로 지난해보다 0.4% 내린 것으로 나타났다.",
+   "title_ko": "올해 농축산물 물가 0.4% 하락…농산물 내리고 축산물 올라",
+   "ai_summary": [
+    "농식품부에 따르면 올해 농축산물 물가는 0.4% 내렸고, 전체 소비자물가는 2.7% 올랐습니다.",
+    "농산물은 3.9% 내렸지만 축산물은 공급 감소와 가축전염병 확산 등으로 4.8% 올랐습니다.",
+    "내년 한우는 사육두수 감소로 높은 가격이 이어지고, 돼지고기는 올해와 비슷할 것으로 전망됐습니다.",
+    "농식품부는 볏짚 생산 감소에 대응해 맥류를 심지 않은 면적에 조사료 재배를 확대할 계획입니다."
+   ],
+   "impact": "내년에도 한우 값은 높게, 돼지고기 값은 올해 수준으로 예상되며, 볏짚 감소에 따른 조사료 확보 상황도 살펴볼 필요가 있습니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "산청 돈사 화재로 돼지 6천436마리 폐사…한때 대응 1단계",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RaENEVmFoUGFMSlc0ZWZYWDRMNGQ1eWFxNXN1b1pqdGozemt0emZCb0V6eXctSUx3dWp1alZXSDBpWVZxa0NVZmdUUGVYVG0yLTdWX2txVGhYOVHSAWBBVV95cUxQdWhzZDJ1T1FpLWs3WjhxaTZNOG52SFA2TGE4a1hLS0VTV1FKdGpFRWN6a05BZkhRZXBmM3kyLU83SGZWTGx0TzdXdF9Ga09xUkJ3UVJMSlp3R0oycDFva2E?oc=5",
+   "summary": "",
+   "source": "연합뉴스",
+   "publisher": "연합뉴스",
+   "tier": "press",
+   "region": "kr",
+   "category": "양돈",
+   "published": "2026-12-31T06:30:48+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261231010400052",
+   "lead": "지난 30일 오후 7시 10분께 경남 산청군 오부면의 한 돼지농장에서 불이 났다. 농장에 있던 외국인 근로자 7명이 스스로 대피해 인명피해는 없었다.",
+   "title_ko": "산청 돈사 화재로 돼지 6천436마리 폐사…한때 대응 1단계",
+   "ai_summary": [
+    "30일 오후 7시 10분께 경남 산청군 오부면의 한 돼지농장에서 불이 났습니다.",
+    "돈사 3개 동(3천㎡)이 타고 돼지 6천436마리가 폐사해 피해액은 11억3천400만원(소방서 추산)입니다.",
+    "외국인 근로자 7명은 스스로 대피해 인명피해는 없었습니다.",
+    "큰 불길은 2시간 22분 만에 잡혔으며, 경찰과 소방당국은 합동감식으로 원인을 조사할 계획입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-31",
+   "ai_full": false
+  },
+  {
+   "title": "돼지 체외 수정란 이식 후 임신율 높아져",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tdUlaT2pGRDRGSVZDcFFYWWZSMzd6UDVRX2l1TjljRFRfVE9NdnNEUjltS0ZKMXlwQkNheEhINVdxU0JWWDdmZldvXzV6VGVHbFpRcjFpRmU5eWV0c19xeUR3SkVXdXlIMXBwSw?oc=5",
+   "summary": "",
+   "source": "농수축산신문",
+   "publisher": "농수축산신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "양돈",
+   "published": "2026-12-30T17:02:31+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334611",
+   "lead": "농촌진흥청 국립축산과학원이 체외수정에 적합한 수퇘지를 미리 선별해 돼지 수정란 발달률과 이식 후 임신율을 높이는 기술을 개발했다. 체외수정은 몸 밖에서 난자와 정자를 수정해 수정란을 만드는 방법으로 이 수정란은 다른 암퇘지에 이식돼 새끼 생산에 활용된다.",
+   "title_ko": "돼지 체외 수정란 이식 후 임신율 높아져",
+   "ai_summary": [
+    "농촌진흥청 국립축산과학원이 체외수정에 알맞은 수퇘지를 미리 골라내는 기술을 개발했습니다.",
+    "수퇘지별 정액으로 먼저 체외수정을 해, 세포분열을 시작한 수정란 비율이 60%인 개체를 선별합니다.",
+    "이 비율은 무작위로 고른 수퇘지 집단이 21.9%, 선별한 수퇘지 집단이 73%였습니다.",
+    "암퇘지 이식 후 임신은 무작위 집단이 16회 중 1회(6.3%), 선별 집단이 12회 중 4회(33.3%)였습니다."
+   ],
+   "impact": "종돈업체가 이 기술을 활용하면 수정란 생산·이식 효율이 높아져 새끼 생산의 시간과 비용을 줄이는 데 도움이 될 것으로 연구진은 보고 있습니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "추미애 \"축산단지 집적·현대화 구상…경기북부 최적지\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Rejd6dzE1aEhoUHlMcW9WT0MwODlLYy1GLUFkRHY0eEdjWnZnY1JvMGcwWXhrSGFENTFOdE5sZkhvWEs5eGdiTUF1T050cGd0M25GbS1JcXpBTGvSAWBBVV95cUxOaDlTR0JlSEZHVF9IdTk5c3FOQzN0Y2tTYUtIS1BWZ0JCdm1uRVRZSXJPbGEzNDhabzcwb0tiRV9KZUo2enF1WDYtb1N5Nk9heGQ2aFJGZk1FWFlYQVdDRWc?oc=5",
+   "summary": "",
+   "source": "연합뉴스",
+   "publisher": "연합뉴스",
+   "tier": "press",
+   "region": "kr",
+   "category": "일반",
+   "published": "2026-12-30T16:59:10+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261230150400061",
+   "lead": "추미애 경기도지사는 30일 경기북부에 축산단지를 집적·현대화해 지역 균형발전을 꾀하는 구상을 밝혔다. 추 지사는 이날 경기도 북부청사에서 행정1·2부지사와 경제부지사, 소방재난본부장, 정책·정무수석을 비롯한 각 실·국장 등 50여명과 함께 12월 월간회의를 했다.",
+   "title_ko": "추미애 \"축산단지 집적·현대화 구상…경기북부 최적지\"",
+   "ai_summary": [
+    "추미애 경기도지사가 30일 경기북부에 축산단지를 모아 현대화하는 구상을 밝혔습니다.",
+    "추 지사는 경기도 북부청사에서 열린 12월 월간회의에서 경기북부가 최적지라고 말했습니다.",
+    "도 차원의 현대화 계획과 함께 남부권에서 옮겨올 수 있는 지원책을 만들자고 했습니다.",
+    "축산 현대화를 통한 지원 기반을 정부에도 제안하는 방안을 구상해 볼 수 있다고 밝혔습니다."
+   ],
+   "impact": "아직 구상 단계이지만, 구체화되면 경기 남부 축산농가의 북부 이전 지원이나 시설 현대화로 이어질 수 있습니다.",
+   "ai": "2026-12-31",
+   "ai_full": false
+  },
+  {
+   "title": "충남도, 축산 유전자원 보호 제도화…전국 최초 우량종축 보호·육성 조례 제정",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCYWY3MnpQMHdpdkRabkVXcnhTN0VnWUUzMWtSRHFyTUtfWjlQZDIzdGVwbTN0QVhvVlFHNHFVZ24zVDkzTmtIb2V6RUp2OHNzNGhieHFvT1JOZTA2Zl9jQVlrWG9UNEdINy1Mdw?oc=5",
+   "summary": "",
+   "source": "농수축산신문",
+   "publisher": "농수축산신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "기술·연구",
+   "published": "2026-12-30T16:35:06+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334634",
+   "lead": "충남도가 오랜 기간 축적해 온 가축 개량 성과와 우수 축산 유전자원을 보호하기 위한 제도적 기반을 전국 최초로 마련했다. 가축전염병과 종축 사육시설 주변의 환경 변화에 대응해 국가 축산업의 핵심 자원을 안정적으로 보존·관리할 방침이다.",
+   "title_ko": "충남도, 축산 유전자원 보호 제도화…전국 최초 우량종축 보호·육성 조례 제정",
+   "ai_summary": [
+    "충남도가 우량종축과 축산 유전자원을 지키는 조례를 전국 최초로 30일 제정·공포했습니다.",
+    "도지사는 5년마다 종합계획을 세워 종축 보전·개량, 유전자원 관리, 방역 등을 추진해야 합니다.",
+    "종축보호시설을 지정하고 시설 주변 환경과 관리 실태를 조사할 근거도 마련했습니다.",
+    "한우개량사업소와 충남도 축산기술연구소 등을 우선 지정 대상으로 검토하고, 민간 종축업체 확대도 살핍니다."
+   ],
+   "impact": "충남의 민간 등록 종축업체는 앞으로 종축보호시설 지정 대상에 포함될 수 있어 후속 시행규칙과 종합계획을 지켜볼 필요가 있습니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "수원축협사료, 추정손익 14억5000만 원 전액 배당",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ySk5tbWNjems3ODZNNnpDOFY5dnhxLXd0MVlKbTVHN0oycUF4ZlZEaUtPTHFDV0JaSk9INzVyUElOYkpVUDRZai1oUUwtbFRYaC1CWmUxc0lEUkxCY1dQQWhMQ0tNVnQ5bFVWUw?oc=5",
+   "summary": "",
+   "source": "농수축산신문",
+   "publisher": "농수축산신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "일반",
+   "published": "2026-12-30T16:03:36+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334583",
+   "lead": "수원축협사료가 2026년 연도 말 추정손익 14억5000만 원을 충당적립 없이 전액 참여조합에 배당하기로 했다. 수원축협사료는 지난 22일 수원축협 본점 회의실에서 ‘2026년도 제12회 운영협의회’를 열고, 참여조합 조합장 13명이 참석한 가운데 2026년 추정손익 배당(안), 2026년 이용조합 특별장려금 지급(안) 등을 심의·의결했다.",
+   "title_ko": "수원축협사료, 추정손익 14억5000만 원 전액 배당",
+   "ai_summary": [
+    "수원축협사료가 2026년 추정손익 14억5000만 원을 충당적립 없이 참여조합에 전액 배당합니다.",
+    "출자배당과 이용고배당에 각각 7억2500만 원(50%)씩 나눠 오는 31일 지급합니다.",
+    "2026년 이용물량 2000톤 이상인 비출자 조합 3곳에는 12월 31일 특별장려금 총 3000만 원을 줍니다.",
+    "12월 추정 연간 실적은 판매량 33만6535톤, 제품 순매출액 1651억7800만 원입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-31",
+   "ai_full": false
+  },
+  {
+   "title": "충주시 \"축산농가 간 모임 금지…구제역 방역 강화\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54dVZzdVRhRGRvWTJnUENJaWFTYzhrcFBtdHQxcHdqbEpPUTQ2M3lBWGZYbjRwOUdyZURFQ2lOSXJ4TGhBampnU2V3R1RNaXhEQTBGUDVWUmhTbmvSAWBBVV95cUxPTlJmRks0V3JZaHo2MmRVd05XdVFTNTFnYnhGanF6SW1hYmlvUFNZZkJfdEFGM0VQWmx0STFvekxzdHk2aTJlMldOU1JoMkhVX0pyVDBXeEJOeXRsTm5MbWg?oc=5",
+   "summary": "",
+   "source": "연합뉴스",
+   "publisher": "연합뉴스",
+   "tier": "press",
+   "region": "kr",
+   "category": "방역·질병",
+   "published": "2026-12-30T14:33:08+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261230115800064",
+   "lead": "충북 충주시는 구제역 확산 방지를 위해 축산농가 모임과 교류를 금지한다고 30일 밝혔다. 이번 조치는 최근 이 지역 돼지·염소 농가에서 구제역이 발생해 구제역 위기 경보가 '심각' 단계로 상향된 데 따른 것이다.",
+   "title_ko": "충주시 \"축산농가 간 모임 금지…구제역 방역 강화\"",
+   "ai_summary": [
+    "충북 충주시는 구제역 확산을 막기 위해 축산농가의 모임과 교류를 금지한다고 30일 밝혔습니다.",
+    "최근 충주 돼지·염소 농가에서 구제역이 발생해 위기 경보가 '심각' 단계로 올라간 데 따른 조치입니다.",
+    "연말연시 농가 간 이동을 통한 전파를 막기 위해 친목 모임이나 정보 교류 목적의 방문이 금지됩니다.",
+    "시는 신속한 백신접종, 임상 예찰, 축사 소독, 출입 차량·외부인 통제를 당부했습니다."
+   ],
+   "impact": "충주 축산농가는 다른 농가와의 모임·방문을 멈추고 백신접종과 소독, 출입 통제를 서둘러야 합니다.",
+   "ai": "2026-12-31",
+   "ai_full": false
+  },
+  {
+   "title": "제주양돈농협, 싱가포르서 ‘제주도니 미식여행’ 선봬",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93S255MXNab2lhbU9FcHZKTnFydVVBT3l4MEo1bmwwVkF2ZzlFa1lXakUzT0M2aURUOWV4TG5nbVM0ZTJQN0RLWFh5dWY2WmtTMTdHNkczQUFRQQ?oc=5",
+   "summary": "",
+   "source": "농민신문",
+   "publisher": "농민신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "양돈",
+   "published": "2026-12-30T14:08:00+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.nongmin.com/article/20261230500157",
+   "lead": "제주양돈농협(조합장 고권진·사진 뒷줄 오른쪽 여섯번째)이 제주 돼지고기를 해외 미식관광 콘텐츠에 접목해 주목받았다. 제주양돈농협은 17일 싱가포르의 유명 레스토랑 지악 김 하우스(Jiak Kim House)와 ‘제주도니와 함께하는 싱가포르 미식 여정(Heritage Kitchen Flavours Along the River)’ 행사를 개최했다.",
+   "title_ko": "제주양돈농협, 싱가포르서 ‘제주도니 미식여행’ 선봬",
+   "ai_summary": [
+    "제주양돈농협이 17일 싱가포르 레스토랑 지악 김 하우스(Jiak Kim House)와 제주 돼지고기 미식 행사를 열었습니다.",
+    "돼지고기 브랜드 ‘제주도니’를 싱가포르 대표 관광상품인 리버크루즈(유람선 관광)와 결합했습니다.",
+    "현지 유통·외식업계 관계자 등 80여명이 족발 조림, 목살 차슈, 삼겹살 연잎밥 등을 맛봤습니다.",
+    "농협은 현지 업계와 협력을 넓혀 브랜드 인지도를 높이고 안정적인 수출판로를 확보하겠다고 밝혔습니다."
+   ],
+   "impact": "국산 돼지고기가 싱가포르에서 수출판로를 넓히려는 시도로, 양돈농가의 소득증대로 이어질지 지켜볼 만합니다.",
+   "ai": "2026-12-31",
+   "ai_full": false
+  },
+  {
+   "title": "도드람, 전국 지자체 4곳에 한돈간편식 8000개 기탁",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12aGRBSVlDTzZVUi1DTHRncWpzWkN5N0RqVllWVzEwOTNoeWZESTRZTTVLVEJlWEtPWThYdzVqVkZUR2tqWGtpTXNKak54V1RNSzItakxsTUd3UQ?oc=5",
+   "summary": "",
+   "source": "농민신문",
+   "publisher": "농민신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "양돈",
+   "published": "2026-12-30T13:59:00+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.nongmin.com/article/20261230500002",
+   "lead": "도드람양돈농협(조합장 박광욱)의 사료 전문 자회사 도드람양돈서비스는 연말을 맞아 전국 4개 지역에 간편식제품 8000개를 기탁하며 취약계층 식생활 지원에 나섰다고 29일 밝혔다. 도드람양돈서비스는 16일 전북 정읍시청을 시작으로 21일 충남 논산시청, 22일 경북 김천시 남면사무소, 23일 충북 충주시청을 차례로 찾아 도드람한돈 간편식제품인 ‘도드람 뼈해장국’과 ‘고추장불고기’를 전달했다.",
+   "title_ko": "도드람, 전국 지자체 4곳에 한돈간편식 8000개 기탁",
+   "ai_summary": [
+    "도드람양돈농협의 사료 전문 자회사 도드람양돈서비스가 간편식 8000개를 기탁했습니다.",
+    "16일 정읍시를 시작으로 21일 논산시, 22일 김천시 남면, 23일 충주시에 전달했습니다.",
+    "물품은 뼈해장국과 고추장불고기 각 4000개이며, 저소득 가정 등에 배분될 예정입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-31",
+   "ai_full": false,
+   "hidden": true
+  },
+  {
+   "title": "대한한돈협회장 “양돈농가 체감하는 현장 변화 이루겠다”",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FaHBBdWQxYmQtbVZPRTB2TTRDOXJKQTgyNHZnc2dNTTJvZmQtUTlCR3dvU28zNXBQWXVoSXNlVm9VX1JJY2Y1VjN5bWdZZ0FiNU0zbWhLRWtadw?oc=5",
+   "summary": "",
+   "source": "농민신문",
+   "publisher": "농민신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "양돈",
+   "published": "2026-12-30T13:37:00+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.nongmin.com/article/20261230500001",
+   "lead": "이기홍 대한한돈협회장(한돈자조금관리위원장)은 29일 “현장에서 시작한 변화를 농가가 체감하는 성과로 이어가겠다”고 밝혔다. 이 회장은 신년사에서 “축사 시설 현대화와 인공지능(AI)·데이터 활용 정책 지원을 넓히고, 시설 투자·금융 부담 완화를 위한 정부 예산을 확보하겠다”며 이같이 강조했다.",
+   "title_ko": "대한한돈협회장 “양돈농가 체감하는 현장 변화 이루겠다”",
+   "ai_summary": [
+    "이기홍 대한한돈협회장은 29일 신년사에서 현장의 변화를 농가가 체감할 성과로 잇겠다고 밝혔습니다.",
+    "올해 성과로 김해 악취관리지역 지정 유예, ASF 방역·보상체계 개선, 축산물유통법 독소조항 삭제 등을 꼽았습니다.",
+    "2027년에는 축사 현대화, AI·데이터 지원 확대, PRRS 지역 단위 관리 등 생산성 향상에 힘쓰겠다고 했습니다.",
+    "가축분뇨자원화진흥법(가칭) 제정, 환경규제와 세제 개선, CPTPP 등 시장 개방 논의 대응도 약속했습니다."
+   ],
+   "impact": "양돈농가는 시설 투자 금융지원, 환경규제 개선, 상속·배당 세제 등 협회가 추진할 과제의 진행 상황을 살펴볼 필요가 있습니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "평화로운 양 떼처럼, 화합의 새해를",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OVTlrWWNGb1dpOWgzVFY5ZVJ3RVVQX25RNmNyRlpmWjBWNzBYWE00T1JFZXBkZmtaRXd5bWFUR1ZkeUVjNDFHZmVCWlRxV0t1UWlTOTZpTldmNmJVZjhOV1NaQk5HaWtX?oc=5",
+   "summary": "",
+   "source": "축산신문",
+   "publisher": "축산신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "일반",
+   "published": "2026-12-30T11:43:33+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.chuksannews.co.kr/news/article.html?no=275420",
+   "lead": "[축산신문 김길호 기자] 2027년 정미년, 예로부터 온순함과 화합, 그리고 공동체의 상생을 상징해 온 양의 해가 밝았다. 농협안성팜랜드의 넓은 초지 위에 양 떼가 평화롭게 무리를 이루고 있다.",
+   "title_ko": "평화로운 양 떼처럼, 화합의 새해를",
+   "ai_summary": [
+    "2027년 정미년 양의 해가 밝았으며, 양은 온순함과 화합, 상생을 상징합니다.",
+    "농협안성팜랜드의 넓은 초지에서는 양 떼가 평화롭게 무리를 이루고 있습니다.",
+    "이 풍경은 'K-축산 대전환'을 열어가야 할 축산업계에 연대와 온기가 필요하다는 새해 의미를 되새기게 합니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "축산업 가치 재인식…농정 혁신의 출발점",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fMGVGUFVHRHhPcjVScWJRQW1Ja0h2NkVoVFdIQXNoYkxGajVCcTVSTS1wRUhUSzd3UzZ5S2xVQTdGU3F3a1dEVGR1NUliN1E4cGJkNWlNWnR6YkN1b3BVRlNwc0gzM0E3?oc=5",
+   "summary": "",
+   "source": "축산신문",
+   "publisher": "축산신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "일반",
+   "published": "2026-12-30T11:40:45+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.chuksannews.co.kr/news/article.html?no=275419",
+   "lead": "우리나라 농업에서 축산업이 차지하는 위상은 더 이상 설명이 필요 없을 정도다. 축산업 생산액은 농업 전체의 41%에 달한다.",
+   "title_ko": "축산업 가치 재인식…농정 혁신의 출발점",
+   "ai_summary": [
+    "축산신문 윤봉중 회장은 축산업 생산액이 농업 전체의 41%라며 위상에 맞는 정책을 촉구했습니다.",
+    "새해 축산분야 예산은 1조571억원으로, 전체 농업예산 22조8천억원에 비해 턱없이 적다고 지적했습니다.",
+    "사료비·인건비·에너지 비용 상승, 가축질병, 환경 책임으로 커진 농가 부담에 투자와 지원이 필요하다고 했습니다.",
+    "쌀 중심 농정에서 균형 농정으로 바꾸고, 업계도 소통을 통해 우군을 넓혀야 한다고 강조했습니다."
+   ],
+   "impact": "축산 예산 확대를 요구하려면 냄새·분뇨 관리 개선 노력과 지역사회 소통으로 국민 공감을 넓히는 일도 중요하다는 제언입니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "K-축산, 대전환으로 미래 열자",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YZk1BVEVjblBDMFNwMGlDWGZkemJHY2F0LUNZUVcxVHdkMFRxUWVWUzkzU2M2cGhNaVNxY21kZ19UZTZZcExadW9lSlJKNF9BVnNNV3NobUJRaGN6T0tGVFdiY3FpVnRa?oc=5",
+   "summary": "",
+   "source": "축산신문",
+   "publisher": "축산신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "일반",
+   "published": "2026-12-30T11:35:45+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.chuksannews.co.kr/news/article.html?no=275418",
+   "lead": "[축산신문 김영란 기자] 대한민국 축산업이 새로운 도약과 생존을 위한 중대한 기로에 섰다. 생산비 상승과 수익성 악화, 농가 고령화와 후계 인력 부족, 환경규제 강화, 수입 축산물과의 경쟁 심화 등 복합적인 위기가 산업 전반을 위협하면서 기존 성장 방식의 한계가 뚜렷해지고 있다.",
+   "title_ko": "K-축산, 대전환으로 미래 열자",
+   "ai_summary": [
+    "축산신문은 한국 축산업이 도약과 생존의 갈림길에 서 있어 구조를 근본적으로 바꿔야 한다고 짚었습니다.",
+    "생산비 상승, 수익성 악화, 고령화와 후계 인력 부족, 환경규제, 수입 축산물 경쟁이 위기 요인으로 꼽혔습니다.",
+    "AI·빅데이터·사물인터넷을 활용한 스마트축산을 넓히고, 중소농가에도 시설·교육 지원이 필요하다고 제안했습니다.",
+    "가축분뇨 자원화, 경축순환농업, 저탄소 사양관리, 에너지 절감형 축사로 환경과 공존해야 한다고 강조했습니다."
+   ],
+   "impact": "농장에서는 스마트 장비 도입, 분뇨 자원화, 에너지 절감 등 생산성과 환경 대응을 함께 높일 방안을 점검해 볼 필요가 있습니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "2027년 K-축산, 대전환의 길을 열다 스마트 인공동면 기술로 꿀벌 겨울나기 패러다임 바꾼다",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53Tm5sYnFiUDhEVFZxei1uUXBqTE44SVBHTFotaTZRRm5YTHRlb2FKV0p6OFZXWlJyNE5Ta3p4b0JFTEZLTzZkQjFMYXd3TUNIdFBHUVlJcUM4TWw3ckxKRUEwbw?oc=5",
+   "summary": "",
+   "source": "축산신문",
+   "publisher": "축산신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "기술·연구",
+   "published": "2026-12-30T11:26:09+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://chuksannews.co.kr/news/article.html?no=275416",
+   "lead": "기술의 대전환 <양봉> 스마트 양봉 이정표 제시…경남 산청군\n매년 겨울철 꿀벌 겨울나기(월동) 과정에서 집단 폐사와 벌무리(봉군) 소실이 반복되고 있는 가운데, 겨울나기 피해를 줄이기 위한 전국 최초의 ‘꿀벌 스마트 인공동면’ 기술 개발이 추진돼 양봉업계의 관심이 쏠리고 있다. 경남 산청군농업기술센터는 최근 기후변화에 따른 꿀벌 겨울나기 피해를 예방하고 안정적인 겨울나기 환경을 조성하기 위해 인공지능(AI)과 정보통신기술(IC",
+   "title_ko": "2027년 K-축산, 대전환의 길을 열다 스마트 인공동면 기술로 꿀벌 겨울나기 패러다임 바꾼다",
+   "ai_summary": [
+    "경남 산청군농업기술센터가 AI·ICT로 꿀벌 겨울나기를 돕는 '스마트 인공동면'을 실증 중입니다.",
+    "저온저장고를 동면시설로 바꿔 온도·습도 등을 정밀하게 조절하는 방식입니다.",
+    "실내 인공동면의 폐사율은 15.6%로 야외 월동 25%보다 낮았고, 봄철 벌무리 증식률은 약 7배 높았습니다.",
+    "산청군은 2027년 총사업비 6억원을 확보해 양봉농가 5~9곳에서 농가보급형 실증을 할 계획입니다."
+   ],
+   "impact": "월동 폐사와 벌무리 소실을 겪는 양봉농가는 새 대안이 될 수 있는 이 기술의 농가 실증 결과를 지켜볼 만합니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "가축분뇨 고체연료, 첫 상업 발전…여수발전본부, 2호기 개시",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VQXZXdzJWVVdib1dYc2YwX2FxX2RkQW85MDZualFBYUpRS3FBY0lXLWhLWUdOUDRuWUQyVDJuWG9aRjI5VXN4YnBQQlB3cWpTWEw0a0Eza1B3eTTSAWBBVV95cUxOWHpoVGNBVllfa2s5eFVXTUJxd0lWc2ppNkZnajR4NzQzUFFpVkxjdk9mZ2Y5QUtLMzlrVWtNYnpVZFhZcVNGVGQ4QTVnNTl3WWtMS01iLTZjd3VRTHZfWXQ?oc=5",
+   "summary": "",
+   "source": "연합뉴스",
+   "publisher": "연합뉴스",
+   "tier": "press",
+   "region": "kr",
+   "category": "환경·분뇨",
+   "published": "2026-12-30T11:02:33+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261230069800030",
+   "lead": "농림축산식품부는 30일 전남 여수시 한국남동발전 여수발전본부 2호기에서 가축분뇨 고체연료를 이용한 상업발전을 시작한다고 밝혔다. 가축분뇨 고체연료가 시험연소 단계를 넘어 상업발전에 투입되는 것은 이번이 처음이다.",
+   "title_ko": "가축분뇨 고체연료, 첫 상업 발전…여수발전본부, 2호기 개시",
+   "ai_summary": [
+    "농림축산식품부는 30일 여수발전본부 2호기에서 가축분뇨 고체연료 상업발전을 시작한다고 밝혔습니다.",
+    "시험연소를 넘어 상업발전에 쓰는 것은 처음이며, 순천광양축협 등의 연료가 석탄 일부를 대체합니다.",
+    "농식품부는 농축협 자원화시설 등에 생산설비를 집중 설치하고 지역 단위 공급체계를 만들 계획입니다.",
+    "2027년에는 가축분뇨만 태우는 전소발전소를 지을 수 있는지 타당성을 검토합니다."
+   ],
+   "impact": "퇴비·액비 살포가 어려운 농가에는 고체연료가 새로운 분뇨 처리 방법으로 넓어질 수 있습니다.",
+   "ai": "2026-12-31",
+   "ai_full": false
+  },
+  {
+   "title": "럼피스킨 600건 돌파…방역체계 재정비 시급",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZW9WY3RYUGxHNF9QS0Y0QUFZdXVOUXNPVEotOVBhbVFYRTNVdmM1d0R1M2FlLXR0ZXBVVGdsd2lZTlJnRkttZVNVX0FKUUIxb2xFWHMwcHBlaXBldnc1WklxTV9QcFNk?oc=5",
+   "summary": "",
+   "source": "축산신문",
+   "publisher": "축산신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "방역·질병",
+   "published": "2026-12-30T10:52:17+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "title_ko": "럼피스킨 600건 돌파…방역체계 재정비 시급",
+   "ai_summary": [
+    "럼피스킨 발생이 600건을 넘어섰다는 소식입니다.",
+    "기사 제목은 방역체계를 시급히 재정비해야 한다고 지적합니다."
+   ],
+   "impact": "소 사육 농가는 럼피스킨 예방접종과 흡혈곤충 방제 등 방역 상황을 점검할 필요가 있습니다.",
+   "ai": "2026-12-31",
+   "ai_full": false
+  },
+  {
+   "title": "구제역 전남까지 확산…한우농가 긴장 고조",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aYU5FX3hzT3NiYUNkb3gwQThmSGFkR2dCMUNpNWFzUzlnVnM4QjB4TjhON2FVcC1hRlEzUnY2N0ZEeTRxaWRiWnpZSDVzWTBuQlV1Z2E1d01GN2NGS3pWZ2M2TkM1d3p1?oc=5",
+   "summary": "",
+   "source": "축산신문",
+   "publisher": "축산신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "방역·질병",
+   "published": "2026-12-30T10:49:35+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "url": "https://www.chuksannews.co.kr/news/article.html?no=275413",
+   "lead": "경북과 인천, 경기, 충북 등에서 구제역 발생이 이어진 가운데 전남 강진에서도 구제역이 확인되면서 한우농가들이 긴장하고 있다. 방역당국은 강진군의 구제역 위기경보 단계를 ‘심각’으로 상향하고 추가 확산 차단에 나섰다.",
+   "title_ko": "구제역 전남까지 확산…한우농가 긴장 고조",
+   "ai_summary": [
+    "12월 22일 전남 강진군 축산연구소 한우농장(약 309마리)에서 구제역 양성축 1마리가 확인됐습니다.",
+    "12월 22일 기준 지난해 전국 구제역은 총 27건으로, 경북 예천 10건, 인천 강화 8건, 경기 안성 3건 등입니다.",
+    "방역당국은 강진군 위기경보를 '심각'으로 올리고, 인접한 장흥·해남·영암 등 4개 군 가축시장을 잠정 폐쇄했습니다.",
+    "해당 지역 우제류 농장과 축산시설 종사자·차량에는 24시간 일시이동중지 명령이 내려졌습니다."
+   ],
+   "impact": "이동제한과 가축시장 폐쇄가 길어지면 출하가 늦어지고 사료비가 늘 수 있어, 농가는 백신 접종과 차단방역을 점검해야 합니다.",
+   "ai": "2026-12-31",
+   "ai_full": true
+  },
+  {
+   "title": "산란계 시설 개선 시급…계란 생산기반 지켜야",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51bFRQa0tENzF0SjJ0MGVoOGRsYzUzdWxxRi1NTjBsclVxY0ZDcnR4OUQtVmJhRWxQUEdNUktZQmV4Tm02bHBuSnRSRnNkM0xGYko3ODRtajRFd3BIY28zbl8wNHB5SWow?oc=5",
+   "summary": "",
+   "source": "축산신문",
+   "publisher": "축산신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "가금·계란",
+   "published": "2026-12-30T10:40:47+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "title_ko": "산란계 시설 개선 시급…계란 생산기반 지켜야",
+   "ai_summary": [
+    "산란계 시설 개선이 시급하며, 계란 생산기반을 지켜야 한다는 내용의 기사입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-31",
+   "ai_full": false
+  },
+  {
+   "title": "'푹푹찌는 전남광주' 온열질환·가축 폐사 등 폭염 피해 본격화",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UeENGYVk4T05BdHFub0dXeDdoYkJXaXhIQW5qNkQ5T1NISXhBSkx0SDd0OXlQNFEyNDJUYnRzZ2gtUE1TWlVGc28tOUdwQzRkZXhDSEdWRkdZMEdEakZ1NFY3aElMYW9MWFptYmoyT1BKZlZ6ZDdVWUpVZw?oc=5",
+   "summary": "",
+   "source": "연합뉴스",
+   "publisher": "韓聯社",
+   "tier": "press",
+   "region": "kr",
+   "category": "일반",
+   "published": "2026-12-30T09:43:33+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "title_ko": "'푹푹찌는 전남광주' 온열질환·가축 폐사 등 폭염 피해 본격화",
+   "ai_summary": [
+    "전남·광주 지역에서 무더위로 온열질환과 가축 폐사 등 폭염 피해가 본격화하고 있습니다."
+   ],
+   "impact": "폭염이 이어지는 동안에는 축사 환기·냉방과 급수 상태를 점검하고, 작업자의 온열질환에도 주의해야 합니다.",
+   "ai": "2026-12-31",
+   "ai_full": false
+  },
   {
    "title": "포천 축산의 변화를 이끈 지도자 3인",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43QXo1MnZzUjVfaFlJSUtFdWctdlB5N09iZkM1emdGQ29yUnNuSkZRUVExOERHankzZ1dESzZzMThuamszM1Zza25rbG9OZXJjcmtuWFZyUzFzUGlhd2lKY09IRFloR0s4?oc=5",
@@ -269,6 +729,26 @@
    "ai_full": true
   },
   {
+   "title": "퇴직 수의직 공무원 가축방역관으로 활용",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EVEs2OGhFUE5Sc2ZvaUFxVXlHVThweENyeTcyOXMzUTIwM2MxcGxjLU10Q0M3S3VoUmtkSkx4Q0xDMVVBdVhNcHl2RUJ5YjE4VnJETE52VTV1S09Pc3pyVXhGUTFQWm9V?oc=5",
+   "summary": "",
+   "source": "축산신문",
+   "publisher": "축산신문",
+   "tier": "press",
+   "region": "kr",
+   "category": "방역·질병",
+   "published": "2026-12-30T08:53:58+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "title_ko": "퇴직 수의직 공무원 가축방역관으로 활용",
+   "ai_summary": [
+    "퇴직한 수의직 공무원을 가축방역관으로 활용하는 것에 관한 소식입니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-31",
+   "ai_full": false
+  },
+  {
    "title": "대박 동물약품 1. FVC ‘바이오아토젠 FMD백신’",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04Rk1uLXFKYVZsREllMmZMOFRwbXVTQTlMeldpTG1uUjV6Z0Q2T2I0NUt0SDNraV9DbWFFbFFvN0doRG5MWEpVdTBENy1pZGx3d2RmcTM5NzRMRkRaNWVEMG00UVgtT2hu?oc=5",
    "summary": "",
@@ -317,445 +797,6 @@
    "impact": "식용란선별포장업을 함께 하는 산란계 농가는 살모넬라를 포함한 자가품질검사에 대비해야 합니다.",
    "ai": "2026-12-30",
    "ai_full": true
-  },
-  {
-   "title": "목장형 자연치즈 61점 품질 분석…농가 맞춤형 기술 지원",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43a3NqTXJoOTNxNDVvYk9LRXgxWjhMcGd2ZlNPQmxsY2JQT2lFWDBTVGRMMm9acDJLbzJoWkotSnZwaXl2ckFyM0dYTjNHNkhhZmdhZmx0T0s3VVBLRWZzeW0yTEVUMVhw?oc=5",
-   "summary": "",
-   "source": "축산신문",
-   "publisher": "축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "낙농",
-   "published": "2026-12-30T08:48:12+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "url": "https://www.chuksannews.co.kr/news/article.html?no=275387",
-   "lead": "국립축산과학원은 구랍 20일 열린 ‘제19회 목장형 자연치즈 경진대회’에 출품된 숙성치즈 37점과 신선치즈 24점 등 총 61점을 대상으로 품질특성을 분석하고 그 결과를 생산 농가에 제공했다. 연구진은 수분, 지방, 단백질, 염분 등 성분과 경도, 탄력성 등 조직감을 측정하고 전문가 관능평가 결과를 종합해 제품별 강점과 보완점을 도출했다.",
-   "title_ko": "목장형 자연치즈 61점 품질 분석…농가 맞춤형 기술 지원",
-   "ai_summary": [
-    "국립축산과학원이 '제19회 목장형 자연치즈 경진대회' 출품작 61점의 품질을 분석했습니다.",
-    "숙성치즈 37점과 신선치즈 24점의 성분, 조직감, 관능평가를 종합해 결과를 농가에 제공했습니다.",
-    "대상인 삼민목장 고다치즈는 경도 11.3N(평균 23.4N), 염분 1.5%(평균 2.2%)로 더 부드럽고 덜 짰습니다.",
-    "과학원은 내년 3월 출품 농가를 대상으로 우수작 제조 실습과 품질관리 방법 등을 교육할 예정입니다."
-   ],
-   "impact": "목장형 치즈를 만드는 낙농가는 우수작의 경도·수분·염분 수치를 제품 개선의 참고 기준으로 삼을 수 있습니다.",
-   "ai": "2026-12-30",
-   "ai_full": true
-  },
-  {
-   "title": "양돈장 전실, 간이창고도 된다",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4V080VTNuTVFheGc5V0Z2YnF5Y0k4ZE1KQzBaaXh1VDc0ZmpfMC1UbGxjRUZRRDFkOUQwSEtsdEZJeXJaeVE5T0lycUYwdTRuQXpIaVB5Y0NyRjVYbXJHWmQwNkM1eDJE?oc=5",
-   "summary": "",
-   "source": "축산신문",
-   "publisher": "축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "양돈",
-   "published": "2026-12-30T08:14:08+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "url": "https://www.chuksannews.co.kr/news/article.html?no=275383",
-   "lead": "양돈장 8대 방역시설 가운데 ‘전실’의 설치기준이 현실적으로 바뀐다. 농림축산식품부는 실내와 연결되지 않은 ‘비연결식 공간’도 전실로 허용하는 내용을 담은 가축전염병예방법 시행규칙 일부 개정안을 최근 입법예고했다.",
-   "title_ko": "양돈장 전실, 간이창고도 된다",
-   "ai_summary": [
-    "농식품부가 실내와 연결되지 않은 공간도 양돈장 전실로 인정하는 개정안을 입법예고했습니다.",
-    "가축전염병예방법 시행규칙의 '실내와 연결된 공간' 문구를 '실내 공간'으로 바꾸는 내용입니다.",
-    "소독액이 얼지 않아야 하고, 사육시설과 구획·차단된 별도 공간이어야 한다는 규정은 그대로입니다.",
-    "개정안이 발효되면 이동형 간이창고를 축사와 떨어뜨려 설치할 수 있고, 건폐율 논란도 벗어날 전망입니다."
-   ],
-   "impact": "전실 설치가 어려웠던 양돈농가는 개정안이 확정되면 간이창고를 활용할 수 있으므로 입법예고 내용과 시행 여부를 확인할 필요가 있습니다.",
-   "ai": "2026-12-30",
-   "ai_full": true
-  },
-  {
-   "title": "시료 자가채취…종돈장 AI센터 구제역 일제검사 돌입",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hclFRdnJDcW9LYTFSbkg1bFZOOHRvcFBPei1saUhxYXBYOXo1WEJON2xlOU5wWkFwWVRCTS1KeThuZEYwSlgwSWd4QkRiZm1lSDBDQVFaa2pxbXAtQTFLaV9UVmc5WXNi?oc=5",
-   "summary": "",
-   "source": "축산신문",
-   "publisher": "축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "방역·질병",
-   "published": "2026-12-30T08:11:03+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "url": "https://www.chuksannews.co.kr/news/article.html?no=275382",
-   "lead": "정부가 전국 종돈장 및 돼지 AI(인공수정)센터에 대한 구제역 일제 검사에 착수했다. 농림축산식품부는 종돈장 213개소와 돼지 AI센터 43개소를 대상으로 축사 내 환경 일제 검사를 통해 구제역 바이러스 오염 및 감염 실태를 파악한다는 방침 아래, 12월 30일부터 새해 1월 13일까지 2주간 검사를 실시할 계획이다.",
-   "title_ko": "시료 자가채취…종돈장 AI센터 구제역 일제검사 돌입",
-   "ai_summary": [
-    "농식품부가 종돈장 213곳과 돼지 AI(인공수정)센터 43곳의 구제역 일제검사에 착수했습니다.",
-    "12월 30일~1월 13일, 농장이 돈사별 사료통과 바닥 시료를 채취하면 정밀기관이 PCR 검사합니다.",
-    "환경검사 양성이면 돈사별 24두를 확인검사하고, 양성축은 부분 살처분, 농장은 3주 이동제한합니다.",
-    "자가채취의 신뢰도 지적과, 결과에 따라 후보돈·정액 공급이 마비될 수 있다는 우려도 나옵니다."
-   ],
-   "impact": "양돈농가는 검사 결과에 따라 후보돈과 정액 공급에 차질이 생길 수 있어 수급 상황을 확인해 둘 필요가 있습니다.",
-   "ai": "2026-12-30",
-   "ai_full": true
-  },
-  {
-   "title": "축산상속세, 외국은 ‘면제’ 대부분…한국은？",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DVS1BaENOMVVtdXFMcHNqa2hyeWl1ZHRfUC1YdGxGMHJTZHZzcjFma3g3QkRPTnE0ZE5QT0RoYWNEdVN3dE93T0JDQUdYMjdoVk9aaGg4ZU9BWTBFYmVGVXcxcFY1OGd2?oc=5",
-   "summary": "",
-   "source": "축산신문",
-   "publisher": "축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "일반",
-   "published": "2026-12-30T08:07:36+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "url": "https://www.chuksannews.co.kr/news/article.html?no=275381",
-   "lead": "‘장치산업’ 양돈, 상속세가 승계기피 원인으로 한돈협 ‘가업상속’ 업종 축산 포함 재도전 추진\n미국과 독일, 호주 등 안정된 가축 사육기반을 토대로 축산물을 수출하는 국가들 상당수가 축산업 상속에 따른 세금 부담이 없거나 미미한 것으로 나타났다. 반면 100% 자급이 불가능한 국내에선 전업 규모 이하의 양돈장마저 적지 않은 상속세를 부담, 가업 상속의 걸림돌로 작용하며, 결과적으로 식량산업을 위협하는 가장 큰 요인이 되고 있다",
-   "title_ko": "축산상속세, 외국은 ‘면제’ 대부분…한국은？",
-   "ai_summary": [
-    "한돈협회 연구 결과, 미국·독일·호주 등 주요 축산물 수출국 상당수는 축산업 상속세 부담이 없거나 미미했습니다.",
-    "국내는 30억원 한도의 영농상속공제가 전부인데, 경기도 1000두 규모 양돈장의 추정 자산은 53억5000만원으로 한도를 넘습니다.",
-    "연구를 맡은 ICTC는 영농상속공제 한도를 올리고, 최대 1000억원 한도의 가업상속공제 업종에 양돈업을 넣자고 제안했습니다.",
-    "양돈업을 포함하는 법 개정안은 지난 12월 2일 국회 본회의에서 부결됐지만, 한돈협회는 범축산업계와 함께 재추진할 계획입니다."
-   ],
-   "impact": "농장 승계를 앞둔 농가는 현행 영농상속공제 한도(30억원)를 기준으로 상속세 부담을 점검하고, 가업상속공제 법 개정 논의를 지켜볼 필요가 있습니다.",
-   "ai": "2026-12-30",
-   "ai_full": true
-  },
-  {
-   "title": "축산물 현장 부담은 낮추고, 안전기준은 높인다",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSmZFckVJMlVSSVYwMzJsNXZ6ZTJlbXlmdjZBb3kxT09uY1R4dUstbS1XT3FGbXVxbDVzdmRRLVFicFVuOFdOVEVpOEozQ3Q4UnZKVUljOEYwYlRCcXY0Y0RIWjYxZXpzb0hBNjM2QjFzZ1V6dEh0cTRmQ18ydnV5ekJyR2JOM3RUZ1NVZExZaDVDUQ?oc=5",
-   "summary": "",
-   "source": "대한민국 정책브리핑",
-   "publisher": "대한민국 정책브리핑",
-   "tier": "gov",
-   "region": "kr",
-   "category": "일반",
-   "published": "2026-12-30T07:43:10+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795909&pWise=sub&pWiseSub=C3",
-   "lead": "[26.12.30.(수) 보도자료] 축산물 현장 부담은 낮추고, 안전기준은 높인다.hwpx 바로보기 내려받기\n[26.12.30.(수) 보도자료] 축산물 현장 부담은 낮추고, 안전기준은 높인다.pdf 바로보기 내려받기\n“이 자료는 식품의약품안전처의 보도자료를 전재하여 제공함을 알려드립니다.”\n공공누리가 부착되지 않은 자료는 담당자와 협의한 후에 사용하여 주시기 바랍니다. 정책브리핑 게시물 운영원칙에 따라 다음과 같은 게시물은 삭",
-   "title_ko": "축산물 현장 부담은 낮추고, 안전기준은 높인다",
-   "ai_summary": [
-    "식품의약품안전처가 축산물 분야의 현장 부담은 낮추고 안전기준은 높이겠다는 내용의 보도자료를 냈습니다.",
-    "구체적인 제도 변경 내용과 시행 일정은 본문에서 확인되지 않아 첨부파일을 봐야 합니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": true
-  },
-  {
-   "title": "가짜 쿠데타 막을 밀가루·계란 투척…스페인 밀가루 싸움 축제",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xZ3EtQ295U1VCN29KYUhwSDZTMUFITlItczgwZ0tqTkRsdXNHTXNqU1lrbHhMV3BCVHV4SldLWDJmY2NjZ09PWVN3V3pDd1JOd0tOVC1fc05lTXptdjdoVUlHTWF1cmhBY0QtcUpnX2xhbWF0ekFXcw?oc=5",
-   "summary": "",
-   "source": "연합뉴스",
-   "publisher": "연합뉴스",
-   "tier": "press",
-   "region": "kr",
-   "category": "가금·계란",
-   "published": "2026-12-30T06:40:34+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "url": "https://www.yna.co.kr/view/IPT20261229000006365?section=gallery/index",
-   "lead": "가짜 쿠데타 막을 밀가루·계란 투척…스페인 밀가루 싸움 축제",
-   "title_ko": "가짜 쿠데타 막을 밀가루·계란 투척…스페인 밀가루 싸움 축제",
-   "ai_summary": [
-    "스페인에서 가짜 쿠데타를 막는다며 밀가루와 계란을 던지는 축제를 다룬 소식입니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": false,
-   "hidden": true
-  },
-  {
-   "title": "유통업계, 새해 할인전…백화점 최대 70%·대형마트 한우 반값",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tODVVeWZLdzZ0ZnFyT0RaaXRZd1VfZm5EU0c2ZklCWWhEYzRCZzFjOGNJRzBERmtzZ1d3ek1xUHNOS3Q3NEpReXFlT2R5NkxYaVJsOVMtQXI0M1nSAWBBVV95cUxQeEJQNmJaWWE1c1MxQ0lzZ0ptcmZyWUlkMzFrZHFRWnRoMWhGS3RnQnE1dVJ3UnAySkpPckNXWDk4NGVXSE56LUstNXkza2NqWEZrOUlzU3BoMnU1M2tRTko?oc=5",
-   "summary": "",
-   "source": "연합뉴스",
-   "publisher": "연합뉴스",
-   "tier": "press",
-   "region": "kr",
-   "category": "한우·소",
-   "published": "2026-12-30T06:00:01+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "url": "https://www.yna.co.kr/view/AKR20261229156800030",
-   "lead": "백화점 3사는 내년 1월 2일부터 17일까지 신년 정기세일에 들어간다고 30일 밝혔다. 롯데백화점은 행사 기간 400여개 브랜드의 상품을 최대 50% 할인 판매한다.",
-   "title_ko": "유통업계, 새해 할인전…백화점 최대 70%·대형마트 한우 반값",
-   "ai_summary": [
-    "이마트는 1월 1~2일 행사카드로 결제하면 한우 등심을 50% 할인하며, 18t을 준비했습니다.",
-    "18t은 평시 주말 판매량의 9배가 넘고, 국산 삼겹살·목심은 100g당 1,580원에 팝니다.",
-    "롯데마트도 1등급 한우 등심을 반값에, 국산 대란 30개는 회원·카드 할인가 4,990원에 팝니다.",
-    "호주산·미국산 찜갈비도 할인하며, 백화점 3사는 1월 2~17일 최대 50~70% 신년 세일을 합니다."
-   ],
-   "impact": "새해 대형마트의 한우·삼겹살·계란 할인 행사는 연초 국산 축산물 소비를 늘리는 요인이 될 수 있습니다.",
-   "ai": "2026-12-30",
-   "ai_full": true
-  },
-  {
-   "title": "\"구제역 번질라\"…충북 새해 해맞이 행사 줄줄이 취소(종합)",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83aVdMYW1zNEhxd0RoeGtOZUp5a1AycjVBNG5BMW1JZFZuNTYyUlctZ3dtMUpvclZPQnZIbjZmZU1HMDQ3UzhnUDM4WXdEaTZSNzU4N2REMk4wQVHSAWBBVV95cUxObmFMVTZDQUdsQ2lJbWkwNEJFNFhrbjZxTVBPM01yVm90cUp6OXlTZ2pBMW5xQ2pZcng0bm0xMER0VUJ5VjNqajIwNTBhcXp6WUxfcGJ3TFBqV1JFR0VDT3Q?oc=5",
-   "summary": "",
-   "source": "연합뉴스",
-   "publisher": "연합뉴스",
-   "tier": "press",
-   "region": "kr",
-   "category": "방역·질병",
-   "published": "2026-12-29T18:31:35+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "\"구제역 번질라\"…충북 새해 해맞이 행사 줄줄이 취소(종합)",
-   "ai_summary": [
-    "구제역 확산을 우려해 충북에서 새해 해맞이 행사가 잇따라 취소됐습니다."
-   ],
-   "impact": "구제역 확산 우려가 있는 만큼 농장 출입 통제와 소독 등 차단방역을 점검할 필요가 있습니다.",
-   "ai": "2026-12-30",
-   "ai_full": false
-  },
-  {
-   "title": "“국민 밥상 지켰는데 돌아온 건 수입 공세”…달걀의 눈물",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95MmxINnZlZXZZN1NDbmR6bGc3NGpvTmloXzYtemtkX1hHTWVacnpxSm9GNVZlLXpfcnpQSkNFUVh5aVVXdEFHLXRpQXpzNE03cHhtT2lyZUs1QQ?oc=5",
-   "summary": "",
-   "source": "농민신문",
-   "publisher": "농민신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "가금·계란",
-   "published": "2026-12-29T17:37:00+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "url": "https://www.nongmin.com/article/20261228500531",
-   "lead": "저는 우리 밥상에서 숱한 오해와 설움을 견뎌내고 있는 ‘달걀’입니다. 올해 저만큼 파란만장한 시간을 보낸 농축산물이 또 있을까요.",
-   "title_ko": "“국민 밥상 지켰는데 돌아온 건 수입 공세”…달걀의 눈물",
-   "ai_summary": [
-    "농민신문은 달걀 화자의 글로, 지난겨울 AI 살처분(1134만마리) 뒤의 수입 공세를 비판했습니다.",
-    "9월까지 외국산 달걀 1억3324만개가 들어왔고, 수입 예산 1211억원은 전액 축산발전기금에서 썼습니다.",
-    "산란계 생산자단체는 가격 담합으로 6억원 가까운 과징금과 설립허가 취소를 받았고, 법원이 집행정지를 받아들였습니다.",
-    "정부는 산지가격 하락에도 내년 수입 달걀가공품에 물량 한도 없는 연중 무관세(0%)를 적용하겠다고 밝혔습니다."
-   ],
-   "impact": "내년 수입 달걀가공품 무관세가 시행되면 국산 가공용 달걀의 판로가 좁아질 수 있어 산란계 농가의 대비가 필요합니다.",
-   "ai": "2026-12-30",
-   "ai_full": true
-  },
-  {
-   "title": "사료작물 종자처리 종합플랜트 구축 타당성조사 및 계획수립",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWEweUgwLUxOUkVFeGw5aE12TkhMZ0dtek5yTVNTQW1CX09yc0lkc3oxSDd6ejlVN1l0eDlncklkTHJrQnhsa1R5SkxvU1hWMWhMUGF4MkpnVzJqdWlILUN5VXNudkJyTTlodkV6by1GZEpyTDFneFB5UTd6R0NTb3Q1LW4zb2NERWxQQzhEUFFQR3plZFY0OUFYLUdFdmJKYTlzM2RkZw?oc=5",
-   "summary": "",
-   "source": "한국농촌경제연구원",
-   "publisher": "한국농촌경제연구원",
-   "tier": "gov",
-   "region": "kr",
-   "category": "일반",
-   "published": "2026-12-29T17:16:35+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "사료작물 종자처리 종합플랜트 구축 타당성조사 및 계획수립",
-   "ai_summary": [
-    "한국농촌경제연구원 자료로, 제목은 사료작물 종자처리 종합플랜트 구축에 관한 것입니다.",
-    "플랜트 구축의 타당성 조사와 계획 수립을 다루는 내용으로, 본문이 없어 세부 내용은 확인되지 않습니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": false
-  },
-  {
-   "title": "축산물품질평가원, 하림과 민관 ‘API 연계’...신고 시간 51% 단축",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyYnhKelkzRHhvdGhhR1lNZGxFQmFiQk1CcUE0NzFDV243Y0J6T1dVLU5QVkRkY3owckM4cDJzeXRRbGpDZUdFRnRnR0tpQUhFUWluZ1RlYmtJcS1iZXNXRVM2SDQyOUpxNTdPcQ?oc=5",
-   "summary": "",
-   "source": "농수축산신문",
-   "publisher": "농수축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "일반",
-   "published": "2026-12-29T17:02:29+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "축산물품질평가원, 하림과 민관 ‘API 연계’...신고 시간 51% 단축",
-   "ai_summary": [
-    "축산물품질평가원이 하림과 민관 'API(시스템 간 자동 연결) 연계'를 해 신고 시간을 51% 줄였습니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": false
-  },
-  {
-   "title": "농협 축산물위생교육원, 올해 식육기술교육 전 과정 마무리",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BNC01dGFzODAxbFJkem9vMm5jcGVKaXpPNTVRX2M1THA2N1B6OGRCV0YtbUlRRHlYcUd5Z1pWR19VbUpLNkZYaWNkNW5ObjU5YmNSbFVEMjl1UGZ2SVpvQXY1RklxZzNlVktZTw?oc=5",
-   "summary": "",
-   "source": "농수축산신문",
-   "publisher": "농수축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "기술·연구",
-   "published": "2026-12-29T16:53:31+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "농협 축산물위생교육원, 올해 식육기술교육 전 과정 마무리",
-   "ai_summary": [
-    "농협 축산물위생교육원이 올해 식육기술교육의 모든 과정을 마무리했습니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": false
-  },
-  {
-   "title": "가축전염병 확산 우려…충북 지자체 연말연시 행사 잇따라 취소",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VM2w4c3d0dFppUUZRYjVKejdxeDlKd2lUd3lweFZMOXI1bTFTNklYVTlFSHpMSU1nR0V0UWlwUGNJYThYMHdlOHNDbF8xc19CVThwRExwMDlPZw?oc=5",
-   "summary": "",
-   "source": "농민신문",
-   "publisher": "농민신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "방역·질병",
-   "published": "2026-12-29T16:37:00+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "가축전염병 확산 우려…충북 지자체 연말연시 행사 잇따라 취소",
-   "ai_summary": [
-    "가축전염병이 퍼질 것을 우려해 충북 지자체들이 연말연시 행사를 잇따라 취소하고 있습니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": false
-  },
-  {
-   "title": "강원한우·감자밭 손잡고 ‘한우감자빵’ 출시…지역 브랜드 상생 시너지 기대",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42TDdiT2ltWGFEczNDWUlDREFpWnlUZDR3Snh5YklkcnI3LWVYLTFGVUdrWEpoUGZFVHZPanBiajFIczFGZzN2cWNoT3hDYjhRSTJ6ajJrbTFOak45Q0JaYWw1UFhDSm9qaWo3eg?oc=5",
-   "summary": "",
-   "source": "농수축산신문",
-   "publisher": "농수축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "한우·소",
-   "published": "2026-12-29T15:14:47+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "강원한우·감자밭 손잡고 ‘한우감자빵’ 출시…지역 브랜드 상생 시너지 기대",
-   "ai_summary": [
-    "강원한우와 감자밭이 손잡고 ‘한우감자빵’을 출시했습니다.",
-    "이번 협업으로 지역 브랜드끼리의 상생 시너지가 기대됩니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": false
-  },
-  {
-   "title": "“시설 현대화부터 한우 개량까지”…‘축산 선진화’ 유공자 7명·단체 1곳 정부포상",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yZl83V2lqQnM4MGZYdEtiSXVTRTk0YkxMV3cwVFBMZTQ5QXEtZ0VnREdoQ25wQ000VXpYdjNEdXZvaWdtOHFhdG5vUUNsWmtzNDFkMmFUSEFXQQ?oc=5",
-   "summary": "",
-   "source": "농민신문",
-   "publisher": "농민신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "한우·소",
-   "published": "2026-12-29T15:06:00+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "“시설 현대화부터 한우 개량까지”…‘축산 선진화’ 유공자 7명·단체 1곳 정부포상",
-   "ai_summary": [
-    "축산 선진화에 기여한 유공자 7명과 단체 1곳이 정부포상을 받는다.",
-    "제목에는 공적 분야로 축산 시설 현대화와 한우 개량 등이 언급됐다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": false
-  },
-  {
-   "title": "\"구제역 번질라\"…충북 새해 해맞이 행사 줄줄이 취소",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oT2pzWThYa0lsdEprOEd1aUlPc09ldHprMlRTMGRNc2lrNWwwN2d0Q0dXdU14a1BBcm15RmgtY1JlMlZPdkF5WGVJM2VyZlRQQm1GUlRUM05YbE3SAWBBVV95cUxNak1abm4xd2MxMmppWlpVbldLb1FMeXNXcUR4TVQ1b1NaTDNXUmpBNUVadEtoMElCYUpJNlZkSnh3RVBDcFRYVGNsZi1odjQ2aFFTTC1vSXFSeDRnZ3NZXzI?oc=5",
-   "summary": "",
-   "source": "연합뉴스",
-   "publisher": "연합뉴스",
-   "tier": "press",
-   "region": "kr",
-   "category": "방역·질병",
-   "published": "2026-12-29T14:53:18+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "\"구제역 번질라\"…충북 새해 해맞이 행사 줄줄이 취소",
-   "ai_summary": [
-    "구제역 확산 우려로 충북의 새해 해맞이 행사가 잇따라 취소됐습니다."
-   ],
-   "impact": "구제역 확산이 우려되는 만큼 농장 출입 통제와 소독 등 차단방역에 주의가 필요합니다.",
-   "ai": "2026-12-30",
-   "ai_full": false
-  },
-  {
-   "title": "경북도, 내년 농축산유통 예산 1조1천568억…2.83% 늘어",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91NU13TUFaNklzVjdxSlh2RmhKYlBSR3hqUlhNWm02RGNnQURyaWlzS3dyR29OVUlTdlJHQkhUTmZEUm5sZkV6QmY2UFFkQ2M0VmFPMkdVWjJvSkHSAWBBVV95cUxOcVZyRm9UN2FRaW1DN2ZVN2dhb1pxTW4tRkoybU8xZ3YwSkJSUUx1QzNBMzEwSTk3ZHJtVGxraExiV2FXcURPbXJENm5LSV9kcnZpZjhGYmY4QndxejJYN1Y?oc=5",
-   "summary": "",
-   "source": "연합뉴스",
-   "publisher": "연합뉴스",
-   "tier": "press",
-   "region": "kr",
-   "category": "정책·제도",
-   "published": "2026-12-29T14:45:02+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "경북도, 내년 농축산유통 예산 1조1천568억…2.83% 늘어",
-   "ai_summary": [
-    "경북도의 내년 농축산유통 분야 예산은 1조1천568억원으로, 2.83% 늘어납니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": false
-  },
-  {
-   "title": "경남도, 축산시책 우수 시군 6곳 선정... 합천군 ‘최우수’",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RYl9GYzBzVGEwdENBU1ZiQXF1c3lfdWRjekxSb2ZBQ0Mxb0ZFRTh0QW5Fd3hEdkNxVngtQ2F2NG9SVVBvWUhJT05LUktuTHVaYUllN3p3czI0ZWY3RFcyWWhPcy1zNHFN?oc=5",
-   "summary": "",
-   "source": "축산신문",
-   "publisher": "축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "일반",
-   "published": "2026-12-29T14:24:13+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "경남도, 축산시책 우수 시군 6곳 선정... 합천군 ‘최우수’",
-   "ai_summary": [
-    "경남도가 축산시책 우수 시군 6곳을 선정했고, 합천군이 ‘최우수’에 뽑혔습니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": false
-  },
-  {
-   "title": "내년 1월 8일부터 축산물 이력번호 거짓표시 처벌 강화",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oYU5BaEcyRTJvNVdjRDRGWTVVNTFJM2Y5YlNqWDNBUnIwMjgtdzVfTjRYRUxYeDBFMmpXNmVERHU3MUhPb3g3Wk5aUERTUnptZ3IwM0dzQ1lNZ2VEYWdTMTdJTWhkbjJEZFMtdA?oc=5",
-   "summary": "",
-   "source": "농수축산신문",
-   "publisher": "농수축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "일반",
-   "published": "2026-12-29T13:34:15+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "내년 1월 8일부터 축산물 이력번호 거짓표시 처벌 강화",
-   "ai_summary": [
-    "내년 1월 8일부터 축산물 이력번호를 거짓으로 표시하면 처벌이 강화됩니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": false
-  },
-  {
-   "title": "검역본부, 2026년 총 881명 가축질병 진단교육",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xTDdnaExYeUluXzNHaVBqLVFtSUUwa05wLUtZYWJrMDNGbS1kSWtQOC1HQU5PbHhlTHRKVks3SHlhSGE1ZndrVnk0UXluQ1J6eHRCaXpWcEJpZ0Y3T2tpbDVqOHFQclR0?oc=5",
-   "summary": "",
-   "source": "축산신문",
-   "publisher": "축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "일반",
-   "published": "2026-12-29T13:02:52+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "검역본부, 2026년 총 881명 가축질병 진단교육",
-   "ai_summary": [
-    "검역본부가 2026년에 총 881명을 대상으로 가축질병 진단교육을 한다는 소식입니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": false
   },
   {
    "title": "Livestock Risk Protection Breeding Cattle",
@@ -933,6 +974,27 @@
    "ai_full": false
   },
   {
+   "title": "A day in the life of an animal health worker",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rTDlmR3dKT0VVcG9menVRVDZaUjB4QVNOVF9ZcjJVczZYYkMwcUJnV3UzUFNzN01lOFdCTVl1MG9rSVo5ZVRqdzJmeG9kNnJmSXBEMm0xYVppZjRQUmd4ZHRPeHpkYVlaTldLcmVIRFkwRl9wSFc2NQ?oc=5",
+   "summary": "",
+   "source": "WOAH (세계동물보건기구)",
+   "publisher": "WOAH - World Organisation for Animal Health",
+   "tier": "intl",
+   "region": "intl",
+   "category": "방역·질병",
+   "published": "2026-12-18T02:14:39+09:00",
+   "firstSeen": "2026-12-31T10:19:16.871858+09:00",
+   "attempts": 1,
+   "title_ko": "동물보건 종사자의 하루",
+   "ai_summary": [
+    "세계동물보건기구(WOAH)가 '동물보건 종사자의 하루'라는 제목의 글을 냈습니다.",
+    "본문이 제공되지 않아 구체적인 내용은 확인할 수 없습니다."
+   ],
+   "impact": "",
+   "ai": "2026-12-31",
+   "ai_full": false
+  },
+  {
    "title": "A day in the life of an animal health worker: Discover WOAH's new documentary series",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHgzRERpVmFUREFtVkVfcjV6SXk4VzVhSkR4dFlXS2x4ZExRdkwzX3ZtVndXdHRYc3ByeEJBak9UMDU4Y3N6UEt2MzVWeEhDTTRPOWpNTkl5TlJSNXZ4eXRMVVRlel9ablVQSnB3eF82VWl4SGxncGJrc1RkdktCVURrM2N1aUhpdnd4bjBfYndkby10OWpoM21HaUN0VGl2VGNwTWdxaHNwM21ld3BUOUZSdXBKVXc?oc=5",
    "summary": "",
@@ -983,27 +1045,6 @@
    "impact": "미국의 10월 한국행 쇠고기 수출이 1년 전보다 23% 늘었고 2027년 말 동아시아 수요도 탄탄할 것으로 전망돼, 한우·육우 농가는 미국산 수입 흐름을 눈여겨볼 필요가 있습니다.",
    "ai": "2026-12-29",
    "ai_full": true
-  },
-  {
-   "title": "Livestock Auction Wtd Avg Report",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XY3pPMEtJb0hiMEdIZUVvVjl2NEd4ampYS09OcmpMNW9YZjl5YTlEOUpTY2FKWG16U1RoV1dlS3lrZjNkaWk5QmZESGZkSjJzN1F2QWtOLXgwMm8?oc=5",
-   "summary": "",
-   "source": "USDA (미국 농무부)",
-   "publisher": "USDA Agricultural Marketing Service (.gov)",
-   "tier": "intl",
-   "region": "intl",
-   "category": "일반",
-   "published": "2026-12-15T17:00:00+09:00",
-   "firstSeen": "2026-12-30T10:35:39.010712+09:00",
-   "attempts": 1,
-   "title_ko": "가축 경매 가중평균 가격 보고서",
-   "ai_summary": [
-    "미국 농무부(USDA)의 '가축 경매 가중평균 보고서'라는 제목의 자료입니다.",
-    "본문이 없어 대상 지역, 날짜, 축종, 가격 수치는 확인할 수 없습니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-30",
-   "ai_full": false
   }
  ]
 }
