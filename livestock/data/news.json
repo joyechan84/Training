@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:39:20.222939+09:00",
+ "updated": "2027-01-02T10:38:17.123364+09:00",
  "sources": [
   {
    "source": "농림축산식품부",
@@ -9,12 +9,12 @@
   {
    "source": "농촌진흥청·국립축산과학원",
    "ok": true,
-   "count": 21
+   "count": 24
   },
   {
    "source": "농림축산검역본부",
    "ok": true,
-   "count": 17
+   "count": 19
   },
   {
    "source": "축산물품질평가원",
@@ -29,7 +29,7 @@
   {
    "source": "대한민국 정책브리핑",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "source": "연합뉴스",
@@ -39,37 +39,37 @@
   {
    "source": "농민신문",
    "ok": true,
-   "count": 82
+   "count": 85
   },
   {
    "source": "축산신문",
    "ok": true,
-   "count": 84
+   "count": 80
   },
   {
    "source": "농수축산신문",
    "ok": true,
-   "count": 80
+   "count": 81
   },
   {
    "source": "Reuters (로이터)",
    "ok": true,
-   "count": 88
+   "count": 91
   },
   {
    "source": "Feedstuffs",
    "ok": true,
-   "count": 91
+   "count": 94
   },
   {
    "source": "Farmers Weekly (영국)",
    "ok": true,
-   "count": 75
+   "count": 76
   },
   {
    "source": "WATTPoultry (가금 전문)",
    "ok": true,
-   "count": 94
+   "count": 96
   },
   {
    "source": "National Hog Farmer (양돈 전문)",
@@ -79,20 +79,169 @@
   {
    "source": "FAO (유엔식량농업기구)",
    "ok": true,
-   "count": 80
+   "count": 83
   },
   {
    "source": "WOAH (세계동물보건기구)",
    "ok": true,
-   "count": 75
+   "count": 77
   },
   {
    "source": "USDA (미국 농무부)",
    "ok": true,
-   "count": 58
+   "count": 61
   }
  ],
  "items": [
+  {
+   "title": "Outlook 2027: Pork pressures pile up",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFVvOGpmLS1qU1lmbGJKT1Q1aktqWHVCYUFXSE81T2twQ3h2RFhQelpWTXFqNkdtXzFfVS1NX2hyX2ZNT3gxYldFcjQzbDJPUTFONDlqWnpucHlVZXdhay1RUE9TN0t6SzNfSzJGckFCVl9DWnhYMG96UE9XcmhhQ1JsLTR1RlduMHZGYkl2UkJtY1dnWmVJSHBHOTcwYWRsSmZtZ0s5YndxTVk1LVBiNkk5dUhlem1XSFd1bWJ3?oc=5",
+   "summary": "",
+   "source": "Farmers Weekly (영국)",
+   "publisher": "Farmers Weekly",
+   "tier": "press",
+   "region": "intl",
+   "category": "양돈",
+   "published": "2027-01-02T10:04:08+09:00",
+   "firstSeen": "2027-01-02T10:38:17.123364+09:00",
+   "attempts": 1,
+   "url": "https://www.fwi.co.uk/business/markets-and-trends/meat-prices/outlook-2027-pork-pressures-pile-up?fw_source=home_business",
+   "lead": "The pig sector has been under pressure since the end of August 2025, with GB prices at the beginning of 2026 falling to a three-year low. This, together with rising costs, has put many independent producers in a very difficult financial pos",
+   "title_ko": "2027년 전망: 영국 양돈업, 가격 하락과 비용 상승에 압박 가중",
+   "ai_summary": [
+    "영국 양돈업은 2025년 8월 말부터 압박을 받았고, 2026년 초 돼지값은 3년 만에 최저였습니다.",
+    "2026년 9월 EU 규격 표준 돼지가격은 지육 kg당 180펜스로, 1년 전보다 약 25펜스 낮았습니다.",
+    "반면 농업원예개발위원회(AHDB)가 추정한 3분기 생산비는 207펜스이며, 비용 증가의 주된 요인은 사료입니다.",
+    "계약 없이 파는 일부 농가는 130펜스만 받기도 해, 독립 농가는 2027년 이후까지 큰 손실이 예상됩니다.",
+    "전국양돈협회에 따르면 번식용 돼지는 최근 5년간 8만6000마리(23.5%) 줄어, 앞으로 수입이 늘 가능성이 있습니다.",
+    "돼지고기 수요는 줄기보다 소비 형태가 바뀌고 있으며, 2026년 조사에서 부가가치 제품은 전년보다 6.1% 늘었습니다."
+   ],
+   "impact": "",
+   "ai": "2027-01-02",
+   "ai_full": true
+  },
+  {
+   "title": "Site Map",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVjR3ZFEzUU9BdmxuWDVLMTQ2a0hOMjB2REFneGJUZUxMRUtHV2l6VVV4MHMxd0FkWVZSRmkwOFVjQ1U3YnFYNlMwYlhtemQtYXNLTkdCcjY?oc=5",
+   "summary": "",
+   "source": "WATTPoultry (가금 전문)",
+   "publisher": "WATTPoultry.com",
+   "tier": "press",
+   "region": "intl",
+   "category": "일반",
+   "published": "2027-01-02T00:41:28+09:00",
+   "firstSeen": "2027-01-02T10:38:17.123364+09:00",
+   "attempts": 1,
+   "url": "https://www.wattagnet.com/site-map/2027/01/01",
+   "title_ko": "사이트 맵",
+   "ai_summary": [
+    "WATTPoultry 웹사이트의 사이트 맵 목록 페이지로, 기사 본문이 없습니다."
+   ],
+   "impact": "",
+   "ai": "2027-01-02",
+   "ai_full": false,
+   "hidden": true
+  },
+  {
+   "title": "태백시현안대책위 \"스마트 축산단지는 폐광지역 새 성장동력\"",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Vc0ZoOTZUd080ZzN2S20zNy0yTnN4LWZ1UVgtMk5XcGlPVGFPWjZrRXVISDRNUGdVSENBOHF3R0x5WkV0aE5kT2Z3NXVtQ3pGU2xDZXhzc1pFWkFUOVM1ejAyZXA5Y2RramZiS2ZIRkZyMDVKRlZ2aw?oc=5",
+   "summary": "",
+   "source": "연합뉴스",
+   "publisher": "韓聯社",
+   "tier": "press",
+   "region": "kr",
+   "category": "기술·연구",
+   "published": "2027-01-01T21:06:09+09:00",
+   "firstSeen": "2027-01-02T10:38:17.123364+09:00",
+   "attempts": 1,
+   "url": "https://cb.yna.co.kr/gate/big5/cn.yna.co.kr/view/AKR20260910147400062",
+   "title_ko": "태백시현안대책위 \"스마트 축산단지는 폐광지역 새 성장동력\"",
+   "ai_summary": [
+    "태백시현안대책위원회는 스마트 축산단지가 폐광지역의 새 성장동력이라는 입장을 밝혔습니다."
+   ],
+   "impact": "",
+   "ai": "2027-01-02",
+   "ai_full": false
+  },
+  {
+   "title": "Swine survey shows shifts in soybean meal usage",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdVpJYnFvVUcyb2xFYThyTklITlFnYnJsejhFRmktTHQ5S0JMLVF4T2lpdlY1dWV1alpEQUw2U1M2U3Z1cHpSREJHUmh2RU5oaTJ4NjBReEhrdEhUTFR0bFhWZ2ZqREpyelVzZ2ZjSGNCOVAwQ255eFZaVVdrOWItMmdwWlNVY3ZRSmFnbGllUzlOblhncDBpQklTa2NHdURqYjAxMXVaQmRfdEkzdUl5M3Q2Y3JBdFpDVDB2eg?oc=5",
+   "summary": "",
+   "source": "Feedstuffs",
+   "publisher": "Feedstuffs",
+   "tier": "press",
+   "region": "intl",
+   "category": "양돈",
+   "published": "2027-01-01T21:03:03+09:00",
+   "firstSeen": "2027-01-02T10:38:17.123364+09:00",
+   "attempts": 1,
+   "url": "https://www.feedstuffs.com/nutrition-and-health/u-s-soy-survey-shows-shifts-in-soybean-meal-valuation-summer-swine-diets",
+   "title_ko": "미국 양돈 설문: 대두박 에너지 평가 높이고 여름철 DDGS는 줄여",
+   "ai_summary": [
+    "미국 대두업계(U.S. Soy)가 양돈 영양 전문가를 설문해 대두박 활용 변화를 조사했습니다.",
+    "35명 중 22명이 답했고, 이들이 대표하는 사육 규모는 모돈 210만 마리입니다.",
+    "응답자의 77%는 대두박의 정미에너지(NE)를 옥수수의 90% 이상으로 평가했습니다.",
+    "최근 24개월간 약 90%가 봄·여름 사료의 주정박(DDGS) 배합 비율을 낮췄습니다.",
+    "약 60%는 여름철 도체중 감소를 줄이려 비육 후기 사료의 대두박을 늘렸습니다.",
+    "이 자료는 U.S. Soy가 후원한 콘텐츠이며, 설문은 매년 실시할 계획입니다."
+   ],
+   "impact": "여름철 출하체중 감소가 고민인 양돈농가는 DDGS를 줄이고 대두박을 늘리는 배합을 사료업체나 영양 전문가와 검토해 볼 수 있습니다.",
+   "ai": "2027-01-02",
+   "ai_full": true
+  },
+  {
+   "title": "Rethinking calcium in poultry diets",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeGZrNUl2TEVGaWVvZ3RVZE5Kb282YnVCTkxHdkQ4dWk5UVAxaENJcTg5eWJsSGMxV0FXREdQbnJud3pSWlVNZ283M2VjMG5BVDMtUG8wb0U4NkcySnYzRmJsMWRqb2pJOEJNV1duRll2SEpuUXMxdEZzYzZuVkxqcnVhSWlaeGJFb2J3Ykc5bC15Ql9rSVdQUWc4OTVzVDdld0FnYkRvYzJKVFREQUdiNWdOOXltYkJxZkJDYWlPVQ?oc=5",
+   "summary": "",
+   "source": "Feedstuffs",
+   "publisher": "Feedstuffs",
+   "tier": "press",
+   "region": "intl",
+   "category": "가금·계란",
+   "published": "2027-01-01T21:03:03+09:00",
+   "firstSeen": "2027-01-02T10:38:17.123364+09:00",
+   "attempts": 1,
+   "url": "https://www.feedstuffs.com/nutrition-and-health/rethinking-calcium-optimizing-performance-bone-health-and-phytase-efficacy",
+   "title_ko": "가금 사료의 칼슘, 다시 생각해야… 성장·뼈 건강·피타아제 효율의 균형",
+   "ai_summary": [
+    "이 글은 Feedworks USA가 후원한 광고성 기사로, 자사 칼슘 원료 셀티민(Celtimin)을 소개합니다.",
+    "칼슘은 뼈와 난각에 필수지만, 뼈 발달에 맞춘 수준이 증체와 사료효율에는 불리할 수 있습니다.",
+    "칼슘이 지나치면 인을 풀어주는 효소인 피타아제의 효과가 떨어져 칼슘·인 이용률이 낮아질 수 있습니다.",
+    "대안으로 근위(모래주머니)에서 녹는 석회석과 더 아래 소화관에서 녹는 해양성 칼슘을 함께 쓰는 방식을 제안합니다.",
+    "셀티민은 석회화한 해조류 원료로, 입자의 50%가 34㎛보다 작고 다공성 구조입니다.",
+    "업체는 피타아제 효율을 지키고 뼈 건강과 성적을 유지하며 칼슘을 줄일 가능성이 있다고 설명합니다."
+   ],
+   "impact": "육계 등 가금 농가는 칼슘 과다 급여가 피타아제 효과를 떨어뜨릴 수 있는지 사료업체와 점검해 볼 만하지만, 특정 제품의 효과는 업체 주장인 점을 감안해야 합니다.",
+   "ai": "2027-01-02",
+   "ai_full": true
+  },
+  {
+   "title": "Dairy sector could turn a corner in 2027",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0dUbVRpa0daZFRaNldpWVY4OWhhWllRTm9rUVFxNFRpc29QQ2NMYVQ2Zk41ZUlPcDdLWUpwZlpsdTk4eFNKbnR0aFdtS3JvYmY0ZmFzZDd5TWpDRl9XZExwbFFDSkViV0xZcVcyeTVDY2NuOG1wcUo0MUhUX0t4WE1pcDdXSjVwd19oc3RFN0x6Wm9aWm10TmlpVDc0LUkxZUxGY3JPVQ?oc=5",
+   "summary": "",
+   "source": "Farmers Weekly (영국)",
+   "publisher": "Farmers Weekly",
+   "tier": "press",
+   "region": "intl",
+   "category": "낙농",
+   "published": "2027-01-01T12:06:52+09:00",
+   "firstSeen": "2027-01-02T10:38:17.123364+09:00",
+   "attempts": 1,
+   "url": "https://www.fwi.co.uk/business/markets-and-trends/dairy-markets/dairy-sector-could-turn-a-corner-in-2027",
+   "lead": "After a year of falling milk prices and weakening markets, the dairy sector could be approaching a turning point, says Nick Holt-Martyn, principal consultant at The Dairy Group. European milk supply has returned closer to normal levels afte",
+   "title_ko": "낙농업, 2027년에 전환점 맞을 수도",
+   "ai_summary": [
+    "영국 낙농 컨설팅업체 The Dairy Group의 닉 홀트-마틴 수석 컨설턴트는 1년간의 원유값 하락 뒤 낙농업이 전환점에 다가섰을 수 있다고 봤습니다.",
+    "유럽 원유 생산량이 2년간의 증산 뒤 평년 수준에 가까워져, 남는 물량이 소화되며 시장이 서서히 강해질 여지가 생겼습니다.",
+    "그는 2027년 상반기는 비교적 안정되고 하반기에 여건이 나아질 것으로 예상했습니다.",
+    "치즈 시장도 안정 조짐을 보이며, 평균 원유값이 1월에 리터당 약 39펜스로 돌아갈 수 있다는 초기 신호가 있습니다.",
+    "다만 날씨가 평년 같아져 영국·아일랜드 생산이 늘면 회복 강도가 달라질 수 있습니다.",
+    "사료값과 고정비 상승, 2026년 조사료 작황 부진, 더운 여름, 블루텅병은 농가의 부담과 불확실 요인으로 꼽혔습니다."
+   ],
+   "impact": "",
+   "ai": "2027-01-02",
+   "ai_full": true
+  },
   {
    "title": "Editor’s View: Why I’m starting the year as a beef optimist",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObjdsRXBBRmNQR3ZWV1h0MThyekZyZEx4WFVRX2ZyRDBrQ19WQnpZSGw4NFozaTc2cTc2MnE4QU5XU2RqWUwxXzBfdU5RRkdUZy1uekVYaktuSWRXcE9NU25qeWhvay10V0R5ZGFZbjE5SlBhVld2M0NPbDNaUU5oUS1EcjZtNzIxNnpwYVRxYVJFaWZfeGtqajdCOHJYTDV2MlFuTkZXRDNRTmhQZ293WEpGQkU?oc=5",
@@ -119,264 +268,6 @@
    "impact": "",
    "ai": "2027-01-01",
    "ai_full": true
-  },
-  {
-   "title": "[2027 신년메시지] 서삼석 국회 농림축산식품해양수산위원회 위원장",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5INl9qWXUyakdFZElDNW9SV0RZSGkyNm9aeEZmeTlXdDhfRW5WUWVuSUJxVmNPM1ZRdWduSV9FajBxZzg0aEJfVzFRZmhicjNONGU5UDI4eVVIR3pwSkdrWm5kU2JHN25ZTE9PTg?oc=5",
-   "summary": "",
-   "source": "농수축산신문",
-   "publisher": "농수축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "일반",
-   "published": "2027-01-01T07:09:00+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334612",
-   "lead": "2027년 붉은 양의 해, 정미년(丁未年)의 희망찬 새 아침이 밝았습니다. 새해를 맞아 현장에서 땀 흘리며 국민의 먹거리를 지켜주시는 전국의 농축수산인 여러분께 존경과 감사의 마음을 담아 신년 인사를 올립니다.",
-   "title_ko": "[2027 신년메시지] 서삼석 국회 농림축산식품해양수산위원회 위원장",
-   "ai_summary": [
-    "서삼석 국회 농해수위원장은 지난해 이상기후, 중동 불안, 유가·환율 문제로 유류·비료·사료값이 올라 경영 부담이 컸다고 짚었습니다.",
-    "지난해에는 ‘농산물 가격안정제’와 ‘농어업재해대책법안’이 본격 시행됐다고 설명했습니다.",
-    "올해는 농어업용 면세유 지원이 연장되고 공익직불금 지급 대상이 확대된다고 밝혔습니다.",
-    "농자재값 급등에 상시 대응할 제도 기반을 다지고, 소득 증대를 위한 입법과 예산 확보에 힘쓰겠다고 했습니다."
-   ],
-   "impact": "사료 등 농자재값 급등에 대비한 제도 마련과 면세유 지원 연장은 축산 농가의 경영비 부담과 관련되므로 후속 입법을 지켜볼 만합니다.",
-   "ai": "2027-01-01",
-   "ai_full": true
-  },
-  {
-   "title": "[2027 신년메시지] 박정훈 농림축산검역본부 본부장",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tMkZELVFfMVpiVHZ0SWlsX1FnbkVqT09nRWF1bE83bzhmSnNkbEJmS3V0TGhOUzNSbW1zNGg2LVhOdGlhMHNiUHJKLWc0XzdoUE9veThwcC1CRGVPMlNEUkY4MHhTa0YzNmZIMQ?oc=5",
-   "summary": "",
-   "source": "농수축산신문",
-   "publisher": "농수축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "일반",
-   "published": "2027-01-01T07:06:00+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334695",
-   "lead": "2027년 정미년(丁未年), 희망찬 새해가 밝았습니다. 서로 의지하며 무리를 지어 살아가는 양의 모습처럼, 새해에는 우리 농축산인들이 서로에게 힘이 되고 함께 풍성한 결실을 거두시기를 기원합니다.",
-   "title_ko": "[2027 신년메시지] 박정훈 농림축산검역본부 본부장",
-   "ai_summary": [
-    "박정훈 검역본부장은 올해 AI로 고병원성조류인플루엔자(HPAI) 부검 이미지를 판독하는 시스템을 시범운영한다고 밝혔습니다.",
-    "HPAI·아프리카돼지열병(ASF) 위험예측 모델을 고도화해 농장별 취약점 분석 등 방역정책에 활용합니다.",
-    "EU 쇠고기 수출을 위한 국내 평가에 대비해 가축위생 시스템과 백신접종 데이터를 준비합니다.",
-    "국산 ASF 백신의 조기 상용화를 지원하고, 동물용의약품 심사 인력을 늘려 인허가 속도를 높입니다."
-   ],
-   "impact": "농장 출입인력·차량 사전검사와 거점소독시설 효과 평가 등 현장 방역 방식의 변화를 지켜볼 필요가 있습니다.",
-   "ai": "2027-01-01",
-   "ai_full": true
-  },
-  {
-   "title": "[2027 신년메시지] 김정희 가축위생방역지원본부 본부장",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GOWpSY0FEd21TM2xFblBuV0lZU2VfRGhDOUtZanJ1ZW1kS0RsZm5QVldzZTZ5RGR4Q2NNajZvdnJtYUczQU9jQTJVeWZqc1dSWkNyc1NzWXp6MWJoLTM5WGRfYm16RFNsOThOeg?oc=5",
-   "summary": "",
-   "source": "농수축산신문",
-   "publisher": "농수축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "방역·질병",
-   "published": "2027-01-01T07:05:00+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334699",
-   "lead": "농수축산신문 독자 여러분, 그리고 농어촌 현장을 지키고 계신 농축수산인 여러분! 2027년 정미년(丁未年) 새해가 밝았습니다.",
-   "title_ko": "[2027 신년메시지] 김정희 가축위생방역지원본부 본부장",
-   "ai_summary": [
-    "김정희 가축위생방역지원본부장은 2027년을 '농장과 지역의 자율방역을 선도하는 종합 서비스기관'으로 도약하는 첫해로 만들겠다고 밝혔습니다.",
-    "가축방역 알림톡과 보이스봇을 쌍방향 통합 방역서비스 플랫폼으로 발전시키고, 정부의 가축방역 AX(인공지능 전환) 시범사업에도 참여합니다.",
-    "현장 사례 중심의 교육·컨설팅으로 자율방역 역량을 높이고, 축산농업인의 목소리를 정책에 전하겠다고 했습니다."
-   ],
-   "impact": "방역본부의 알림 서비스가 쌍방향 플랫폼으로 바뀌고 현장 사례 교육·컨설팅이 강화되면 농장의 자율방역에 활용할 수 있습니다.",
-   "ai": "2027-01-01",
-   "ai_full": false
-  },
-  {
-   "title": "[2027 신년메시지] 김종훈 축산환경관리원 원장",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaVZ5YjRfUVN3QXQ4NTNEMXZwcXNSeTI2SVVzOWNEUDlXTVRYVDNEYVFtLVdoTVZQTlB1NTRiRGdxaGJoYkhWTktfcEJ6aGd4LWxKVUxneC1wMlVxMlpWT3pvWmpiZEFxTjg0Vg?oc=5",
-   "summary": "",
-   "source": "농수축산신문",
-   "publisher": "농수축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "환경·분뇨",
-   "published": "2027-01-01T07:02:00+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334700",
-   "lead": "전국의 농업·수산업·축산업 현장을 묵묵히 지켜오신 농수축산인 여러분, 그리고 우리 1차 산업의 균형 있는 발전을 비춰온 농수축산신문 독자 여러분, 2027년 정미년(丁未年) 새해를 맞아 삼가 문안 인사 올립니다. 변화무쌍한 기상 여건과 녹록지 않은 경영 환경 속에서도 국민의 식탁을 든든하게 책임져 오신 여러분의 노고에 진심 어린 경의를 표합니다.",
-   "title_ko": "[2027 신년메시지] 김종훈 축산환경관리원 원장",
-   "ai_summary": [
-    "김종훈 축산환경관리원 원장은 2027년 신년사에서 축산환경을 농가 안의 과제로만 보지 않겠다고 밝혔습니다.",
-    "경종 농업, 수계 환경, 농촌 전반을 아우르는 관점에서 책임을 다하겠다고 했습니다.",
-    "가축분뇨 퇴비의 부숙도와 품질 관리를 체계화해 지역단위 양분관리 기반을 다지겠다고 했습니다.",
-    "집중호우 등 이상기후에 대비해 야적퇴비 관리와 비점오염원 차단도 강화하겠다고 밝혔습니다."
-   ],
-   "impact": "퇴비 부숙도와 품질, 야적퇴비 관리가 강조된 만큼 농가는 분뇨·퇴비 관리 상태를 점검해 둘 필요가 있습니다.",
-   "ai": "2027-01-01",
-   "ai_full": false
-  },
-  {
-   "title": "[2027 신년메시지] 조용민 국립축산과학원 원장",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HY25hNjZVd1lKaGRycVlOOElHdzhPQnBqd0M4cmRBMjFaT3pTWUhjT0tna0VBTEt6dk5semVkYS1XN3hSVVBJOXpnak41ZDdiYjVRcHFfUEFnZHY2T3BTRnZfdmc2Nm9Ra1FLNg?oc=5",
-   "summary": "",
-   "source": "농수축산신문",
-   "publisher": "농수축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "일반",
-   "published": "2027-01-01T07:01:00+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334696",
-   "lead": "2027년 정미년(丁未年) 새해가 밝았습니다. 국민의 식탁을 지키고 농수축산업의 발전을 위해 힘써 주신 여러분께 깊이 감사드립니다.",
-   "title_ko": "[2027 신년메시지] 조용민 국립축산과학원 원장",
-   "ai_summary": [
-    "조용민 국립축산과학원장은 2027년 신년사에서 농가에 실질적 힘이 되는 기술 개발·보급을 약속했습니다.",
-    "연구과제를 정하는 단계부터 농가·생산자단체·산업체의 현장 의견을 반영하겠다고 밝혔습니다.",
-    "정밀 사양관리, 농식품 부산물 사료화, 국산 풀사료 확대로 사료비 절감을 돕고 AI 스마트 축산기술 활용도 높입니다.",
-    "메탄저감 사료, 분뇨 자원화·냄새 저감, 폭염 피해 대응, 청년 축산인 교육·기술지원도 추진합니다."
-   ],
-   "impact": "사료비 절감, 스마트 축산, 냄새 저감 등 축산과학원의 연구·보급 방향을 확인해 현장 애로를 연구과제로 제안해 볼 수 있습니다.",
-   "ai": "2027-01-01",
-   "ai_full": true
-  },
-  {
-   "title": "[2027 신년메시지] 민경천 전국한우협회 회장",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9weWRWWkpmNlR2cjRDMGc5U0JmUXdjekdwMUo4S092eld4T2lkYWFDb3BZazhqQ1JaYzFxZk5sb3BRT3pBd3FmVC0xQnhDYVFDRE01MV91NE0zX29XcHlHeFpaMWdodjg5RlZDMg?oc=5",
-   "summary": "",
-   "source": "농수축산신문",
-   "publisher": "농수축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "한우·소",
-   "published": "2027-01-01T07:00:00+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334643",
-   "title_ko": "[2027 신년메시지] 민경천 전국한우협회 회장",
-   "ai_summary": [
-    "민경천 전국한우협회장은 지난해 구제역·럼피스킨 발생, 시장 개방 압력, 생산비 상승, 소비 둔화로 어려웠다고 돌아봤습니다.",
-    "성과로는 10년 넘게 바라던 한우법 시행과 11월 1일 법정기념일 '한우의 날'의 첫걸음을 꼽았습니다.",
-    "높은 생산비와 불안정한 수급이 여전하고, CPTPP와 메르코수르 등 추가 개방 가능성도 큰 위협이라고 짚었습니다.",
-    "농가 자율 수급조절, 소비기반 강화, 불합리한 규제 개선, 한우법에 따른 경영안정대책 정착을 과제로 제시했습니다."
-   ],
-   "impact": "한우협회가 올해 수급조절과 한우법 기반 경영안정대책, 시장 개방 대응에 무게를 둘 것으로 보여 한우농가는 관련 논의를 지켜볼 필요가 있습니다.",
-   "ai": "2027-01-01",
-   "ai_full": true
-  },
-  {
-   "title": "[2027 신년메시지] 이상길 한국단미사료협회 회장",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SRC10ZGZqY1BmR3pxTXl2VVRUeFJEZWRqRk1yc3k4eWYyQkRlWW9waVlUUGZEQkNtSlVna0VuSDVpd19PVWNPLUpVUmV0R0pOMnpXMHRhZDViaExfU0trN1JQSnRFY2VteGgzSg?oc=5",
-   "summary": "",
-   "source": "농수축산신문",
-   "publisher": "농수축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "일반",
-   "published": "2027-01-01T07:00:00+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334637",
-   "title_ko": "[2027 신년메시지] 이상길 한국단미사료협회 회장",
-   "ai_summary": [
-    "농수축산신문이 이상길 한국단미사료협회 회장의 2027년 신년메시지를 실었습니다.",
-    "본문을 확인할 수 없어 구체적인 내용은 전하지 못합니다."
-   ],
-   "impact": "",
-   "ai": "2027-01-01",
-   "ai_full": true
-  },
-  {
-   "title": "[2027 신년메시지] 허영 한국사료협회 회장",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54MVpQbTdSdUgwYmpVUnZGOEhNUldEZEluTWRyTFVUTTh3QkRMQlJhbVhqSkloVU1md3Y4OC1ySDZEckQxazJBMlZsbWZGQldrdjhhRnRXQ0pwWkQ1SWY2anIyb3VPMnFydzFRUQ?oc=5",
-   "summary": "",
-   "source": "농수축산신문",
-   "publisher": "농수축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "일반",
-   "published": "2027-01-01T07:00:00+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334629",
-   "title_ko": "[2027 신년메시지] 허영 한국사료협회 회장",
-   "ai_summary": [
-    "농수축산신문이 허영 한국사료협회 회장의 2027년 신년메시지를 실었습니다. 본문을 읽을 수 없어 구체적인 내용은 확인하지 못했습니다."
-   ],
-   "impact": "",
-   "ai": "2027-01-01",
-   "ai_full": true
-  },
-  {
-   "title": "삼척시민들 \"태백 대규모 산란계단지 조성 예산 전액 삭감하라\"",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13ZU9Kam8tZ09idUZINFNUUDFuTlJUZzNoaEpSLVFIQmREV0VQMGJPOEFlZlVhUmVUWURlbDdPYUE2TGtyNWJNUEdJb0RMSnYxbVJoX0JkbWRuVC0yRzRTR3dhZlFvdE9MNkVEaWc5WVREQi1xVzZtcDAwdw?oc=5",
-   "summary": "",
-   "source": "연합뉴스",
-   "publisher": "韓聯社",
-   "tier": "press",
-   "region": "kr",
-   "category": "가금·계란",
-   "published": "2027-01-01T06:03:30+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "url": "https://cb.yna.co.kr/gate/big5/m-cn.yna.co.kr/view/AKR20261201139100062",
-   "title_ko": "삼척시민들 \"태백 대규모 산란계단지 조성 예산 전액 삭감하라\"",
-   "ai_summary": [
-    "삼척시민들이 태백에 추진되는 대규모 산란계단지 조성 예산을 전액 삭감하라고 요구했습니다."
-   ],
-   "impact": "",
-   "ai": "2027-01-01",
-   "ai_full": false
-  },
-  {
-   "title": "호주 축산 전망: 2026/27년 9월 수정 전망",
-   "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPVWlKdlVBWW1wQ2NwNWZ1RC1qUkdtSUhUa3FWVzN6SkFVMjdxbTVYNld5MlJYeVJualdMbmxrWF9vN0RaWGpzb01BTHdFa1RlSnlTVHlTdTlLNzRwWkRrNnJRZUIyWWdZMC1tSFBxRE5JWlBtREtDWXFhZjNWdTJhUmRIREp6SE1Jc09idWtLS25NdEg5anJGbmZGNmJvcHJBa0plOHdRUGozR1dvcTIxclVsMUo2T3h6eUFVYzU1SDBJSzZrOWd0WWJLT1Vjcnd0djllMzhJeVN1X0plN2dvTUpkdjYzVXJObmIyb3plWFdVM1d4UWRVNTVfYmdyNnpocU5fekFsNkp6dmdKS3ZCRGd0V0RHazEyazZUTF8zSV85eVBuQktHOXBlbS1VLUVxZFgxMlZka19za3JNYkdwRVk1RFNLYjd1d2RPZWRUNnJSVGlrR0xQYUl2ZnF0WkZXR09yV0VOREZWSkhVd2dVbkJidFR6MWVlNGNjVVY0R1ltSHpHbUlaRlJSM0hJaDRiajdJNXBXOV9UWFpLcnAwVjEteWhNZw?oc=5",
-   "summary": "",
-   "source": "한국농촌경제연구원",
-   "publisher": "KREI Repository",
-   "tier": "gov",
-   "region": "kr",
-   "category": "일반",
-   "published": "2027-01-01T03:44:48+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "url": "https://repository.krei.re.kr/bitstream/2018.oak/33621/1/04_%28%EA%B8%80%EB%A1%9C%EB%B2%8C%EC%84%B8%EC%85%98-%EC%84%B8%EA%B3%84%EB%86%8D%EC%97%85%EC%A0%84%EB%A7%9D%29_%ED%98%B8%EC%A3%BC_%EC%B6%95%EC%82%B0_%EC%A0%84%EB%A7%9D_-_2026-27%EB%85%84_9%EC%9B%94_%EC%88%98%EC%A0%95_%EC%A0%84%EB%A7%9D.pdf",
-   "title_ko": "호주 축산 전망: 2026/27년 9월 수정 전망",
-   "ai_summary": [
-    "한국농촌경제연구원 자료로, 제목은 '호주 축산 전망: 2026/27년 9월 수정 전망'입니다.",
-    "원문 본문을 읽지 못해 구체적인 전망 수치와 내용은 확인하지 못했습니다."
-   ],
-   "impact": "",
-   "ai": "2027-01-01",
-   "ai_full": false
-  },
-  {
-   "title": "2026년 농림축산식품부 프로그램 성과제고 연구",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oYWR0VC1iNUhpMlRld3hrMTdZMXJoQTI5TnpfMXRUOFNWZWRFX2FMbDF3MjgyY3NhWmVSc1c3QXVZX0ZZSGhMQXl6LTlWUDBVUWZMZEZXSm9tMEpRcExaTA?oc=5",
-   "summary": "",
-   "source": "한국농촌경제연구원",
-   "publisher": "KREI Repository",
-   "tier": "gov",
-   "region": "kr",
-   "category": "기술·연구",
-   "published": "2027-01-01T03:44:17+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "url": "https://repository.krei.re.kr/handle/2018.oak/33613",
-   "lead": "한국농촌경제연구원 KREI Repository는 국립중앙도서관 OAK 보급사업으로 구축되었습니다.",
-   "title_ko": "2026년 농림축산식품부 프로그램 성과제고 연구",
-   "ai_summary": [
-    "한국농촌경제연구원이 2026년 4월 30일자로 농림축산식품부 프로그램 성과제고 연구 보고서를 냈습니다.",
-    "농식품정책 성과관리 과제로, 공개된 목차에는 서론과 농식품공무원교육원 교육운영이 담겨 있습니다."
-   ],
-   "impact": "",
-   "ai": "2027-01-01",
-   "ai_full": true,
-   "hidden": true
   },
   {
    "title": "Hona Chicken introduces piece-by-piece sales in South Korea",
@@ -460,66 +351,6 @@
    "ai_full": false
   },
   {
-   "title": "전 축종, 사료비 상승•가축 질병•무관세 수입 확대 부담",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVWEweWlzaEg3VUtqNk5QVmhSZjd3UEc1WDNEUEZZNnNjV2hnVnRvYkh6WHBmb1lZQjd1blRLWnNOX2ZiX3VLREZOV3YzOGRrVjkwVWVKUEIxMm1KVDMzYnZjaWQ3SXdjQzVUMW9kZkwyZXlmSGFOSmRpcFFyWHlhVmFuUkVaVlFUaVRfNjBSR2hyRTVBNTBKXzNyMnFlTE9RY0NqcVhYd3MwY0Y3NWZyaDFyMUpDenJyMmJsWENfRElwb2RkYmZxSHpHYTBHcURFM1FkRU5OQTl0SzFEVkt5MHYzb1RiWkpHOVN0TGtncFB3a2R2QWlxUG90NG83bmxrUWsycTVuYTB0WWpQZERsM0VIQzM0dw?oc=5",
-   "summary": "",
-   "source": "농민신문",
-   "publisher": "농민신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "수급·가격",
-   "published": "2027-01-01T00:13:45+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "title_ko": "전 축종, 사료비 상승•가축 질병•무관세 수입 확대 부담",
-   "ai_summary": [
-    "모든 축종이 사료비 상승, 가축 질병, 무관세 수입 확대로 부담을 안고 있다는 내용입니다."
-   ],
-   "impact": "",
-   "ai": "2027-01-01",
-   "ai_full": false
-  },
-  {
-   "title": "목표는 한우인 누구나 알 만한 보증씨수소 배출",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPYjRtVkN6MW53d2M0WWlEMUJsa09mTlV1R0s2a3pROHBWa0piS3F6OG9LSlU2djQwRWp3RE1IQW4yNEphNXNwTnl3N09LSXIzamhpclJtOHRJYjBDUkF6Qy1VMnBlYXRMQy1lUDA2SHNSTElFZUlmTHN0d0Z1VGdCdHdUYmhNN3l2M0VRWkUzemZDSW45M3N6bzg4UkFRczJkc2RvQ012VlZXdERXSzVDUGpuSHZPNnljMWxyT1AtamV4TkpDZ0ZCZ2FIOU1JOHNRdGgzVk9NLXg2N1JwSEtaZWhpamwzWFBsNnBiOG9BYVozVWhmeXY0MjJOMlNtMjRiLXVrc3Z3QzBqbXNZOGduQ1l0X2VLdTM3MlFheGdEZmk4V25ibHdVbEw0eE55UVRXVE5VRA?oc=5",
-   "summary": "",
-   "source": "농민신문",
-   "publisher": "농민신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "한우·소",
-   "published": "2027-01-01T00:13:43+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "title_ko": "목표는 한우인 누구나 알 만한 보증씨수소 배출",
-   "ai_summary": [
-    "한우 농가 누구나 알 만한 보증씨수소를 배출하겠다는 목표를 다룬 기사입니다."
-   ],
-   "impact": "",
-   "ai": "2027-01-01",
-   "ai_full": false
-  },
-  {
-   "title": "농식품부는 동물복지진흥원의 신속한 설립을 위해 관련 절차를 차질없이 이행중입니다.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbUFBbWJ2bFVvM3hzMWwwRWlnY3NQWnZab0JKV09wNmZjY3RIOGdiUlFlMjFBUUJxT0J2c1pHQWZNRnVYMTJyYUdxUE53Snd5Ulp5NnYzRUpjUjVvVnJhNm9WQmRqcGR4WE1fUVdNQmlaY1pqNXhhMThVT3FvQ2JGMjRwaTJkNWdMSjRMclJSdw?oc=5",
-   "summary": "",
-   "source": "대한민국 정책브리핑",
-   "publisher": "대한민국 정책브리핑",
-   "tier": "gov",
-   "region": "kr",
-   "category": "일반",
-   "published": "2026-12-31T23:43:30+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "title_ko": "농식품부는 동물복지진흥원의 신속한 설립을 위해 관련 절차를 차질없이 이행중입니다.",
-   "ai_summary": [
-    "농림축산식품부는 동물복지진흥원을 빨리 세우기 위해 관련 절차를 차질 없이 밟고 있다고 밝혔습니다."
-   ],
-   "impact": "",
-   "ai": "2027-01-01",
-   "ai_full": false
-  },
-  {
    "title": "Livestock, Dairy, and Poultry Outlook: July 2026",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lVG8weE1vQ3BxT2tfa3FRWmFBV2ZzNjJ5ZFhpT1RMNk1MS1NWRnhsb1JfTks2V3liVm0yOURzNzRnNXg0bVh1c3VqSW9GQlVaZkhOQVZieXlnanc?oc=5",
    "summary": "",
@@ -556,47 +387,6 @@
    "ai_summary": [
     "대두박 사료를 먹인 돼지에게 파이타아제(phytase, 인 분해 효소)를 쓰면 인(P) 소화율이 높아진다는 내용입니다.",
     "혈장 이노시톨(inositol) 수치도 함께 올라간다고 제목에서 전합니다."
-   ],
-   "impact": "",
-   "ai": "2027-01-01",
-   "ai_full": false
-  },
-  {
-   "title": "[보도자료]농촌진흥청, 돼지 체외 수정란 이식 후 임신율 높였다",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2xPb21SQm1RbFBxN0JoVXNGelBCNmpfMFNrQ3JSek9qMHFRSHh2eXZ0ZW9YM0tuY2t3Ym84Nmo3aWZ1QnUxSWhkVWNpaDBuQ0xLSEdZOVZkeDktLTA5SW9LejB1V2NhdXZYM254MHJtVk4tNk5iVExGSDNNMEpGdXIyZUJtZTVldWZzQjRVRnppRkJObkRNSDF3?oc=5",
-   "summary": "",
-   "source": "농촌진흥청·국립축산과학원",
-   "publisher": "농촌진흥청",
-   "tier": "gov",
-   "region": "kr",
-   "category": "양돈",
-   "published": "2026-12-31T18:46:17+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "title_ko": "[보도자료]농촌진흥청, 돼지 체외 수정란 이식 후 임신율 높였다",
-   "ai_summary": [
-    "농촌진흥청이 돼지 체외 수정란을 이식한 뒤의 임신율을 높였다고 밝혔습니다."
-   ],
-   "impact": "",
-   "ai": "2027-01-01",
-   "ai_full": false
-  },
-  {
-   "title": "K 축산-대전환 / 가축사육제한구역 개선",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XX01QemdNNzZmN0dQQ1QzOWl2VDY3RVZTZGczZUROYnhiXzVWR084cDJMRTBPV1ZDWEhRbmtKaElSVWQtemJmYzUySFNyekc4aDRXeVBWaWZNT0Z5ajFnM2Rob3N6LTVv?oc=5",
-   "summary": "",
-   "source": "축산신문",
-   "publisher": "축산신문",
-   "tier": "press",
-   "region": "kr",
-   "category": "일반",
-   "published": "2026-12-31T15:00:34+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "title_ko": "K 축산-대전환 / 가축사육제한구역 개선",
-   "ai_summary": [
-    "축산신문이 'K 축산-대전환' 주제로 가축사육제한구역 개선 문제를 다뤘습니다.",
-    "본문이 없어 구체적인 개선 방향이나 내용은 확인되지 않습니다."
    ],
    "impact": "",
    "ai": "2027-01-01",
@@ -786,75 +576,6 @@
    "impact": "",
    "ai": "2026-12-31",
    "ai_full": true
-  },
-  {
-   "title": "Avian flu hits 5 South Dakota poultry flocks on same day",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN0h2QXNuVWpWTUlhNUVRUWM0Tm4tU3dBaHN2RVNvOG5oQlgyNndGWkVjMWM1SGxWd1VQMmQ0N0kzTDBENEhVaVY2WmF2MFpxRDBRSmxGNGFiTGlrVWU5Slo3RkVZV0lETEJndkJCQzhCVjlwb0pJM0cyR05xNS1MWXo1R3lHSE5YN0FVUjd2NnFyT05zODMwS1BRUUEySXZycXp5R2hmU19jTzNvbnVkOEU1YWJtM1Z3cFB0N01RSno5X0lLbnZjaHd4UFYzTVhQTUlhSU5GYzhOcW5SZUE?oc=5",
-   "summary": "",
-   "source": "WATTPoultry (가금 전문)",
-   "publisher": "WATTPoultry.com",
-   "tier": "press",
-   "region": "intl",
-   "category": "방역·질병",
-   "published": "2026-12-30T04:51:42+09:00",
-   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
-   "attempts": 1,
-   "url": "https://www.wattagnet.com/broilers-turkeys/diseases-health/avian-influenza/news/16614427/avian-flu-hits-5-south-dakota-poultry-flocks-on-same-day",
-   "title_ko": "미국 사우스다코타, 하루에 가금농장 5곳 조류인플루엔자 확진",
-   "ai_summary": [
-    "미국 사우스다코타주의 상업용 가금농장 5곳에서 12월 28일 고병원성 조류인플루엔자(HPAI)가 확인됐습니다.",
-    "5곳 중 4곳은 칠면조 농장이고 1곳은 산란계 농장이며, 서로 다른 카운티에 걸쳐 있습니다.",
-    "이번 발생으로 사우스다코타주의 2026년 확진 사례는 모두 35개 계군이 됐습니다."
-   ],
-   "impact": "",
-   "ai": "2026-12-31",
-   "ai_full": true
-  },
-  {
-   "title": "Winter biosecurity considerations for commercial pig production",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU192cDg2aS1IZjZGM2pQUXlWeTVsQk1BSHllb0F1SUhSaGFGbDlQNXVXa183b2ZFYVFLRmFSUDI3N1NYYkVzRHI0T0hKRUc5SzdLbDF1T2dsNjhZRmp4bXhjUTJtbWhwdEhtWUVYN1MtbXNJaWpGUG9fZG9BcjZ5a2ZGb2xZNWF3SDBHYldWRllqdXhDeDMyb1BxMkd5c05Xazk2ZkNrSG1LMEIxelE?oc=5",
-   "summary": "",
-   "source": "National Hog Farmer (양돈 전문)",
-   "publisher": "National Hog Farmer",
-   "tier": "press",
-   "region": "intl",
-   "category": "양돈",
-   "published": "2026-12-30T01:00:23+09:00",
-   "firstSeen": "2026-12-31T11:15:12.657045+09:00",
-   "attempts": 1,
-   "url": "https://www.nationalhogfarmer.com/biosecurity/winter-biosecurity-considerations-for-commercial-pig-production",
-   "title_ko": "상업 양돈장의 겨울철 차단방역 점검 사항",
-   "ai_summary": [
-    "돼지생식기호흡기증후군(PRRS), 유행성설사(PED), 인플루엔자 A는 추운 환경에서 잘 살아남습니다.",
-    "특히 햇빛이 적은 겨울에는 위험이 커져 차단방역에 더 신경 써야 합니다.",
-    "PRRS는 여름과 가을에도 생기지만 주로 12월부터 3월 사이에 가장 많이 발생합니다.",
-    "캔자스주립대의 조시 플로어 전문가는 병원체에 환경 스트레스가 겹치면 감염될 수 있다고 말했습니다.",
-    "환기는 유해가스를 빼고 산소를 공급하되, 찬 공기가 과하게 들어와 돼지가 춥지 않게 해야 합니다.",
-    "히터가 설정온도에 맞게 켜지고 꺼지는지 점검하고, 세척한 돈방은 충분히 말리고 데운 뒤 입식해야 합니다. 젖은 콘크리트 슬랫은 돼지에게 약 10도(화씨 추정) 더 춥게 느껴집니다."
-   ],
-   "impact": "겨울철에는 환기량과 히터 설정을 함께 점검하고, 자돈 입식 전에 돈방 바닥이 완전히 마르고 따뜻해졌는지 확인하는 것이 좋습니다.",
-   "ai": "2026-12-31",
-   "ai_full": true
-  },
-  {
-   "title": "National Pork Board, FFAR renew research partnership",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWC10TGFzMzRaY043OTBfZkxaN3lqNGk1X2ZKVFotTXdOLTFhYmpDYi1ZT09XbDgzcGVVeno4YVRObEctRlpuM0tLeTNON3VrcFBldVQ4empwTDhoQTVLeEFnck1mdFp3RWNfSkZzQmNoc3ZSQW92Vlpfa1NZVkZIQTFVTlZjYW5xb0tHcTNITDJPbFA3QWxWZGg4ZmNlRXhIb0pqQ3pPYkxnZw?oc=5",
-   "summary": "",
-   "source": "National Hog Farmer (양돈 전문)",
-   "publisher": "National Hog Farmer",
-   "tier": "press",
-   "region": "intl",
-   "category": "양돈",
-   "published": "2026-12-29T23:37:05+09:00",
-   "firstSeen": "2027-01-01T10:39:20.222939+09:00",
-   "attempts": 1,
-   "title_ko": "미국 전국양돈위원회(National Pork Board), 식품농업연구재단(FFAR)과 연구 협력 갱신",
-   "ai_summary": [
-    "미국 전국양돈위원회(National Pork Board)가 식품농업연구재단(FFAR)과의 연구 협력 관계를 갱신했습니다."
-   ],
-   "impact": "",
-   "ai": "2027-01-01",
-   "ai_full": false
   }
  ]
 }
